@@ -1,0 +1,85 @@
+syntax = "proto3";
+
+package baton.evme;
+
+import "gogoproto/gogo.proto";
+import "google/api/annotations.proto";
+import "cosmos/base/query/v1beta1/pagination.proto";
+import "baton/evme/params.proto";
+import "baton/evme/root_hash.proto";
+
+option go_package = "baton/x/evme/types";
+
+// Query defines the gRPC querier service.
+service Query {
+  
+  // Parameters queries the parameters of the module.
+  rpc Params (QueryParamsRequest) returns (QueryParamsResponse) {
+    option (google.api.http).get = "/baton/evme/params";
+  
+  }
+  
+  // Queries a list of RunContract items.
+  rpc RunContract (QueryRunContractRequest) returns (QueryRunContractResponse) {
+    option (google.api.http).get = "/baton/evme/run_contract/{addr}/{caller}/{data}";
+  
+  }
+  
+  // Queries a list of DeployContract items.
+  rpc DeployContract (QueryDeployContractRequest) returns (QueryDeployContractResponse) {
+    option (google.api.http).get = "/baton/evme/deploy_contract/{deployer}/{code}";
+  
+  }
+  
+  // Queries a list of RootHash items.
+  rpc RootHash    (QueryGetRootHashRequest) returns (QueryGetRootHashResponse) {
+    option (google.api.http).get = "/baton/evme/root_hash/{id}";
+  
+  }
+  rpc RootHashAll (QueryAllRootHashRequest) returns (QueryAllRootHashResponse) {
+    option (google.api.http).get = "/baton/evme/root_hash";
+  
+  }
+}
+// QueryParamsRequest is request type for the Query/Params RPC method.
+message QueryParamsRequest {}
+
+// QueryParamsResponse is response type for the Query/Params RPC method.
+message QueryParamsResponse {
+  
+  // params holds all the parameters of this module.
+  Params params = 1 [(gogoproto.nullable) = false];
+}
+
+message QueryRunContractRequest {
+  string addr   = 1;
+  string caller = 2;
+  string data   = 3;
+}
+
+message QueryRunContractResponse {}
+
+message QueryDeployContractRequest {
+  string deployer = 1;
+  string code     = 2;
+}
+
+message QueryDeployContractResponse {}
+
+message QueryGetRootHashRequest {
+  uint64 id = 1;
+}
+
+message QueryGetRootHashResponse {
+  RootHash RootHash = 1 [(gogoproto.nullable) = false];
+}
+
+message QueryAllRootHashRequest {
+  cosmos.base.query.v1beta1.PageRequest pagination = 1;
+}
+
+message QueryAllRootHashResponse {
+  repeated RootHash                               RootHash   = 1 [(gogoproto.nullable) = false];
+           cosmos.base.query.v1beta1.PageResponse pagination = 2;
+}
+

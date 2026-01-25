@@ -1,0 +1,114 @@
+syntax = "proto3";
+
+package baton.ccci;
+
+import "gogoproto/gogo.proto";
+import "google/api/annotations.proto";
+import "cosmos/base/query/v1beta1/pagination.proto";
+import "baton/ccci/params.proto";
+import "baton/ccci/invocation.proto";
+import "baton/ccci/sent_invocation.proto";
+import "baton/ccci/timedout_invocation.proto";
+
+option go_package = "baton/x/ccci/types";
+
+// Query defines the gRPC querier service.
+service Query {
+  
+  // Parameters queries the parameters of the module.
+  rpc Params (QueryParamsRequest) returns (QueryParamsResponse) {
+    option (google.api.http).get = "/baton/ccci/params";
+  
+  }
+  
+  // Queries a list of Invocation items.
+  rpc Invocation    (QueryGetInvocationRequest) returns (QueryGetInvocationResponse) {
+    option (google.api.http).get = "/baton/ccci/invocation/{id}";
+  
+  }
+  rpc InvocationAll (QueryAllInvocationRequest) returns (QueryAllInvocationResponse) {
+    option (google.api.http).get = "/baton/ccci/invocation";
+  
+  }
+  
+  // Queries a list of SentInvocation items.
+  rpc SentInvocation    (QueryGetSentInvocationRequest) returns (QueryGetSentInvocationResponse) {
+    option (google.api.http).get = "/baton/ccci/sent_invocation/{id}";
+  
+  }
+  rpc SentInvocationAll (QueryAllSentInvocationRequest) returns (QueryAllSentInvocationResponse) {
+    option (google.api.http).get = "/baton/ccci/sent_invocation";
+  
+  }
+  
+  // Queries a list of TimedoutInvocation items.
+  rpc TimedoutInvocation    (QueryGetTimedoutInvocationRequest) returns (QueryGetTimedoutInvocationResponse) {
+    option (google.api.http).get = "/baton/ccci/timedout_invocation/{id}";
+  
+  }
+  rpc TimedoutInvocationAll (QueryAllTimedoutInvocationRequest) returns (QueryAllTimedoutInvocationResponse) {
+    option (google.api.http).get = "/baton/ccci/timedout_invocation";
+  
+  }
+}
+// QueryParamsRequest is request type for the Query/Params RPC method.
+message QueryParamsRequest {}
+
+// QueryParamsResponse is response type for the Query/Params RPC method.
+message QueryParamsResponse {
+  
+  // params holds all the parameters of this module.
+  Params params = 1 [(gogoproto.nullable) = false];
+}
+
+message QueryGetInvocationRequest {
+  uint64 id = 1;
+}
+
+message QueryGetInvocationResponse {
+  Invocation Invocation = 1 [(gogoproto.nullable) = false];
+}
+
+message QueryAllInvocationRequest {
+  cosmos.base.query.v1beta1.PageRequest pagination = 1;
+}
+
+message QueryAllInvocationResponse {
+  repeated Invocation                             Invocation = 1 [(gogoproto.nullable) = false];
+           cosmos.base.query.v1beta1.PageResponse pagination = 2;
+}
+
+message QueryGetSentInvocationRequest {
+  uint64 id = 1;
+}
+
+message QueryGetSentInvocationResponse {
+  SentInvocation SentInvocation = 1 [(gogoproto.nullable) = false];
+}
+
+message QueryAllSentInvocationRequest {
+  cosmos.base.query.v1beta1.PageRequest pagination = 1;
+}
+
+message QueryAllSentInvocationResponse {
+  repeated SentInvocation                         SentInvocation = 1 [(gogoproto.nullable) = false];
+           cosmos.base.query.v1beta1.PageResponse pagination     = 2;
+}
+
+message QueryGetTimedoutInvocationRequest {
+  uint64 id = 1;
+}
+
+message QueryGetTimedoutInvocationResponse {
+  TimedoutInvocation TimedoutInvocation = 1 [(gogoproto.nullable) = false];
+}
+
+message QueryAllTimedoutInvocationRequest {
+  cosmos.base.query.v1beta1.PageRequest pagination = 1;
+}
+
+message QueryAllTimedoutInvocationResponse {
+  repeated TimedoutInvocation                     TimedoutInvocation = 1 [(gogoproto.nullable) = false];
+           cosmos.base.query.v1beta1.PageResponse pagination         = 2;
+}
+

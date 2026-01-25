@@ -1,0 +1,24 @@
+syntax = "proto3";
+
+package baton.ccci;
+
+import "gogoproto/gogo.proto";
+import "baton/ccci/params.proto";
+import "baton/ccci/invocation.proto";
+import "baton/ccci/sent_invocation.proto";
+import "baton/ccci/timedout_invocation.proto";
+
+option go_package = "baton/x/ccci/types";
+
+// GenesisState defines the ccci module's genesis state.
+message GenesisState {
+           Params             params                  = 1 [(gogoproto.nullable) = false];
+           string             port_id                 = 2;
+  repeated Invocation         invocationList          = 3 [(gogoproto.nullable) = false];
+           uint64             invocationCount         = 4;
+  repeated SentInvocation     sentInvocationList      = 5 [(gogoproto.nullable) = false];
+           uint64             sentInvocationCount     = 6;
+  repeated TimedoutInvocation timedoutInvocationList  = 7 [(gogoproto.nullable) = false];
+           uint64             timedoutInvocationCount = 8;
+}
+

@@ -1,0 +1,28 @@
+syntax = "proto3";
+
+package baton.ccci;
+
+option go_package = "baton/x/ccci/types";
+
+message CcciPacketData {
+  oneof packet {
+    NoData                  noData              = 1;
+    IbcInvocationPacketData ibcInvocationPacket = 2;
+  }
+}
+
+message NoData {}
+
+// IbcInvocationPacketData defines a struct for the packet payload
+message IbcInvocationPacketData {
+  string target     = 1;
+  string fundId     = 2;
+  string fundAmount = 3;
+  string dataBody   = 4;
+}
+
+// IbcInvocationPacketAck defines a struct for the packet acknowledgment
+message IbcInvocationPacketAck {
+  string invocationId = 1;
+}
+

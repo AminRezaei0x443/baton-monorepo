@@ -1,0 +1,47 @@
+syntax = "proto3";
+
+package baton.evme;
+
+import "baton/evme/root_hash.proto";
+
+option go_package = "baton/x/evme/types";
+
+// Msg defines the Msg service.
+service Msg {
+  rpc ContractDeploy (MsgContractDeploy) returns (MsgContractDeployResponse);
+  rpc CreateRootHash (MsgCreateRootHash) returns (MsgCreateRootHashResponse);
+  rpc UpdateRootHash (MsgUpdateRootHash) returns (MsgUpdateRootHashResponse);
+  rpc DeleteRootHash (MsgDeleteRootHash) returns (MsgDeleteRootHashResponse);
+}
+message MsgContractDeploy {
+  string creator  = 1;
+  string deployer = 2;
+  string code     = 3;
+}
+
+message MsgContractDeployResponse {}
+
+message MsgCreateRootHash {
+  string creator    = 1;
+  string hashDigest = 2;
+}
+
+message MsgCreateRootHashResponse {
+  uint64 id = 1;
+}
+
+message MsgUpdateRootHash {
+  string creator    = 1;
+  uint64 id         = 2;
+  string hashDigest = 3;
+}
+
+message MsgUpdateRootHashResponse {}
+
+message MsgDeleteRootHash {
+  string creator = 1;
+  uint64 id      = 2;
+}
+
+message MsgDeleteRootHashResponse {}
+

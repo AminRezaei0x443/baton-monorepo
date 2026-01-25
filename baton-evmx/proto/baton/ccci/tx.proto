@@ -1,0 +1,23 @@
+syntax = "proto3";
+
+package baton.ccci;
+
+option go_package = "baton/x/ccci/types";
+
+// Msg defines the Msg service.
+service Msg {
+  rpc SendIbcInvocation (MsgSendIbcInvocation) returns (MsgSendIbcInvocationResponse);
+}
+message MsgSendIbcInvocation {
+  string target           = 5;
+  string fundId           = 6;
+  string fundAmount       = 7;
+  string dataBody         = 8;
+  string creator          = 1;
+  string port             = 2;
+  string channelID        = 3;
+  uint64 timeoutTimestamp = 4;
+}
+
+message MsgSendIbcInvocationResponse {}
+

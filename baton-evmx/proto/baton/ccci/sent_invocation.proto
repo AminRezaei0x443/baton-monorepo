@@ -1,0 +1,12 @@
+syntax = "proto3";
+package baton.ccci;
+
+option go_package = "baton/x/ccci/types";
+
+message SentInvocation {
+  uint64 id = 1;
+  string invocationId = 2; 
+  string chain = 3; 
+  string sender = 4; 
+  
+}

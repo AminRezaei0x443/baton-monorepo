@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+package baton.evme;
+
+import "gogoproto/gogo.proto";
+import "baton/evme/params.proto";
+import "baton/evme/root_hash.proto";
+
+option go_package = "baton/x/evme/types";
+
+// GenesisState defines the evme module's genesis state.
+message GenesisState {
+           Params   params        = 1 [(gogoproto.nullable) = false];
+  repeated RootHash rootHashList  = 2 [(gogoproto.nullable) = false];
+           uint64   rootHashCount = 3;
+}
+

@@ -1,0 +1,10 @@
+syntax = "proto3";
+package baton.evme;
+
+option go_package = "baton/x/evme/types";
+
+message RootHash {
+  uint64 id = 1;
+  string hashDigest = 2; 
+  string creator = 3;
+}

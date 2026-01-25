@@ -1,0 +1,14 @@
+syntax = "proto3";
+package baton.ccci;
+
+option go_package = "baton/x/ccci/types";
+
+message Invocation {
+  uint64 id = 1;
+  string sender = 2; 
+  string target = 3; 
+  string fundId = 4; 
+  string fundAmount = 5; 
+  string dataBody = 6; 
+  
+}
