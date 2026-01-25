@@ -1,3 +1,3 @@
 # zkRouter
 
-The guest module implemented is a program that is capable of decoding and verifying tendermint light client and merkle proofs.
+This repository contains the implementation of guest program, host executor, and data collector modules for zkRouter. Data collector can be used to query network state of IBC chains, along with the necessary light client information and storage proofs, and encoding them to a final format; Guest prorgam is capable of decoding the information with proof and using them after verficiation of proofs succeeds. At the end of guest execution, RISC0 zkVM generates a zero-knowledge proof of correct execution.
