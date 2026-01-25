@@ -1,0 +1,3 @@
+# Network Churn Calculator
+
+Scripts help collect historical events about IBC topology changes from archival RPC nodes publicly available. `churn.py` helps collecting and `analyze.py` helps visualizing the data. We demonstrate by using Osmosis and CosmosHub, two most connect chains, collect the data of IBC topology changes that they observe. This is done as a metric to evaluate how often our routing methods need to update the state of the network to provide relevant routes.
