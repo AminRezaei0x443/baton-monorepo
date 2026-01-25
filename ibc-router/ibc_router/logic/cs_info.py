@@ -58,7 +58,9 @@ def fetch_client_states(chain_id: str, l_chain=False):
             Database.store_client_state(chain_id, c_n, state)
             print(f"Successfully retreieved client state {c_n} for chain {chain_id}")
         else:
-            print(f"Failed retreieving client state {c_n} for chain {chain_id}, err: {state}")
+            print(
+                f"Failed retreieving client state {c_n} for chain {chain_id}, err: {state}"
+            )
             fails[c_n] = state
 
     return fails

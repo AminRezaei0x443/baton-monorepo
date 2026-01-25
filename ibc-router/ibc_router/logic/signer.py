@@ -3,7 +3,9 @@ from hashlib import sha256
 
 
 def generate_key():
-    sk = ecdsa.SigningKey.generate(curve=ecdsa.SECP256k1, hashfunc=sha256) # The default is sha1
+    sk = ecdsa.SigningKey.generate(
+        curve=ecdsa.SECP256k1, hashfunc=sha256
+    )  # The default is sha1
     vk: ecdsa.VerifyingKey = sk.get_verifying_key()
     return (sk, vk)
 

@@ -17,20 +17,26 @@ class Database:
     @classmethod
     def _set_chain_info(cls, name: str, value: dict, coll: str):
         c = cls.db[coll]
-        d = c.replace_one({
-            "c_name": name,
-        }, {
-            "c_name": name,
-            **value,
-        }, True)  # upsert
+        d = c.replace_one(
+            {
+                "c_name": name,
+            },
+            {
+                "c_name": name,
+                **value,
+            },
+            True,
+        )  # upsert
         return d
 
     @classmethod
     def _get_chain_info(cls, name: str, coll: str):
         c = cls.db[coll]
-        d = c.find_one({
-            "c_name": name,
-        })
+        d = c.find_one(
+            {
+                "c_name": name,
+            }
+        )
         return d
 
     @classmethod
@@ -55,27 +61,34 @@ class Database:
         r = c.insert_many(
             {
                 **c,  # NOTE: this is for customization in future.
-            } for c in chain_list
+            }
+            for c in chain_list
         )
         return len(r.inserted_ids)
 
     @classmethod
     def store_chain_connections(cls, chain_id: str, conns: list[dict]):
         c = cls.db["chain-conns"]
-        r = c.replace_one({
-            "key": chain_id,
-        }, {
-            "key": chain_id,
-            "conns": conns,
-        }, True)  # upsert
+        r = c.replace_one(
+            {
+                "key": chain_id,
+            },
+            {
+                "key": chain_id,
+                "conns": conns,
+            },
+            True,
+        )  # upsert
         return r
 
     @classmethod
     def get_chain_connections(cls, chain_id: str):
         c = cls.db["chain-conns"]
-        r = c.find_one({
-            "key": chain_id,
-        })
+        r = c.find_one(
+            {
+                "key": chain_id,
+            }
+        )
         if r is None:
             return None
         return r.get("conns", None)
@@ -83,42 +96,54 @@ class Database:
     @classmethod
     def store_client_state(cls, chain_id: str, client_id: str, data: dict):
         c = cls.db["chain-conn-states"]
-        r = c.replace_one({
-            "chain": chain_id,
-            "client": client_id,
-        }, {
-            "chain": chain_id,
-            "client": client_id,
-            "data": data,
-        }, True)  # upsert
+        r = c.replace_one(
+            {
+                "chain": chain_id,
+                "client": client_id,
+            },
+            {
+                "chain": chain_id,
+                "client": client_id,
+                "data": data,
+            },
+            True,
+        )  # upsert
         return r
 
     @classmethod
     def get_client_state(cls, chain_id: str, client_id: str):
         c = cls.db["chain-conns"]
-        r = c.find_one({
-            "chain": chain_id,
-            "client": client_id,
-        })
+        r = c.find_one(
+            {
+                "chain": chain_id,
+                "client": client_id,
+            }
+        )
         return r
 
     @classmethod
     def store_chain_vs(cls, chain_id: str, validators: list[dict]):
         c = cls.db["chain-vs"]
-        r = c.replace_one({
-            "key": chain_id,
-        }, {
-            "key": chain_id,
-            "vs": validators,
-        }, True)  # upsert
+        r = c.replace_one(
+            {
+                "key": chain_id,
+            },
+            {
+                "key": chain_id,
+                "vs": validators,
+            },
+            True,
+        )  # upsert
         return r
 
     @classmethod
     def get_chain_vs(cls, chain_id: str):
         c = cls.db["chain-vs"]
-        r = c.find_one({
-            "key": chain_id,
-        })
+        r = c.find_one(
+            {
+                "key": chain_id,
+            }
+        )
         return r
 
     @classmethod

@@ -73,7 +73,7 @@ def generate_route(reqs: RouteRequirements, l_chain: bool = False):
     for i, k in id_2_chain.items():
         G.add_node(i, label=k)
 
-    for (s, d) in g_conns.values():
+    for s, d in g_conns.values():
         if s not in chain_2_id or d not in chain_2_id:
             continue
         G.add_edge(chain_2_id[s], chain_2_id[d])
@@ -81,7 +81,7 @@ def generate_route(reqs: RouteRequirements, l_chain: bool = False):
     try:
         i1 = chain_2_id[reqs.get_source_chain()]
         i2 = chain_2_id[reqs.get_target_chain()]
-        path = nx.bellman_ford_path(G, i1, i2) # TODO: add weights here.
+        path = nx.bellman_ford_path(G, i1, i2)  # TODO: add weights here.
         return True, path
     except nx.NetworkXNoPath:
         return False, "Unreachable"

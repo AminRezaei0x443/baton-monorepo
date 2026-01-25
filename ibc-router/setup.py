@@ -11,7 +11,7 @@ setup(
     keywords=[],
     entry_points={
         "console_scripts": [
-           "ibc-router=ibc_router.main:main",
+            "ibc-router=ibc_router.main:main",
         ],
     },
     url="https://github.com/AminRezaei0x443/baton-monorepo",

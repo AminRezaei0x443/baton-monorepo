@@ -13,7 +13,11 @@ def try_all_validators_rpc(chain: dict, api_idx: int = 0):
         try:
             r = requests.get(end, timeout=Config.rpc_timeout()).json()
             if "result" not in r:
-                return (False, "Unexpected response, looking for key 'result' found: " + ", ".join(r.keys()))
+                return (
+                    False,
+                    "Unexpected response, looking for key 'result' found: "
+                    + ", ".join(r.keys()),
+                )
             rs = r["result"]
             total = int(rs["total"])
             vset.extend(rs["validators"])

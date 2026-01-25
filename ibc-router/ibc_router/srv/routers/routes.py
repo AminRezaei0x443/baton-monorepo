@@ -1,7 +1,11 @@
 from fastapi.routing import APIRouter
 from ibc_router.app.config import Config
 from ibc_router.logic.chain_info import load_all_chains, store_chains
-from ibc_router.srv.routers.models import MockedRouteRequest, SampleRequest, AddLChainRequest
+from ibc_router.srv.routers.models import (
+    MockedRouteRequest,
+    SampleRequest,
+    AddLChainRequest,
+)
 from ibc_router.db.mongo import Database
 from ibc_router.logic.signer import load_keypair, sign_b
 import json
@@ -22,12 +26,16 @@ async def add_l_chain(req: AddLChainRequest):
         "chain_name": req.name,
         "chain_id": req.chain_id,
         "apis": {
-            "rpc": [{
-                "address": req.rpc_addr,
-            }],
-            "rest": [{
-                "address": req.rest_addr,
-            }],
+            "rpc": [
+                {
+                    "address": req.rpc_addr,
+                }
+            ],
+            "rest": [
+                {
+                    "address": req.rest_addr,
+                }
+            ],
         },
         "rpc_count": 1,
         "rest_count": 1,
