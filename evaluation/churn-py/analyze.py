@@ -138,4 +138,4 @@ plt.yticks(fontsize=10)
 
 plt.tight_layout()
 plt.gcf().set_size_inches(4, 4)
-plt.savefig("churn.pdf", bbox_inches="tight", dpi=300)
+plt.savefig("../graphs/churn.pdf", bbox_inches="tight", dpi=300)

@@ -59,7 +59,7 @@ plt.plot(df["datetime"], df["chain_count"], color=get_color(0.4))
 plt.plot(df2["datetime"], df2["conns"], linestyle="--", color=get_color(0.8))
 plt.gcf().set_size_inches(5,1.5)
 plt.legend(["Blockchains", "Connections"], ncol=1)
-plt.savefig("graphs/network_state.pdf")
+plt.savefig("../graphs/network_state.pdf")
 
 # -------------- NETWORK CONNECTIVITY ----------------
 
@@ -275,7 +275,7 @@ plt.legend(["Direct", "2-Hop", "3-Hop", "Axelar"])
 ff = plt.gcf()
 ff.set_figheight(2)
 ff.set_figwidth(5)
-plt.savefig("graphs/nakamoto_connectivity.pdf")
+plt.savefig("../graphs/nakamoto_connectivity.pdf")
 
 ax_idx = [x[0] for x in cc].index("axelar")
 to_axelar_kk = ([nk_cy_ax[0]] * ax_idx) + ([nk_cy_ax[-1]] * (len(to_y2) - ax_idx))
@@ -295,4 +295,4 @@ plt.ylim(0, 110)
 ff = plt.gcf()
 ff.set_figheight(2.5)
 ff.set_figwidth(5)
-plt.savefig("graphs/takeout.pdf")
+plt.savefig("../graphs/takeout.pdf")

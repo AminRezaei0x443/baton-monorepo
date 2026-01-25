@@ -89,4 +89,4 @@ ax.grid(True, axis='y', alpha=0.3, linewidth=0.5)
 ax.set_axisbelow(True)
 
 plt.tight_layout()
-plt.savefig("graphs/costs.pdf")
+plt.savefig("../graphs/costs.pdf")
