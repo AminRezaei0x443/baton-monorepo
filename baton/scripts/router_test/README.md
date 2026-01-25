@@ -1,5 +1,5 @@
 # Router Demo
-The scripts in this file allow you to demo Baton's link state routing. This demo requires having four blockchains and one relayer (please see the readme in the root directory).
+The scripts in this folder demo Baton's link-state routing. This demo requires four blockchains and one relayer (see the root README for setup).
 
 ## Running the Demo
 

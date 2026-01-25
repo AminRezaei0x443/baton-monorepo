@@ -1,5 +1,7 @@
 # Proof of Concept
 
+End-to-end demo of multi-hop validation and message splitting with Baton modules.
+
 This is intended to demonstrate Baton from start to finish. This demo validates two multi-hop channels by simulating governance/dao voting, and uses those two channels to validate a third channel. A transfer message originating on baton-0 can then be split along channel-0 and channel-1. 
 
 ## Initialization

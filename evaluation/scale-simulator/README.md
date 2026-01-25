@@ -1,6 +1,6 @@
 ## scale-simulator
 
-Discrete-event simulation (SimPy) for comparing:
+Discrete-event simulation (SimPy) for comparing Baton routing capacity under:
 
 - **baseline (hub-and-spoke hop recording):** `A -> B -> C`, where the intermediate hop `B` records a per-packet transaction.
 - **overlay (multi-hop with light clients):** `A -> B -> C`, where `B` only records light-client updates (per source block), and `C` verifies packets with merkle proofs via `B` (no per-packet record on `B`).

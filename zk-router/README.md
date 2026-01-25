@@ -1,3 +1,11 @@
 # zkRouter
 
-This repository contains the implementation of guest program, host executor, and data collector modules for zkRouter. Data collector can be used to query network state of IBC chains, along with the necessary light client information and storage proofs, and encoding them to a final format; Guest prorgam is capable of decoding the information with proof and using them after verficiation of proofs succeeds. At the end of guest execution, RISC0 zkVM generates a zero-knowledge proof of correct execution.
+Implementation of the zkRouter toolchain for verifiable route computation.
+
+## Components
+
+- `data-collector/`: gathers chain-registry metadata and RPC state, plus light-client proofs.
+- `methods/`: RISC Zero guest program that verifies state and computes routes.
+- `host/`: host executor that runs the guest program and produces proofs.
+
+The guest program validates proofs, builds the routing graph, and computes routes. The RISC Zero zkVM produces a zero-knowledge proof of correct execution that verifiers can check before accepting route decisions.

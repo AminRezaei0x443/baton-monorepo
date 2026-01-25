@@ -1,5 +1,7 @@
 # Running Demos
 
+Demo scripts for the Baton chain and multihop routing experiments.
+
 ## Creating the Blockchains
 
 From the root directory, run the command
