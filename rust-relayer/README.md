@@ -1,1 +1,3 @@
-# Multi-Hop Benchmark
+# Rust Relayer and Benchmark Tools
+
+Rust relayer (`crates/relayer`) implementation uses minimal client updates to achieve high throughput and also supports several cooperation modes, easily integratable with relayer network, capable of multi-hop delivery. Benchmarking tool (`crates/benchmark`) generates multi-hop load and sends across configured chains, and waits for acknowledgements and records a log. Benchmark runner (`runner/`) is just a typescript helper that runs benchmarks for several different configurations and stores them properly and tagged, which can be later used by `analysis/` tool to generate benchmark result graphs. All the crates in this repo use `crates/cosmos` which is a generic interface over Cosmos RPC and GRPCs, allowing easy implementation of relayer and benchmark tool.
