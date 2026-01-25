@@ -1,0 +1,1 @@
+uv run simulator sweep --mode both --pps-list 1000,2000,4000,8000,16000,32000,64000,128000 --zones 500 --hubs 1 --traffic-seconds 25 --drain-seconds 800 --relay-delay 0.1 --block-time 1
