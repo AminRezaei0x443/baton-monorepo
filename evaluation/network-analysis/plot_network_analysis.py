@@ -29,20 +29,19 @@ def get_colors(a):
 def get_color(a):
     return matplotlib.colors.to_hex(cmap(a))
 
-with open("data/chain_count.json") as f:
-    chain_count = json.load(f)
-
 # -------------- NETWORK GROWTH ----------------
 
 d = datetime.datetime(2021,10,1, 0, 0, 0, 0)
 D = int(d.timestamp())
 
+with open("data/paper-eval/chain_count.json") as f:
+    chain_count = json.load(f)
 df = pd.DataFrame(chain_count, columns=["time", "chain_count"])
 df = df[df.apply(lambda row: row['chain_count'] > 0, axis=1)]
 df = df[df.apply(lambda row: row['time'] > D, axis=1)]
 df['datetime'] = pd.to_datetime(df['time'], unit='s')
 
-with open("data/ibc-connections.json") as f:
+with open("data/paper-eval/ibc-connections.json") as f:
     conns = json.load(f)
 for d in conns:
     if isinstance(d["conns"], list):
@@ -64,7 +63,8 @@ plt.savefig("graphs/network_state.pdf")
 
 # -------------- NETWORK CONNECTIVITY ----------------
 
-CHAIN_VS_DIR = "data/chain-validators"
+CHAIN_VS_DIR = "data/paper-eval/chain-validators"
+# for paper eval make sure to checkout "addf89a9"
 CHAIN_REGISTRY = "tmp/chain-registry"
 
 validator_sets = {}
