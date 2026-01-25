@@ -1,0 +1,52 @@
+{
+  "rly_bin": "./lab/rly",
+  "path_ab": "path1",
+  "path_bc": "path2",
+  "path_ac": "path3",
+  "chain_a": {
+    "container": "chain0",
+    "chain_id": "baton-0",
+    "channel": "channel-0",
+    "from_key": "alice",
+    "denom": "stake"
+  },
+  "chain_b": {
+    "container": "chain1",
+    "chain_id": "baton-1"
+  },
+  "chain_c": {
+    "container": "chain2",
+    "chain_id": "baton-2",
+    "recv_addr": "cosmos1hrpna9v7vs3stzyd4z3xf00676kf78zpe2u5ksvljswn2vnjp3ysawcmtt"
+  },
+  "relayer_homes": [
+    "/home/a27rezae/.relayer-single"
+  ],
+  "paths_base_config": "/home/a27rezae/.relayer/config/config.yaml",
+  "paths_script": "lab/set_path.py",
+  "faucets": {
+    "baton-0": {"container": "chain0", "from_key": "alice", "amount": "10000000stake"},
+    "baton-1": {"container": "chain1", "from_key": "alice", "amount": "10000000stake"},
+    "baton-2": {"container": "chain2", "from_key": "alice", "amount": "10000000stake"}
+  },
+  "setup_homes": [
+    {
+      "home": "/home/a27rezae/.relayer-single",
+      "op_mode": "",
+      "coi": "",
+      "chains": [
+        {"chain_id": "baton-0", "file": "lab/configs/chain0-config.json"},
+        {"chain_id": "baton-1", "file": "lab/configs/chain1-config.json"},
+        {"chain_id": "baton-2", "file": "lab/configs/chain2-config.json"}
+      ],
+      "keys": [
+        {"chain_id": "baton-0", "name": "k0", "mnemonic": "question earth fence speak remain broken govern grant ribbon blossom ankle ribbon shed iron position vault staff noble volcano heart domain enlist couch card"},
+        {"chain_id": "baton-1", "name": "k1", "mnemonic": "question earth fence speak remain broken govern grant ribbon blossom ankle ribbon shed iron position vault staff noble volcano heart domain enlist couch card"},
+        {"chain_id": "baton-2", "name": "k2", "mnemonic": "question earth fence speak remain broken govern grant ribbon blossom ankle ribbon shed iron position vault staff noble volcano heart domain enlist couch card"}
+      ],
+      "fund": true
+    }
+  ],
+  "fees": "4000stake",
+  "amount": "100000stake"
+}

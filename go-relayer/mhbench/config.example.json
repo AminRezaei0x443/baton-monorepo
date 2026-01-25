@@ -1,0 +1,115 @@
+{
+  "rly_bin": "./lab/rly",
+  "path_ab": "path1",
+  "path_bc": "path2",
+  "path_ac": "path3",
+  "chain_a": {
+    "rpc_addr": "http://localhost:26657",
+    "grpc_addr": "http://localhost:9090",
+    "chain_id": "baton-0",
+    "channel": "channel-0",
+    "denom": "stake",
+    "account_prefix": "cosmos",
+    "gas_prices": "0.01stake",
+    "gas_adjustment": 1.2
+  },
+  "chain_b": {
+    "rpc_addr": "http://localhost:16657",
+    "grpc_addr": "http://localhost:9090",
+    "chain_id": "baton-1",
+    "account_prefix": "cosmos"
+  },
+  "chain_c": {
+    "rpc_addr": "http://localhost:36657",
+    "grpc_addr": "http://localhost:9092",
+    "chain_id": "baton-2",
+    "account_prefix": "cosmos",
+    "recv_addr": "cosmos1hrpna9v7vs3stzyd4z3xf00676kf78zpe2u5ksvljswn2vnjp3ysawcmtt"
+  },
+  "relayer_homes": [
+    "/home/user/.relayer-c0",
+    "/home/user/.relayer-c1",
+    "/home/user/.relayer-c2"
+  ],
+  "paths_base_config": "/home/user/.relayer/config/config.yaml",
+  "paths_script": "lab/set_path.py",
+  "faucets": {
+    "baton-0": {
+      "rpc_addr": "http://localhost:26657",
+      "grpc_addr": "http://localhost:9090",
+      "account_prefix": "cosmos",
+      "mnemonic": "mnemonic words...",
+      "denom": "stake",
+      "amount": "10000000stake",
+      "gas_prices": "0.01stake"
+    },
+    "baton-1": {
+      "rpc_addr": "http://localhost:16657",
+      "grpc_addr": "http://localhost:9091",
+      "account_prefix": "cosmos",
+      "mnemonic": "mnemonic words...",
+      "denom": "stake",
+      "amount": "10000000stake",
+      "gas_prices": "0.01stake"
+    },
+    "baton-2": {
+      "rpc_addr": "http://localhost:36657",
+      "grpc_addr": "http://localhost:9092",
+      "account_prefix": "cosmos",
+      "mnemonic": "mnemonic words...",
+      "denom": "stake",
+      "amount": "10000000stake",
+      "gas_prices": "0.01stake"
+    }
+  },
+  "setup_homes": [
+    {
+      "home": "/home/user/.relayer-c0",
+      "op_mode": "cooperative",
+      "coi": "baton-0",
+      "chains": [
+        {"chain_id": "baton-0", "file": "lab/configs/chain0-config.json"},
+        {"chain_id": "baton-1", "file": "lab/configs/chain1-config.json"},
+        {"chain_id": "baton-2", "file": "lab/configs/chain2-config.json"}
+      ],
+      "keys": [
+        {"chain_id": "baton-0", "name": "k0", "mnemonic": "mnemonic words..."},
+        {"chain_id": "baton-1", "name": "k1", "mnemonic": "mnemonic words..."},
+        {"chain_id": "baton-2", "name": "k2", "mnemonic": "mnemonic words..."}
+      ],
+      "fund": true
+    },
+    {
+      "home": "/home/user/.relayer-c1",
+      "op_mode": "cooperative",
+      "coi": "baton-1",
+      "chains": [
+        {"chain_id": "baton-1", "file": "lab/configs/chain1-config.json"}
+      ],
+      "keys": [
+        {"chain_id": "baton-0", "name": "k0", "mnemonic": "mnemonic words..."},
+        {"chain_id": "baton-1", "name": "k1", "mnemonic": "mnemonic words..."},
+        {"chain_id": "baton-2", "name": "k2", "mnemonic": "mnemonic words..."}
+      ],
+      "fund": true
+    },
+    {
+      "home": "/home/user/.relayer-c2",
+      "op_mode": "cooperative",
+      "coi": "baton-2",
+      "chains": [
+        {"chain_id": "baton-0", "file": "lab/configs/chain0-config.json"},
+        {"chain_id": "baton-1", "file": "lab/configs/chain1-config.json"},
+        {"chain_id": "baton-2", "file": "lab/configs/chain2-config.json"}
+      ],
+      "keys": [
+        {"chain_id": "baton-0", "name": "k0", "mnemonic": "mnemonic words..."},
+        {"chain_id": "baton-1", "name": "k1", "mnemonic": "mnemonic words..."},
+        {"chain_id": "baton-2", "name": "k2", "mnemonic": "mnemonic words..."}
+      ],
+      "fund": true
+    }
+  ],
+  "fees": "4000stake",
+  "amount": "100000stake"
+}
