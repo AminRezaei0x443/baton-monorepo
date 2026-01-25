@@ -35,15 +35,21 @@ def build_parser() -> argparse.ArgumentParser:
     sim.add_argument("--relay-delay", type=_nonnegative_float, default=0.2)
     sim.add_argument("--traffic-seconds", type=_positive_float, default=300.0)
     sim.add_argument("--drain-seconds", type=_nonnegative_float, default=60.0)
-    sim.add_argument("--pps", type=_positive_float, default=100.0, help="Global packets per second")
+    sim.add_argument(
+        "--pps", type=_positive_float, default=100.0, help="Global packets per second"
+    )
     sim.add_argument("--zipf-src", type=_nonnegative_float, default=0.0)
     sim.add_argument("--zipf-hub", type=_nonnegative_float, default=1.1)
     sim.add_argument("--zipf-dst", type=_nonnegative_float, default=1.1)
     sim.add_argument("--reservoir", type=int, default=50_000)
 
     sweep = sub.add_parser("sweep", help="Run multiple PPS points and emit CSV")
-    sweep.add_argument("--mode", choices=["baseline", "overlay", "both"], default="both")
-    sweep.add_argument("--pps-list", required=True, help="Comma-separated PPS points, e.g. 10,100,1000")
+    sweep.add_argument(
+        "--mode", choices=["baseline", "overlay", "both"], default="both"
+    )
+    sweep.add_argument(
+        "--pps-list", required=True, help="Comma-separated PPS points, e.g. 10,100,1000"
+    )
     sweep.add_argument("--seed", type=int, default=1)
     sweep.add_argument("--zones", type=int, default=100)
     sweep.add_argument("--hubs", type=int, default=100)
@@ -61,7 +67,9 @@ def build_parser() -> argparse.ArgumentParser:
     return parser
 
 
-def _config_from_args(args: argparse.Namespace, *, mode: str, pps: float) -> SimulationConfig:
+def _config_from_args(
+    args: argparse.Namespace, *, mode: str, pps: float
+) -> SimulationConfig:
     return SimulationConfig(
         mode=mode,
         seed=args.seed,

@@ -9,11 +9,11 @@ class RepoWalker:
 
     def walk(self, fn, n=0):
         current_branch = self.repo.active_branch.name
-        commits = list(reversed(list(self.repo.iter_commits('HEAD'))))
+        commits = list(reversed(list(self.repo.iter_commits("HEAD"))))
         result_map = {}
         commit_map = {}
         i = 0
-        for commit in tqdm(commits, desc='Processing Commits'):
+        for commit in tqdm(commits, desc="Processing Commits"):
             self.repo.git.checkout(commit.hexsha, force=True)
             commit_map[commit.hexsha] = commit
             result_map[commit.hexsha] = fn(commit)

@@ -39,4 +39,3 @@ class ZipfChooser:
     def sample_index(self) -> int:
         u = self.rng.random()
         return bisect.bisect_left(self._cdf, u)
-

@@ -18,10 +18,12 @@ IGNORE_FOLDERS: list[str] = [
 
 lf = open("process.log", "w")
 
+
 def log(*args):
     r = json.dumps([*args]) + "\n"
     lf.write(r)
     lf.flush()
+
 
 chains = {}
 cdir = "./tmp/chain-registry"
@@ -64,8 +66,10 @@ def try_all_connections(chain, api_idx=0):
             return (False, [])
     return (True, conns)
 
+
 od = "data/chain_conns"
 os.makedirs(od, exist_ok=True)
+
 
 def retry_with_all_api(c):
     api_idx = 0
@@ -85,8 +89,10 @@ def retry_with_all_api(c):
             log(f"failed: {api_idx}", c["chain_name"])
             api_idx += 1
 
+
 for c in chains.values():
     retry_with_all_api(c)
+
 
 def try_client_state(chain, client_id, api_idx=0):
     api = chain["apis"]["rest"][api_idx]["address"]
@@ -98,15 +104,16 @@ def try_client_state(chain, client_id, api_idx=0):
         return r
     except Exception as e:
         log(str(e))
-        return None    
-    
+        return None
+
+
 def retry_cs_with_all(c, client_id, prefer=-1):
     ids = list(range(len(c["apis"]["rest"])))
     if prefer != -1:
         ids.remove(prefer)
         ids.insert(0, prefer)
 
-    for api_idx in ids: 
+    for api_idx in ids:
         r = try_client_state(c, client_id, api_idx)
         if r is not None:
             return r, api_idx
@@ -116,24 +123,26 @@ def retry_cs_with_all(c, client_id, prefer=-1):
     log("failed all cs:", c["chain_name"], client_id)
     return None, -1
 
+
 csd = "data/chain_cs"
 os.makedirs(csd, exist_ok=True)
+
 
 def get_all_cs(c):
     acs = {}
     name = c["chain_name"]
-    
+
     fn = f"{od}/{name}.json"
     if not path.exists(fn):
         return acs
-    
+
     with open(fn) as f:
         conns = json.load(f)
-    
+
     csl = set()
     for cx in conns:
         csl.add(cx["client_id"])
-    
+
     pref_now = 0
     for c_n in csl:
         r, pref = retry_cs_with_all(c, c_n, prefer=pref_now)
@@ -144,21 +153,25 @@ def get_all_cs(c):
     with open(f"{csd}/{name}.json", "w") as f:
         json.dump(acs, f)
 
-at = ['cryptoorgchain',
- 'cudos',
- 'decentr',
- 'gitopia',
- 'highbury',
- 'migaloo',
- 'realio',
- 'terra',
- 'unification']
+
+at = [
+    "cryptoorgchain",
+    "cudos",
+    "decentr",
+    "gitopia",
+    "highbury",
+    "migaloo",
+    "realio",
+    "terra",
+    "unification",
+]
 
 for c in chains.values():
     if c["chain_name"] in at:
         continue
     get_all_cs(c)
     print("got", c["chain_name"])
+
 
 def try_all_validators_rpc(chain, api_idx=0):
     api = chain["apis"]["rpc"][api_idx]["address"]
@@ -186,6 +199,7 @@ def try_all_validators_rpc(chain, api_idx=0):
             log(str(e))
             return (False, [])
     return (True, vset)
+
 
 def try_all_validators(chain, api_idx=0):
     api = chain["apis"]["rest"][api_idx]["address"]
@@ -217,8 +231,10 @@ def try_all_validators(chain, api_idx=0):
             return (False, [])
     return (True, vset)
 
+
 vsd = "data/chain_vs"
 os.makedirs(vsd, exist_ok=True)
+
 
 def retry_vs_with_all_rpc(c):
     api_idx = 0
@@ -238,6 +254,7 @@ def retry_vs_with_all_rpc(c):
             log(f"failed: {api_idx}", c["chain_name"])
             api_idx += 1
 
+
 def retry_vs_with_all_api(c):
     api_idx = 0
     while True:
@@ -255,6 +272,7 @@ def retry_vs_with_all_api(c):
         else:
             log(f"failed: {api_idx}", c["chain_name"])
             api_idx += 1
+
 
 # for c in chains.values():
 #     retry_vs_with_all_api(c)

@@ -55,7 +55,9 @@ class Chain:
         # Strictly-next block: tx at exact boundary lands in the next block.
         return int(submitted_at // self.block_time_s) + 1
 
-    def schedule_tx(self, tx_type: str, *, meta: dict[str, Any] | None = None) -> TxHandle:
+    def schedule_tx(
+        self, tx_type: str, *, meta: dict[str, Any] | None = None
+    ) -> TxHandle:
         submitted_at = float(self.env.now)
         block_height = self._next_block_height(submitted_at)
         while self._scheduled_in_block[block_height] >= self.tx_per_block:
@@ -142,7 +144,9 @@ class Relayer:
         self.relay_delay_s = relay_delay_s
         self._client_update_cache: dict[tuple[str, str, int], TxHandle] = {}
 
-    def ensure_client_update(self, *, src_chain: str, dst_chain: str, src_height: int) -> TxHandle:
+    def ensure_client_update(
+        self, *, src_chain: str, dst_chain: str, src_height: int
+    ) -> TxHandle:
         key = (src_chain, dst_chain, src_height)
         existing = self._client_update_cache.get(key)
         if existing is not None:
@@ -155,10 +159,14 @@ class Relayer:
         self._client_update_cache[key] = handle
         return handle
 
-    def relay_baseline(self, packet: Packet, *, latency: LatencyStats) -> simpy.events.Event:
+    def relay_baseline(
+        self, packet: Packet, *, latency: LatencyStats
+    ) -> simpy.events.Event:
         return self.env.process(self._relay_baseline(packet, latency=latency))
 
-    def relay_overlay(self, packet: Packet, *, latency: LatencyStats) -> simpy.events.Event:
+    def relay_overlay(
+        self, packet: Packet, *, latency: LatencyStats
+    ) -> simpy.events.Event:
         return self.env.process(self._relay_overlay(packet, latency=latency))
 
     def _relay_baseline(self, packet: Packet, *, latency: LatencyStats):
@@ -408,16 +416,8 @@ def format_result(result: SimulationResult) -> str:
     p99 = result.latency.quantile(0.99)
 
     mean_s = "n/a" if mean is None else f"{mean:.3f}s"
-    ci95_s = (
-        "n/a"
-        if ci95 is None
-        else f"[{ci95[0]:.3f}s,{ci95[1]:.3f}s]"
-    )
-    ci99_s = (
-        "n/a"
-        if ci99 is None
-        else f"[{ci99[0]:.3f}s,{ci99[1]:.3f}s]"
-    )
+    ci95_s = "n/a" if ci95 is None else f"[{ci95[0]:.3f}s,{ci95[1]:.3f}s]"
+    ci99_s = "n/a" if ci99 is None else f"[{ci99[0]:.3f}s,{ci99[1]:.3f}s]"
     p50_s = "n/a" if p50 is None else f"{p50:.3f}s"
     p90_s = "n/a" if p90 is None else f"{p90:.3f}s"
     p99_s = "n/a" if p99 is None else f"{p99:.3f}s"
