@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+package baton.mail;
+
+option go_package = "baton/x/mail/types";
+
+message Slot {
+    string from = 1;
+    repeated string msgs = 2;
+}
+
+message Inbox {
+    repeated Slot slots = 1;
+}
+
+message FromList {
+    repeated string senders = 1;
+}

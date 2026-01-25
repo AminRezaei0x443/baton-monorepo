@@ -1,0 +1,13 @@
+20 Chains optimal paths: lsa 120 235
+- auto flip 36 120 [C]
+- auto flip 36 100 [C]
+- auto flip 36 80 [X]
+- auto flip 36 60 [X]
+- auto flip 36 40 [X]
+
+20 Chains optimal paths: lsa 120 235
+- auto flip 36 120 [X]
+- auto flip 36 100 [X]
+- auto flip 36 80 [X]
+- auto flip 36 60 [X]
+- auto flip 36 40 [X]

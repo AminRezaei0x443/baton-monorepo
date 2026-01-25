@@ -1,0 +1,53 @@
+syntax = "proto3";
+
+package baton.splitter;
+
+option go_package = "baton/x/splitter/types";
+
+// Msg defines the Msg service.
+service Msg {
+  rpc CheckEndpoint (MsgCheckEndpoint) returns (MsgCheckEndpointResponse);
+  rpc Reserve       (MsgReserve      ) returns (MsgReserveResponse      );
+  rpc Split         (MsgSplit        ) returns (MsgSplitResponse        );
+}
+message ChannelChain {
+  string port     = 1;
+  string channel  = 2;
+  string chain    = 3;
+  bool   verified = 4;
+}
+
+message ChannelChainMap {
+  repeated ChannelChain values = 1;
+}
+
+message MsgCheckEndpoint {
+  string creator      = 1;
+  string base         = 2;
+  string base_port    = 3;
+  string compare      = 4;
+  string compare_port = 5;
+}
+
+message MsgCheckEndpointResponse {
+  bool same = 1;
+}
+
+message MsgReserve {
+  string creator    = 1;
+  string port       = 2;
+  string channel    = 3;
+  string bcryptHash = 4;
+}
+
+message MsgReserveResponse {}
+
+message MsgSplit {
+  string creator    = 1;
+  string data       = 2;
+  string dstChainId = 3;
+  repeated string channels  = 4;
+}
+
+message MsgSplitResponse {}
+

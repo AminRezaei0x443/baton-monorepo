@@ -1,0 +1,26 @@
+version: '3'
+
+services:
+  chain-a:
+    container_name: chain-a
+    # storage_opt:
+    #   size: '5G'
+    build:
+      context: .
+      dockerfile: Dockerfile.release
+      args:
+        CHAIN_ID: chain-a
+    volumes:
+        - ./logs:/go/logs:rw
+    networks:
+      baton-chain-net:
+        ipv4_address: 192.167.10.2
+
+
+networks:
+  baton-chain-net:
+    driver: bridge
+    ipam:
+      driver: default
+      config:
+        - subnet: 192.167.0.0/16

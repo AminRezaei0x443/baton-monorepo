@@ -1,0 +1,15 @@
+vue/node_modules
+vue/dist
+release/
+.idea/
+.vscode/
+.DS_Store
+x/ibcx-go/build/
+external/relayer/build/
+*.orig
+external/deploy/RelayerDeploy
+external/deploy/*.txt
+logs/
+shared/
+
+.raven/

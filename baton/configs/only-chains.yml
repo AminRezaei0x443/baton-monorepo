@@ -1,0 +1,54 @@
+version: '3'
+
+services:
+  chain0:
+    container_name: chain0
+    # storage_opt:
+    #   size: '5G'
+    build: .
+    volumes:
+        - ./logs:/go/logs:rw
+    networks:
+      baton-chain-net:
+        ipv4_address: 192.167.10.2
+
+  chain1:
+    container_name: chain1
+    # storage_opt:
+    #   size: '5G'
+    build: .
+    volumes:
+        - ./logs:/go/logs:rw
+    networks:
+      baton-chain-net:
+        ipv4_address: 192.167.10.3
+
+  chain2:
+    container_name: chain2
+    # storage_opt:
+    #   size: '5G'
+    build: .
+    volumes:
+        - ./logs:/go/logs:rw
+    networks:
+      baton-chain-net:
+        ipv4_address: 192.167.10.4
+  # chain3:
+  #   container_name: chain3
+  #   # storage_opt:
+  #   #   size: '5G'
+  #   build: .
+  #   volumes:
+  #       - ./logs:/go/logs:rw
+  #   networks:
+  #     baton-chain-net:
+  #       ipv4_address: 192.167.10.7
+
+
+networks:
+  baton-chain-net:
+    driver: bridge
+    ipam:
+      driver: default
+      config:
+        - subnet: 192.167.0.0/16

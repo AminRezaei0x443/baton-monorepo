@@ -1,0 +1,19 @@
+FROM golang:1.21-bullseye
+
+RUN mkdir -p /go/baton/
+COPY . /go/baton
+WORKDIR /go/baton/external/relayer/
+RUN make install
+RUN go install github.com/go-delve/delve/cmd/dlv@latest
+WORKDIR ..
+
+RUN apt update
+RUN apt-get update
+RUN apt-get install iproute2 -y
+RUN apt-get install iputils-ping -y
+
+COPY chain0-config.json ./chain-config.json
+
+EXPOSE 26656 26657 1317 9090 8545 8546 13490 443 80 8080
+
+CMD ["tail", "-f", "/dev/null"]

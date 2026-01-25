@@ -1,0 +1,1222 @@
+{cosmos1ham6mxtlzdtw62pp6tnuqv5kwuwktld8qar3mn 19999999959863989stake}
+relayer-8 : baton-1 : {"address":"cosmos1ham6mxtlzdtw62pp6tnuqv5kwuwktld8qar3mn","balance":"19999999959863989stake"}
+{cosmos1rzn8cflr74nt0d96sdqap6dxtn4alf98eeks05 9999999926734944stake}
+relayer-3 : baton-1 : {"address":"cosmos1rzn8cflr74nt0d96sdqap6dxtn4alf98eeks05","balance":"9999999926734944stake"}
+{cosmos1u2qynvx5ytv59fu2plj64f99ww04ljzl3pyfd2 9999999964273213stake}
+relayer-6 : baton-1 : {"address":"cosmos1u2qynvx5ytv59fu2plj64f99ww04ljzl3pyfd2","balance":"9999999964273213stake"}
+{cosmos1gzrzcw5xr4j84jp6mqre96wrth3rz2dwuwx9w4 9999999962481488stake}
+relayer-1 : baton-1 : {"address":"cosmos1gzrzcw5xr4j84jp6mqre96wrth3rz2dwuwx9w4","balance":"9999999962481488stake"}
+{cosmos18w0jx8n5luwc5fsdnk6nr8960m5ed7fdp4xk3t 19999999923965049stake}
+relayer-2 : baton-1 : {"address":"cosmos18w0jx8n5luwc5fsdnk6nr8960m5ed7fdp4xk3t","balance":"19999999923965049stake"}
+{cosmos15kwwngn805fazkrv9rqvqvxxuqpalj395fwefr 9999999923690834stake}
+relayer-5 : baton-1 : {"address":"cosmos15kwwngn805fazkrv9rqvqvxxuqpalj395fwefr","balance":"9999999923690834stake"}
+{cosmos1p2k32v63ajfyyn25af8rd7md7fhw53078rgs2m 9999999953773361stake}
+relayer-7 : baton-1 : {"address":"cosmos1p2k32v63ajfyyn25af8rd7md7fhw53078rgs2m","balance":"9999999953773361stake"}
+{cosmos1ayuv9wm808vxn0q9rjqe320wymlxzqzm8llxxf 19999999924389795stake}
+relayer-4 : baton-1 : {"address":"cosmos1ayuv9wm808vxn0q9rjqe320wymlxzqzm8llxxf","balance":"19999999924389795stake"}
+{cosmos1x8xdy5yqmyqpf6fex0rnr3xmw3ktaspq845e7r 10000000000000000stake}
+relayer-6 : baton-2 : {"address":"cosmos1x8xdy5yqmyqpf6fex0rnr3xmw3ktaspq845e7r","balance":"10000000000000000stake"}
+{cosmos16n87uuyempc4kr0tkgqcl0aahwgw9mam7wsgx0 19999999934351152stake}
+relayer-3 : baton-2 : {"address":"cosmos16n87uuyempc4kr0tkgqcl0aahwgw9mam7wsgx0","balance":"19999999934351152stake"}
+{cosmos1hcz42xqqw2jzzdflehlsrfnym6kettpc2kvuel 19999999929793041stake}
+relayer-8 : baton-2 : {"address":"cosmos1hcz42xqqw2jzzdflehlsrfnym6kettpc2kvuel","balance":"19999999929793041stake"}
+{cosmos1c7qcj8ccx97837ag4cdk9qg6d2nj39hr77k4cv 19999999975792376stake}
+relayer-1 : baton-2 : {"address":"cosmos1c7qcj8ccx97837ag4cdk9qg6d2nj39hr77k4cv","balance":"19999999975792376stake"}
+{cosmos1w37eh9jw829a3x7yxpjlfn4w4jnwjq08f8cqaa 19999999922538043stake}
+relayer-5 : baton-2 : {"address":"cosmos1w37eh9jw829a3x7yxpjlfn4w4jnwjq08f8cqaa","balance":"19999999922538043stake"}
+{cosmos1tcdxqs58wm8vhp6vm4turlzfld5gvushetx9ce 20000000000000000stake}
+relayer-2 : baton-2 : {"address":"cosmos1tcdxqs58wm8vhp6vm4turlzfld5gvushetx9ce","balance":"20000000000000000stake"}
+{cosmos1w96zp0dg8zyrzpzxn5uswq7n3fczl888h3z4r7 20000000000000000stake}
+relayer-7 : baton-2 : {"address":"cosmos1w96zp0dg8zyrzpzxn5uswq7n3fczl888h3z4r7","balance":"20000000000000000stake"}
+{cosmos1fuhw2ffxtugptlsnkv7w9grwq9mqhtu0mlckfs 10000000000000000stake}
+relayer-4 : baton-2 : {"address":"cosmos1fuhw2ffxtugptlsnkv7w9grwq9mqhtu0mlckfs","balance":"10000000000000000stake"}
+{cosmos1hznntmmgsu08f9n05c367vtcu2j6har33wl7ap 20000000000000000stake}
+relayer-6 : baton-3 : {"address":"cosmos1hznntmmgsu08f9n05c367vtcu2j6har33wl7ap","balance":"20000000000000000stake"}
+{cosmos1nk2ry8yuyvl4zrs6rp9zpwz6k2e7ytd3gfdsvj 20000000000000000stake}
+relayer-3 : baton-3 : {"address":"cosmos1nk2ry8yuyvl4zrs6rp9zpwz6k2e7ytd3gfdsvj","balance":"20000000000000000stake"}
+{cosmos1p4asn89wgne7hywel9l0slmdv6j33xxd98lhuw 10000000000000000stake}
+relayer-8 : baton-3 : {"address":"cosmos1p4asn89wgne7hywel9l0slmdv6j33xxd98lhuw","balance":"10000000000000000stake"}
+{cosmos17snhj0egqxjj0ymktgqwxs4vslk30j08x8sm49 9999999931895361stake}
+relayer-5 : baton-3 : {"address":"cosmos17snhj0egqxjj0ymktgqwxs4vslk30j08x8sm49","balance":"9999999931895361stake"}
+{cosmos1q4p4d82jsacrr8e0ttwethnaxff8x5sx2exzrw 19999999968826945stake}
+relayer-2 : baton-3 : {"address":"cosmos1q4p4d82jsacrr8e0ttwethnaxff8x5sx2exzrw","balance":"19999999968826945stake"}
+{cosmos1zw3ww3uqfs7ay885xr5nhtn9fmjf5lh4smevuu 9999999975259852stake}
+relayer-1 : baton-3 : {"address":"cosmos1zw3ww3uqfs7ay885xr5nhtn9fmjf5lh4smevuu","balance":"9999999975259852stake"}
+{cosmos18pdt6dzpq9wvetq7kgt5ynclxjqx6ew3gau60x 19999999898500443stake}
+relayer-4 : baton-3 : {"address":"cosmos18pdt6dzpq9wvetq7kgt5ynclxjqx6ew3gau60x","balance":"19999999898500443stake"}
+{cosmos1daez8s4dkm57r5d56lw72sxgn2s2sygsx5f8em 19999999927442588stake}
+relayer-7 : baton-3 : {"address":"cosmos1daez8s4dkm57r5d56lw72sxgn2s2sygsx5f8em","balance":"19999999927442588stake"}
+{cosmos1yqqwfmt5gv2c9h205t50fr5jgce45ysa378zz6 20000000000000000stake}
+relayer-3 : baton-4 : {"address":"cosmos1yqqwfmt5gv2c9h205t50fr5jgce45ysa378zz6","balance":"20000000000000000stake"}
+{cosmos155fsg3r6gf97padhn3n7x0j8pwh4tvdaw5wemq 9999999958670321stake}
+relayer-6 : baton-4 : {"address":"cosmos155fsg3r6gf97padhn3n7x0j8pwh4tvdaw5wemq","balance":"9999999958670321stake"}
+{cosmos1hz07fdmcylu67r4jmls4auv28zvedq3wa9n39a 10000000000000000stake}
+relayer-7 : baton-4 : {"address":"cosmos1hz07fdmcylu67r4jmls4auv28zvedq3wa9n39a","balance":"10000000000000000stake"}
+{cosmos13n020j0lqyww7utfqu5ten7s7lusn2z9pc63nh 10000000000000000stake}
+relayer-4 : baton-4 : {"address":"cosmos13n020j0lqyww7utfqu5ten7s7lusn2z9pc63nh","balance":"10000000000000000stake"}
+{cosmos19gdhxvjyr6ev330zl6spdhjnq7zca9877sgt0r 19999999945688447stake}
+relayer-8 : baton-4 : {"address":"cosmos19gdhxvjyr6ev330zl6spdhjnq7zca9877sgt0r","balance":"19999999945688447stake"}
+{cosmos1h2slq2x0wxzwccy4l90jx3n0ej3zarqlezsdn7 19999999949681935stake}
+relayer-5 : baton-4 : {"address":"cosmos1h2slq2x0wxzwccy4l90jx3n0ej3zarqlezsdn7","balance":"19999999949681935stake"}
+{cosmos1eexyrzrmlfdw8xhl7rc5cj4ncnfx3und39w373 19999999962487581stake}
+relayer-6 : baton-5 : {"address":"cosmos1eexyrzrmlfdw8xhl7rc5cj4ncnfx3und39w373","balance":"19999999962487581stake"}
+{cosmos1g2fujjswrh8rzc56348480nvkp9tgvyk77yz7x 19999999892836850stake}
+relayer-3 : baton-5 : {"address":"cosmos1g2fujjswrh8rzc56348480nvkp9tgvyk77yz7x","balance":"19999999892836850stake"}
+{cosmos19cjp9sjvvgaa0ed3rymtqm6c2a4ym5gprzvwag 9999999874058676stake}
+relayer-2 : baton-4 : {"address":"cosmos19cjp9sjvvgaa0ed3rymtqm6c2a4ym5gprzvwag","balance":"9999999874058676stake"}
+{cosmos1sqme3w8dkrrw7ev4hk5jy2676fxahkxxukn05q 19999999979639678stake}
+relayer-1 : baton-4 : {"address":"cosmos1sqme3w8dkrrw7ev4hk5jy2676fxahkxxukn05q","balance":"19999999979639678stake"}
+{cosmos1q6ttv3cpp6r39awt9l3l8mpmzhtlyruta4vcs7 10000000000000000stake}
+relayer-7 : baton-5 : {"address":"cosmos1q6ttv3cpp6r39awt9l3l8mpmzhtlyruta4vcs7","balance":"10000000000000000stake"}
+{cosmos175ylxyxytrsnmwe7amat3esym498dy8wysmp62 19999999931126294stake}
+relayer-4 : baton-5 : {"address":"cosmos175ylxyxytrsnmwe7amat3esym498dy8wysmp62","balance":"19999999931126294stake"}
+{cosmos14tderdscjzauahczq4nqk796uzqm9udxnflpth 10000000000000000stake}
+relayer-6 : baton-6 : {"address":"cosmos14tderdscjzauahczq4nqk796uzqm9udxnflpth","balance":"10000000000000000stake"}
+{cosmos1xytc30zufdhtq00sp600v57nu6lzpsuz3eru4c 10000000000000000stake}
+relayer-3 : baton-6 : {"address":"cosmos1xytc30zufdhtq00sp600v57nu6lzpsuz3eru4c","balance":"10000000000000000stake"}
+{cosmos1az3vwe7vussaqxf3uz3k3llwj6ppdquhcjzz7c 20000000000000000stake}
+relayer-5 : baton-5 : {"address":"cosmos1az3vwe7vussaqxf3uz3k3llwj6ppdquhcjzz7c","balance":"20000000000000000stake"}
+{cosmos107x202975kyprgnlu0xnexh4ql9yc6h7kyv6gj 9999999914320932stake}
+relayer-8 : baton-5 : {"address":"cosmos107x202975kyprgnlu0xnexh4ql9yc6h7kyv6gj","balance":"9999999914320932stake"}
+{cosmos1ta53ghusr6p7y7z38n0dmxfqplefs50xx6c982 9999999967644014stake}
+relayer-2 : baton-5 : {"address":"cosmos1ta53ghusr6p7y7z38n0dmxfqplefs50xx6c982","balance":"9999999967644014stake"}
+{cosmos17gzerr08hufet824rk0f3kuleu8nxq5tht0fn9 19999999974170690stake}
+relayer-1 : baton-5 : {"address":"cosmos17gzerr08hufet824rk0f3kuleu8nxq5tht0fn9","balance":"19999999974170690stake"}
+{cosmos1gzxz8x07h0vfkhkhmw2dzn7x4xtmg6qywv0acy 19999999897416388stake}
+relayer-4 : baton-6 : {"address":"cosmos1gzxz8x07h0vfkhkhmw2dzn7x4xtmg6qywv0acy","balance":"19999999897416388stake"}
+{cosmos1ur3dm3h70vp59gwnrf04jzk7efx6pxwkcwp233 19999999879739396stake}
+relayer-7 : baton-6 : {"address":"cosmos1ur3dm3h70vp59gwnrf04jzk7efx6pxwkcwp233","balance":"19999999879739396stake"}
+{cosmos1jdx8u70s2zytq2m2fv0eewnwqmh5652s6ftmfz 9999999913645861stake}
+relayer-6 : baton-7 : {"address":"cosmos1jdx8u70s2zytq2m2fv0eewnwqmh5652s6ftmfz","balance":"9999999913645861stake"}
+{cosmos10lvn9emd6492xwguzyqypu4g94r9wrz89e99gc 19999999958263549stake}
+relayer-3 : baton-7 : {"address":"cosmos10lvn9emd6492xwguzyqypu4g94r9wrz89e99gc","balance":"19999999958263549stake"}
+{cosmos1ka0zsf4ca5a62t7hq0mer48h2hjs5dvem6w485 20000000000000000stake}
+relayer-5 : baton-6 : {"address":"cosmos1ka0zsf4ca5a62t7hq0mer48h2hjs5dvem6w485","balance":"20000000000000000stake"}
+{cosmos1jtctl44q3479ganmulsdgz0mgw8u6405t3sesp 19999999941575519stake}
+relayer-8 : baton-6 : {"address":"cosmos1jtctl44q3479ganmulsdgz0mgw8u6405t3sesp","balance":"19999999941575519stake"}
+{cosmos1a8rdzmyrz2qnz5n7fkpj8w8ajt2ys0tsfqzy53 9999999941268731stake}
+relayer-2 : baton-6 : {"address":"cosmos1a8rdzmyrz2qnz5n7fkpj8w8ajt2ys0tsfqzy53","balance":"9999999941268731stake"}
+{cosmos1rzn0jfm0ym6uzp2d2jc0s6nfsq5n3n2mne6mpt 20000000000000000stake}
+relayer-4 : baton-7 : {"address":"cosmos1rzn0jfm0ym6uzp2d2jc0s6nfsq5n3n2mne6mpt","balance":"20000000000000000stake"}
+{cosmos1lwwhu63qz7d0msugak9v3pqvqa937pc462ps2q 19999999907160092stake}
+relayer-7 : baton-7 : {"address":"cosmos1lwwhu63qz7d0msugak9v3pqvqa937pc462ps2q","balance":"19999999907160092stake"}
+{cosmos17h5469xfy4djq6zmtekfac6r0ye7f2c9x8p4kc 20000000000000000stake}
+relayer-1 : baton-6 : {"address":"cosmos17h5469xfy4djq6zmtekfac6r0ye7f2c9x8p4kc","balance":"20000000000000000stake"}
+{cosmos1rckk5cc98u0z4dxa4kjjeuflhk4avefzqna3lr 20000000000000000stake}
+relayer-3 : baton-8 : {"address":"cosmos1rckk5cc98u0z4dxa4kjjeuflhk4avefzqna3lr","balance":"20000000000000000stake"}
+{cosmos1qmkxrufqggvc7cqp4uqmef5qql7x60gqyqq8n3 9999999881440893stake}
+relayer-6 : baton-8 : {"address":"cosmos1qmkxrufqggvc7cqp4uqmef5qql7x60gqyqq8n3","balance":"9999999881440893stake"}
+{cosmos128zdg2tkus40mz0sqvqy7rulffgxvjkdry4n7s 20000000000000000stake}
+relayer-8 : baton-7 : {"address":"cosmos128zdg2tkus40mz0sqvqy7rulffgxvjkdry4n7s","balance":"20000000000000000stake"}
+{cosmos1r3tt9ga76332txxes3907ksv8svaca06qwkx33 9999999957424397stake}
+relayer-5 : baton-7 : {"address":"cosmos1r3tt9ga76332txxes3907ksv8svaca06qwkx33","balance":"9999999957424397stake"}
+{cosmos17pjf0rwgv99gzpcrmjtv6e4q3wcrfs84nckhkt 10000000000000000stake}
+relayer-2 : baton-7 : {"address":"cosmos17pjf0rwgv99gzpcrmjtv6e4q3wcrfs84nckhkt","balance":"10000000000000000stake"}
+{cosmos1trx52x6vd4nfglee7v8shddq6l0x64xx7qcf2h 9999999939327457stake}
+relayer-7 : baton-8 : {"address":"cosmos1trx52x6vd4nfglee7v8shddq6l0x64xx7qcf2h","balance":"9999999939327457stake"}
+{cosmos13x337dyv6t69mu6m6pr5xu7qmu7mgk3t6x9k2s 10000000000000000stake}
+relayer-4 : baton-8 : {"address":"cosmos13x337dyv6t69mu6m6pr5xu7qmu7mgk3t6x9k2s","balance":"10000000000000000stake"}
+{cosmos1hmvn6zr7gz490kad2sqxw4sd8em99kmqx4hlsh 20000000000000000stake}
+relayer-1 : baton-7 : {"address":"cosmos1hmvn6zr7gz490kad2sqxw4sd8em99kmqx4hlsh","balance":"20000000000000000stake"}
+{cosmos13emh5yu3p5876cq78h7hldmz2v4vvsm5dkx2ap 20000000000000000stake}
+relayer-3 : baton-9 : {"address":"cosmos13emh5yu3p5876cq78h7hldmz2v4vvsm5dkx2ap","balance":"20000000000000000stake"}
+{cosmos1xanndcg87vkfvzv9fy6qwshhrjl86pwsdkp0ww 9999999944284540stake}
+relayer-6 : baton-9 : {"address":"cosmos1xanndcg87vkfvzv9fy6qwshhrjl86pwsdkp0ww","balance":"9999999944284540stake"}
+{cosmos1ye6cdw3a8gj0ttjcnwukflutk3g2l4n52gjcht 10000000000000000stake}
+relayer-5 : baton-8 : {"address":"cosmos1ye6cdw3a8gj0ttjcnwukflutk3g2l4n52gjcht","balance":"10000000000000000stake"}
+{cosmos1zg5lwu82t2wcafrzsld8ygcr9rrnwuk6q0jpdl 19999999913244377stake}
+relayer-8 : baton-8 : {"address":"cosmos1zg5lwu82t2wcafrzsld8ygcr9rrnwuk6q0jpdl","balance":"19999999913244377stake"}
+{cosmos1wm04laktdxmkwzs2egpkz64g06xffgxkf2wq7j 10000000000000000stake}
+relayer-2 : baton-8 : {"address":"cosmos1wm04laktdxmkwzs2egpkz64g06xffgxkf2wq7j","balance":"10000000000000000stake"}
+{cosmos1w5wxn83mm8hnvnq5w8m0g7lr8qd32wd8hdq0a3 9999999953396327stake}
+relayer-7 : baton-9 : {"address":"cosmos1w5wxn83mm8hnvnq5w8m0g7lr8qd32wd8hdq0a3","balance":"9999999953396327stake"}
+{cosmos1u8p2v36e9j8utr3u0p84e708v4p7k0gegn6xf3 19999999952060039stake}
+relayer-4 : baton-9 : {"address":"cosmos1u8p2v36e9j8utr3u0p84e708v4p7k0gegn6xf3","balance":"19999999952060039stake"}
+{cosmos1qkc9h7quc4ywtvhyf0fk85yu9gaewe6u3n2aat 19999999985367033stake}
+relayer-1 : baton-8 : {"address":"cosmos1qkc9h7quc4ywtvhyf0fk85yu9gaewe6u3n2aat","balance":"19999999985367033stake"}
+{cosmos1nkl3hcef033phjlf3ryx3rh2rtzd228wympykq 19999999897859698stake}
+relayer-3 : baton-10 : {"address":"cosmos1nkl3hcef033phjlf3ryx3rh2rtzd228wympykq","balance":"19999999897859698stake"}
+{cosmos1ky98fkckh76hdh4n8ncafg40xzr4wmcn8eusjv 9999999892076398stake}
+relayer-6 : baton-10 : {"address":"cosmos1ky98fkckh76hdh4n8ncafg40xzr4wmcn8eusjv","balance":"9999999892076398stake"}
+{cosmos1jjcvv0gaymq7zcvh3x7aat2mghzu20pr3lhskg 9999999900467957stake}
+relayer-5 : baton-9 : {"address":"cosmos1jjcvv0gaymq7zcvh3x7aat2mghzu20pr3lhskg","balance":"9999999900467957stake"}
+{cosmos16gkvdrd240h4t59ws6j3hn2daw6qwtlye6mgvu 19999999957174890stake}
+relayer-8 : baton-9 : {"address":"cosmos16gkvdrd240h4t59ws6j3hn2daw6qwtlye6mgvu","balance":"19999999957174890stake"}
+{cosmos1hww82l88qutd649dz5p6unw6rh08ygh4ywfu9q 20000000000000000stake}
+relayer-2 : baton-9 : {"address":"cosmos1hww82l88qutd649dz5p6unw6rh08ygh4ywfu9q","balance":"20000000000000000stake"}
+{cosmos1ww7rgnqdafy8l0mcchgz6vwq07t72ce5vs8d4l 9999999915632900stake}
+relayer-7 : baton-10 : {"address":"cosmos1ww7rgnqdafy8l0mcchgz6vwq07t72ce5vs8d4l","balance":"9999999915632900stake"}
+{cosmos1dtrzfvp6f5rjpesjxcy5x5ywcnu0uelaf3z2yr 19999999947595449stake}
+relayer-4 : baton-10 : {"address":"cosmos1dtrzfvp6f5rjpesjxcy5x5ywcnu0uelaf3z2yr","balance":"19999999947595449stake"}
+{cosmos19gktjwx2strlgvuuwe8uyaml254vwpt3t220zn 9999999898865354stake}
+relayer-5 : baton-10 : {"address":"cosmos19gktjwx2strlgvuuwe8uyaml254vwpt3t220zn","balance":"9999999898865354stake"}
+{cosmos1q8mdvf3ul26cmvxngrf6kf57hatejtelnn74l0 20000000000000000stake}
+relayer-6 : baton-11 : {"address":"cosmos1q8mdvf3ul26cmvxngrf6kf57hatejtelnn74l0","balance":"20000000000000000stake"}
+{cosmos1smqk4x735n386tagdypc0fa93fcngsllea8njz 19999999939030465stake}
+relayer-3 : baton-11 : {"address":"cosmos1smqk4x735n386tagdypc0fa93fcngsllea8njz","balance":"19999999939030465stake"}
+{cosmos1xhzxvhdufakt6hhsxn8xka6yfzj4x80w98e3p4 19999999877835029stake}
+relayer-8 : baton-10 : {"address":"cosmos1xhzxvhdufakt6hhsxn8xka6yfzj4x80w98e3p4","balance":"19999999877835029stake"}
+{cosmos1csrsh5nnsdw5ntnnxcxpkug020k0vcpzvml42x 9999999961184199stake}
+relayer-2 : baton-10 : {"address":"cosmos1csrsh5nnsdw5ntnnxcxpkug020k0vcpzvml42x","balance":"9999999961184199stake"}
+{cosmos1dxwtdtgadmnl70lg096p609prstv3xfqxe5rza 19999999952412442stake}
+relayer-7 : baton-11 : {"address":"cosmos1dxwtdtgadmnl70lg096p609prstv3xfqxe5rza","balance":"19999999952412442stake"}
+{cosmos1xdg5rgh02wkefhfz0kmpg23p0neg5ewrf3nnvk 9999999943081853stake}
+relayer-4 : baton-11 : {"address":"cosmos1xdg5rgh02wkefhfz0kmpg23p0neg5ewrf3nnvk","balance":"9999999943081853stake"}
+{cosmos1tlp7xuz5hrua555c2hy97v4h8l8le8ptphk5a6 10000000000000000stake}
+relayer-5 : baton-11 : {"address":"cosmos1tlp7xuz5hrua555c2hy97v4h8l8le8ptphk5a6","balance":"10000000000000000stake"}
+{cosmos1v2al2242psjtp2pnzh7zzq4c4n8290yc9rhz4p 19999999887381736stake}
+relayer-3 : baton-12 : {"address":"cosmos1v2al2242psjtp2pnzh7zzq4c4n8290yc9rhz4p","balance":"19999999887381736stake"}
+{cosmos127xz23ga4r6snnnu4afw3ayq3rfths4mxk93v2 19999999875023659stake}
+relayer-6 : baton-12 : {"address":"cosmos127xz23ga4r6snnnu4afw3ayq3rfths4mxk93v2","balance":"19999999875023659stake"}
+{cosmos1qlt3a9d2qhl8ar3sfaqnzqw7dh6mfkxzer2v5a 19999999963497771stake}
+relayer-1 : baton-9 : {"address":"cosmos1qlt3a9d2qhl8ar3sfaqnzqw7dh6mfkxzer2v5a","balance":"19999999963497771stake"}
+{cosmos1c0wff5mzep6t7hzghs7drxe39ltrdja6zhmn07 10000000000000000stake}
+relayer-8 : baton-11 : {"address":"cosmos1c0wff5mzep6t7hzghs7drxe39ltrdja6zhmn07","balance":"10000000000000000stake"}
+{cosmos1s2wcvrgmnegg6esrmh9uge8ptf38gl5akm3jwy 10000000000000000stake}
+relayer-2 : baton-11 : {"address":"cosmos1s2wcvrgmnegg6esrmh9uge8ptf38gl5akm3jwy","balance":"10000000000000000stake"}
+{cosmos1frd2gn66q8zsa6grpu45d7c8rl9fq9vtrsmf70 9999999878920534stake}
+relayer-6 : baton-13 : {"address":"cosmos1frd2gn66q8zsa6grpu45d7c8rl9fq9vtrsmf70","balance":"9999999878920534stake"}
+{cosmos1ltkkj8pc3pnf23n239jwuuvu73mk9kec2qg94l 10000000000000000stake}
+relayer-3 : baton-13 : {"address":"cosmos1ltkkj8pc3pnf23n239jwuuvu73mk9kec2qg94l","balance":"10000000000000000stake"}
+{cosmos1pqs29kmdx8hrfsw7n58yfkl25smpzg0dpsv9z7 10000000000000000stake}
+relayer-7 : baton-12 : {"address":"cosmos1pqs29kmdx8hrfsw7n58yfkl25smpzg0dpsv9z7","balance":"10000000000000000stake"}
+{cosmos1uutlqr8x942f8j9xvvargdzt5xqskdzr0j2tpr 20000000000000000stake}
+relayer-4 : baton-12 : {"address":"cosmos1uutlqr8x942f8j9xvvargdzt5xqskdzr0j2tpr","balance":"20000000000000000stake"}
+{cosmos16fx4cakkj7qq46ct76arav76rg53r6yrf7e3jv 20000000000000000stake}
+relayer-5 : baton-12 : {"address":"cosmos16fx4cakkj7qq46ct76arav76rg53r6yrf7e3jv","balance":"20000000000000000stake"}
+{cosmos18mx2pt3hwcwwx2qfv4jhlsn6ekjt6lgutz8gm4 9999999950991128stake}
+relayer-8 : baton-12 : {"address":"cosmos18mx2pt3hwcwwx2qfv4jhlsn6ekjt6lgutz8gm4","balance":"9999999950991128stake"}
+{cosmos1fcj3kqajfrlesq0ls8h5l388m5lk7l2nr39ryq 19999999972784151stake}
+relayer-1 : baton-10 : {"address":"cosmos1fcj3kqajfrlesq0ls8h5l388m5lk7l2nr39ryq","balance":"19999999972784151stake"}
+{cosmos1s62e0l3pjw7ykrdd6wd7k96d9gww9dv2a5n6e9 19999999959258170stake}
+relayer-3 : baton-14 : {"address":"cosmos1s62e0l3pjw7ykrdd6wd7k96d9gww9dv2a5n6e9","balance":"19999999959258170stake"}
+{cosmos1aeyx99sg7p7vjw2l2pck5tsvtr9puwqvt46ux2 9999999946765331stake}
+relayer-6 : baton-14 : {"address":"cosmos1aeyx99sg7p7vjw2l2pck5tsvtr9puwqvt46ux2","balance":"9999999946765331stake"}
+{cosmos1uxxj35cylxl27drhke2x5ehphdwu6dseud4x3e 9999999939617649stake}
+relayer-2 : baton-12 : {"address":"cosmos1uxxj35cylxl27drhke2x5ehphdwu6dseud4x3e","balance":"9999999939617649stake"}
+{cosmos1z0e43mv32usfjcgyw4e0rhm9jnh8lyhf0kqcnd 19999999891657489stake}
+relayer-7 : baton-13 : {"address":"cosmos1z0e43mv32usfjcgyw4e0rhm9jnh8lyhf0kqcnd","balance":"19999999891657489stake"}
+{cosmos13ezvj34v6xhvsltq0y0hazrav7g0zgjlc0avzl 19999999889261574stake}
+relayer-4 : baton-13 : {"address":"cosmos13ezvj34v6xhvsltq0y0hazrav7g0zgjlc0avzl","balance":"19999999889261574stake"}
+{cosmos1y4ut74rxm7uwdchejjl2k7ffuj6t8mj7mayx9d 10000000000000000stake}
+relayer-5 : baton-13 : {"address":"cosmos1y4ut74rxm7uwdchejjl2k7ffuj6t8mj7mayx9d","balance":"10000000000000000stake"}
+{cosmos10uca7f0jxf8guce3m5ttw9y3v40ek5hpw33jg6 10000000000000000stake}
+relayer-2 : baton-13 : {"address":"cosmos10uca7f0jxf8guce3m5ttw9y3v40ek5hpw33jg6","balance":"10000000000000000stake"}
+{cosmos1xuzrrp65kvvzl5y54zm9mgamr65djh90zzk5pp 19999999958242977stake}
+relayer-6 : baton-15 : {"address":"cosmos1xuzrrp65kvvzl5y54zm9mgamr65djh90zzk5pp","balance":"19999999958242977stake"}
+{cosmos17h3munxz9kc4ycapmxas46af0ez806lm0s8v3d 9999999941271601stake}
+relayer-3 : baton-15 : {"address":"cosmos17h3munxz9kc4ycapmxas46af0ez806lm0s8v3d","balance":"9999999941271601stake"}
+{cosmos1sjj57g3m7aved7ygmc7lspm5zesure43nvl78j 9999999950556225stake}
+relayer-7 : baton-14 : {"address":"cosmos1sjj57g3m7aved7ygmc7lspm5zesure43nvl78j","balance":"9999999950556225stake"}
+{cosmos16lmvph7qezsl9hz29umfjkhnm9ecz067ycepdj 19999999952372457stake}
+relayer-4 : baton-14 : {"address":"cosmos16lmvph7qezsl9hz29umfjkhnm9ecz067ycepdj","balance":"19999999952372457stake"}
+{cosmos10gm7x65hzvzum8ec7h5clxqgyku0wz6uyq37ve 10000000000000000stake}
+relayer-8 : baton-13 : {"address":"cosmos10gm7x65hzvzum8ec7h5clxqgyku0wz6uyq37ve","balance":"10000000000000000stake"}
+{cosmos1rcyv3t2yqr4mdm2w8ysc63udyxc7225crujh9c 9999999955740644stake}
+relayer-5 : baton-14 : {"address":"cosmos1rcyv3t2yqr4mdm2w8ysc63udyxc7225crujh9c","balance":"9999999955740644stake"}
+{cosmos1xy3du0z7s869mye6mn5dw26r2g4had2ph7cjnr 10000000000000000stake}
+relayer-1 : baton-11 : {"address":"cosmos1xy3du0z7s869mye6mn5dw26r2g4had2ph7cjnr","balance":"10000000000000000stake"}
+{cosmos1mkl0h8avmz2qmmt4we5kkw0fhwv4lk7m9p9v8a 19999999966287303stake}
+relayer-2 : baton-14 : {"address":"cosmos1mkl0h8avmz2qmmt4we5kkw0fhwv4lk7m9p9v8a","balance":"19999999966287303stake"}
+{cosmos13y6a2e5fqkz68tw0y84eswgfhmkvjpf067xqun 20000000000000000stake}
+relayer-3 : baton-16 : {"address":"cosmos13y6a2e5fqkz68tw0y84eswgfhmkvjpf067xqun","balance":"20000000000000000stake"}
+{cosmos1tne6lkj2p09dq4uhpefm27vzzzrvrseeq0skjf 10000000000000000stake}
+relayer-6 : baton-16 : {"address":"cosmos1tne6lkj2p09dq4uhpefm27vzzzrvrseeq0skjf","balance":"10000000000000000stake"}
+{cosmos18eunru3m6k8hdsq8cdae2xx6jqe6a8xstd3q42 9999999965136136stake}
+relayer-8 : baton-14 : {"address":"cosmos18eunru3m6k8hdsq8cdae2xx6jqe6a8xstd3q42","balance":"9999999965136136stake"}
+{cosmos1mhvmjj4sed7vax24m2685m7kqylp7kfzks7fwu 20000000000000000stake}
+relayer-5 : baton-15 : {"address":"cosmos1mhvmjj4sed7vax24m2685m7kqylp7kfzks7fwu","balance":"20000000000000000stake"}
+{cosmos1lw0cxwt8jcmccqutu7ahyelvlnqz0w59m7lz5z 19999999960172691stake}
+relayer-4 : baton-15 : {"address":"cosmos1lw0cxwt8jcmccqutu7ahyelvlnqz0w59m7lz5z","balance":"19999999960172691stake"}
+{cosmos1m7nyje5ceppnhwnj05n3g2ju4zsepp5m9n6ye3 9999999943210407stake}
+relayer-7 : baton-15 : {"address":"cosmos1m7nyje5ceppnhwnj05n3g2ju4zsepp5m9n6ye3","balance":"9999999943210407stake"}
+{cosmos13sy2q46fwmncnufee39q5rrlsa5m64rcageew2 19999999977008343stake}
+relayer-1 : baton-12 : {"address":"cosmos13sy2q46fwmncnufee39q5rrlsa5m64rcageew2","balance":"19999999977008343stake"}
+{cosmos1s0vvgg9nnm496zgmccsukdgmvrj45dv3gjzcdm 19999999960149007stake}
+relayer-2 : baton-15 : {"address":"cosmos1s0vvgg9nnm496zgmccsukdgmvrj45dv3gjzcdm","balance":"19999999960149007stake"}
+{cosmos1uuhxmg0exqc5lhz9yhm86mr5gys2rju4jxw5em 10000000000000000stake}
+relayer-3 : baton-17 : {"address":"cosmos1uuhxmg0exqc5lhz9yhm86mr5gys2rju4jxw5em","balance":"10000000000000000stake"}
+{cosmos1zwckx93t6yzeurhuc86hlj8essdgdz7x4ecr79 20000000000000000stake}
+relayer-6 : baton-17 : {"address":"cosmos1zwckx93t6yzeurhuc86hlj8essdgdz7x4ecr79","balance":"20000000000000000stake"}
+{cosmos1ljytyp0zwf7pceck6elz86tx5d97qaq90urprt 9999999915199773stake}
+relayer-8 : baton-15 : {"address":"cosmos1ljytyp0zwf7pceck6elz86tx5d97qaq90urprt","balance":"9999999915199773stake"}
+{cosmos1k8ffd2m58kje5cffm3xdmnn6ze4qxv7n7gql3c 20000000000000000stake}
+relayer-1 : baton-13 : {"address":"cosmos1k8ffd2m58kje5cffm3xdmnn6ze4qxv7n7gql3c","balance":"20000000000000000stake"}
+{cosmos1t4ml7uhpweaj4kv36hnqj8h336vm4gvmufy67m 9999999951804015stake}
+relayer-4 : baton-16 : {"address":"cosmos1t4ml7uhpweaj4kv36hnqj8h336vm4gvmufy67m","balance":"9999999951804015stake"}
+{cosmos1n9nsdl6eu2k7zlvqv7wd25t595jz2r9p0ktxf2 10000000000000000stake}
+relayer-7 : baton-16 : {"address":"cosmos1n9nsdl6eu2k7zlvqv7wd25t595jz2r9p0ktxf2","balance":"10000000000000000stake"}
+{cosmos1m7qeetmyzug2u7mzz9j3qg8t8wkjaz0ny8tkr4 19999999853860201stake}
+relayer-5 : baton-16 : {"address":"cosmos1m7qeetmyzug2u7mzz9j3qg8t8wkjaz0ny8tkr4","balance":"19999999853860201stake"}
+{cosmos1tsywcyr0jqacgms88sfjrk0py39r6zuxeed2xy 19999999931054196stake}
+relayer-2 : baton-16 : {"address":"cosmos1tsywcyr0jqacgms88sfjrk0py39r6zuxeed2xy","balance":"19999999931054196stake"}
+{cosmos1t9xl0kd37mz024n62dpg4ggewekv4f55lknqvm 19999999938649798stake}
+relayer-5 : baton-17 : {"address":"cosmos1t9xl0kd37mz024n62dpg4ggewekv4f55lknqvm","balance":"19999999938649798stake"}
+{cosmos1lp9d2klayy5pndkkn3443p7fmz3vutj6vw4kjy 9999999958458960stake}
+relayer-6 : baton-18 : {"address":"cosmos1lp9d2klayy5pndkkn3443p7fmz3vutj6vw4kjy","balance":"9999999958458960stake"}
+{cosmos1mn44f5qrwy75qp7rtercsln4c5ddenhpv0ghvr 19999999947837730stake}
+relayer-3 : baton-18 : {"address":"cosmos1mn44f5qrwy75qp7rtercsln4c5ddenhpv0ghvr","balance":"19999999947837730stake"}
+{cosmos1r6ncnmxpcqd58aq0hlukrmtnp0ytkqnpv4ctxe 19999999962047292stake}
+relayer-4 : baton-17 : {"address":"cosmos1r6ncnmxpcqd58aq0hlukrmtnp0ytkqnpv4ctxe","balance":"19999999962047292stake"}
+{cosmos1zcz448r4d4vmj8kzluzvme98tuc2d5aa3eet33 9999999964800860stake}
+relayer-7 : baton-17 : {"address":"cosmos1zcz448r4d4vmj8kzluzvme98tuc2d5aa3eet33","balance":"9999999964800860stake"}
+{cosmos1agsmaefzz26jv0zh5xzt2vhryscxtwe8fgyfdp 19999999981417772stake}
+relayer-1 : baton-14 : {"address":"cosmos1agsmaefzz26jv0zh5xzt2vhryscxtwe8fgyfdp","balance":"19999999981417772stake"}
+{cosmos1un9mpa9pslukd850tqkl5q6dqmlmw2twcnxmvz 20000000000000000stake}
+relayer-8 : baton-16 : {"address":"cosmos1un9mpa9pslukd850tqkl5q6dqmlmw2twcnxmvz","balance":"20000000000000000stake"}
+{cosmos1ehnj7xgam86v0u2keepp2d42lxhgpug0yf33fp 9999999964271669stake}
+relayer-2 : baton-17 : {"address":"cosmos1ehnj7xgam86v0u2keepp2d42lxhgpug0yf33fp","balance":"9999999964271669stake"}
+{cosmos15z4y4e0suzkvasfz0krc4tlyr7n3mumnvcrj2n 9999999941511835stake}
+relayer-3 : baton-19 : {"address":"cosmos15z4y4e0suzkvasfz0krc4tlyr7n3mumnvcrj2n","balance":"9999999941511835stake"}
+{cosmos1lkn08myv72cuhzcdyk8wvaazgd6yafxw307gwu 20000000000000000stake}
+relayer-6 : baton-19 : {"address":"cosmos1lkn08myv72cuhzcdyk8wvaazgd6yafxw307gwu","balance":"20000000000000000stake"}
+{cosmos100e09jg506ccxk3cjqrd9jhnr5u4k4g9jrzsp8 9999999959030136stake}
+relayer-5 : baton-18 : {"address":"cosmos100e09jg506ccxk3cjqrd9jhnr5u4k4g9jrzsp8","balance":"9999999959030136stake"}
+{cosmos1p8r0ts2u4m44c6wx2ra3upup63ymm7l8nfmqrc 9999999958071767stake}
+relayer-4 : baton-18 : {"address":"cosmos1p8r0ts2u4m44c6wx2ra3upup63ymm7l8nfmqrc","balance":"9999999958071767stake"}
+{cosmos15qxdr9tp2j8knm4wmkwm78z6aj8xfulpj7trwf 19999999921124041stake}
+relayer-7 : baton-18 : {"address":"cosmos15qxdr9tp2j8knm4wmkwm78z6aj8xfulpj7trwf","balance":"19999999921124041stake"}
+{cosmos1zmsqqqgfep8qya0ynu7yyzxcjx7knd775u0kqs 9999999978600043stake}
+relayer-1 : baton-15 : {"address":"cosmos1zmsqqqgfep8qya0ynu7yyzxcjx7knd775u0kqs","balance":"9999999978600043stake"}
+{cosmos1c2mjnsyh5meurxu3qc2q2x8x9s9ngzm9kddqwz 9999999908090923stake}
+relayer-8 : baton-17 : {"address":"cosmos1c2mjnsyh5meurxu3qc2q2x8x9s9ngzm9kddqwz","balance":"9999999908090923stake"}
+{cosmos1wwsdkmfr6apju0e2kmkfnq9lczxn2umjp49uyt 9999999903889915stake}
+relayer-2 : baton-18 : {"address":"cosmos1wwsdkmfr6apju0e2kmkfnq9lczxn2umjp49uyt","balance":"9999999903889915stake"}
+{cosmos17lfhpx4ewx20c0jufafjttrszrn07yzl8fd02s 19999999886865661stake}
+relayer-5 : baton-19 : {"address":"cosmos17lfhpx4ewx20c0jufafjttrszrn07yzl8fd02s","balance":"19999999886865661stake"}
+{cosmos1a5r0crd8sm673nm0kzl65av0tqdxkrypanf6r8 9999999920562293stake}
+relayer-4 : baton-19 : {"address":"cosmos1a5r0crd8sm673nm0kzl65av0tqdxkrypanf6r8","balance":"9999999920562293stake"}
+{cosmos1gc0et3lxdz9eq8yxvyndzhgn88rlzejsvtmrla 10000000000000000stake}
+relayer-7 : baton-19 : {"address":"cosmos1gc0et3lxdz9eq8yxvyndzhgn88rlzejsvtmrla","balance":"10000000000000000stake"}
+{cosmos15xgqxhf74a6d39zpqtexdwga26ngfmc0c22qjx 9999999946314547stake}
+relayer-6 : baton-20 : {"address":"cosmos15xgqxhf74a6d39zpqtexdwga26ngfmc0c22qjx","balance":"9999999946314547stake"}
+{cosmos1mfz7g2xg9zdgyf0xxan9hez78kp6wv5c2440ut 10000000000000000stake}
+relayer-3 : baton-20 : {"address":"cosmos1mfz7g2xg9zdgyf0xxan9hez78kp6wv5c2440ut","balance":"10000000000000000stake"}
+{cosmos1qd6ppvysqqzkud608d2re8t3g3d8ayw3gdp8u6 20000000000000000stake}
+relayer-1 : baton-16 : {"address":"cosmos1qd6ppvysqqzkud608d2re8t3g3d8ayw3gdp8u6","balance":"20000000000000000stake"}
+{cosmos1l4szjt83lj5drjgx3cee54wgp7afqtem9qtgwe 19999999951965385stake}
+relayer-8 : baton-18 : {"address":"cosmos1l4szjt83lj5drjgx3cee54wgp7afqtem9qtgwe","balance":"19999999951965385stake"}
+{cosmos1wytuu0zctufm0vgds3z5m3zldgsx6zky3hp53z 10000000000000000stake}
+relayer-2 : baton-19 : {"address":"cosmos1wytuu0zctufm0vgds3z5m3zldgsx6zky3hp53z","balance":"10000000000000000stake"}
+{cosmos16jlsen40rayxqf6nsjyn2n489s868r354c48tl 19999999952515736stake}
+relayer-5 : baton-20 : {"address":"cosmos16jlsen40rayxqf6nsjyn2n489s868r354c48tl","balance":"19999999952515736stake"}
+{cosmos1u3anjyz0mv4dcu2kmcms25d5tzha0z6ljclj00 10000000000000000stake}
+relayer-8 : baton-19 : {"address":"cosmos1u3anjyz0mv4dcu2kmcms25d5tzha0z6ljclj00","balance":"10000000000000000stake"}
+{cosmos1t9gqn8095w0qadnv92dfgkvjet07jja87q0pa6 9999999956206992stake}
+relayer-4 : baton-20 : {"address":"cosmos1t9gqn8095w0qadnv92dfgkvjet07jja87q0pa6","balance":"9999999956206992stake"}
+{cosmos19tt769ppknftdn8jp7dcqadc5wskk7ak34pa6j 20000000000000000stake}
+relayer-7 : baton-20 : {"address":"cosmos19tt769ppknftdn8jp7dcqadc5wskk7ak34pa6j","balance":"20000000000000000stake"}
+{cosmos14hmse6qk9k296s67cgmfnvmpfgdx0rd2w7ujr8 19999999979004053stake}
+relayer-1 : baton-17 : {"address":"cosmos14hmse6qk9k296s67cgmfnvmpfgdx0rd2w7ujr8","balance":"19999999979004053stake"}
+{cosmos1jvfzecgtsyq2awuydjp53wv669d2dws0epmzwe 10000000000000000stake}
+relayer-2 : baton-20 : {"address":"cosmos1jvfzecgtsyq2awuydjp53wv669d2dws0epmzwe","balance":"10000000000000000stake"}
+{cosmos1tthxzkuufvfwtvv5jxdd5hcvkcv0awwmle93jj 19999999940801133stake}
+relayer-8 : baton-20 : {"address":"cosmos1tthxzkuufvfwtvv5jxdd5hcvkcv0awwmle93jj","balance":"19999999940801133stake"}
+{cosmos12qj8q6atezgfm82lfjsn4ft3ym9xuhuxn0qqhf 9999999982078634stake}
+relayer-1 : baton-18 : {"address":"cosmos12qj8q6atezgfm82lfjsn4ft3ym9xuhuxn0qqhf","balance":"9999999982078634stake"}
+{cosmos13tkhghmjzjn3pdc9g2n5lkvcq4dqtqk0l55930 9999999950432812stake}
+relayer-1 : baton-19 : {"address":"cosmos13tkhghmjzjn3pdc9g2n5lkvcq4dqtqk0l55930","balance":"9999999950432812stake"}
+{cosmos1j8j2y0g6g298vn7krk2dqsqdvdu856vnvxt4lz 20000000000000000stake}
+relayer-1 : baton-20 : {"address":"cosmos1j8j2y0g6g298vn7krk2dqsqdvdu856vnvxt4lz","balance":"20000000000000000stake"}
+Total stake: 2419999993494504280
+Generating path: [baton-9 baton-1 baton-16]
+Checking relayer /relayer.8.onnuyf621urc843cqz77rxcup chain baton-9
+Checking relayer /relayer.2.u19d0hufptyk8hy4l8xcvj7uc chain baton-1
+path-baton-1-baton-9: Relayer relayer-1 creates channel between baton-9 and baton-1
+path-baton-1-baton-16: Relayer relayer-2 creates channel between baton-1 and baton-16
+New Path: baton-1:cl(07-tendermint-23):co(connection-11) -> baton-16:cl(07-tendermint-1):co(connection-0)
+2024-06-03T05:15:37.298453Z	info	Starting event processor for channel handshake	{"src_chain_id": "baton-1", "src_port_id": "transfer", "dst_chain_id": "baton-16", "dst_port_id": "transfer"}
+RELAYER: Connection hops connection-11
+RELAYER: Counterparty hops connection-0
+2024-06-03T05:15:37.523876Z	info	Initializing channel	{"chain_id": "baton-1", "port_id": "transfer", "conn_id": "connection-11", "counter_conn_hops": "connection-0"}
+2024-06-03T05:15:37.531018Z	info	Chain is in sync	{"chain_name": "baton-1", "chain_id": "baton-1", "chain_id": "baton-1"}
+2024-06-03T05:15:37.533066Z	info	Chain is in sync	{"chain_name": "baton-16", "chain_id": "baton-16", "chain_id": "baton-16"}
+2024-06-03T05:15:38.537345Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-16", "chain_id": "baton-16", "height": 3425, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3425"}
+2024-06-03T05:15:40.536710Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-1", "chain_id": "baton-1", "height": 3201, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3201"}
+2024-06-03T05:15:43.049828Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-1", "gas_used": 162353, "fees": "264555stake", "fee_payer": "cosmos18w0jx8n5luwc5fsdnk6nr8960m5ed7fdp4xk3t", "height": 3202, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgChannelOpenInit"], "tx_hash": "54C16510CE8379B6516F059D2C8C4E9358976F236B26CE67BF0281184001A484"}
+2024-06-03T05:15:47.614669Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-16", "gas_used": 173239, "fees": "284149stake", "fee_payer": "cosmos1tsywcyr0jqacgms88sfjrk0py39r6zuxeed2xy", "height": 3430, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgChannelOpenTry"], "tx_hash": "DF9EE9C59B40B1F64253A3251DE18407382405B2DFCCE9D9037769E811AC5250"}
+2024-06-03T05:15:51.544046Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-16", "chain_id": "baton-16", "height": 3433, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3433"}
+2024-06-03T05:15:52.557285Z	info	Successfully created new channel	{"chain_name": "baton-1", "chain_id": "baton-1", "channel_id": "channel-13", "connection_id": "connection-11", "port_id": "transfer"}
+2024-06-03T05:15:52.557391Z	info	Successfully created new channel	{"chain_name": "baton-1", "chain_id": "baton-1", "channel_id": "channel-14", "connection_id": "connection-0", "port_id": "transfer"}
+2024-06-03T05:15:52.919629Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-1", "gas_used": 143840, "fees": "231231stake", "fee_payer": "cosmos18w0jx8n5luwc5fsdnk6nr8960m5ed7fdp4xk3t", "height": 3207, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgChannelOpenAck"], "tx_hash": "08152B9DF2BA0393BACFBEF2BEE10F3D9406EA53AE7EB3C6587C9C64F90306BE"}
+2024-06-03T05:15:57.578887Z	info	Successfully created new channel	{"chain_name": "baton-16", "chain_id": "baton-16", "channel_id": "channel-7", "connection_id": "connection-0", "port_id": "transfer"}
+2024-06-03T05:15:57.679220Z	info	Queried messages	{"chain_name": "baton-16", "chain_id": "baton-16", "num msgs": 1}
+2024-06-03T05:15:57.679462Z	info	Channel handshake termination candidate	{"path_name": "path-baton-1-baton-16", "chain_id": "baton-16", "client_id": "07-tendermint-1", "termination_port_id": "transfer", "observed_port_id": "transfer", "termination_counterparty_port_id": "transfer", "observed_counterparty_port_id": "transfer"}
+2024-06-03T05:15:57.679496Z	info	Found termination condition for channel handshake	{"path_name": "path-baton-1-baton-16", "chain_id": "baton-16", "client_id": "07-tendermint-1"}
+2024-06-03T05:15:57.679627Z	error	Failed to wait for block inclusion	{"provider_type": "cosmos", "error": "context canceled"}
+ERROR update: failed to get header height: post failed: Post "http://baton-leader.1.e6d4pi22zd7tf0fgmrywct7jz:26657": context canceled
+ERROR update: failed to get header height: post failed: Post "http://baton-leader.16.6iy5d16jjv9t0g8k5tebxduon:26657": context canceled
+
+New Path: baton-1:cl(07-tendermint-11):co(connection-0) -> baton-9:cl(07-tendermint-1):co(connection-0)
+2024-06-03T05:15:36.927262Z	info	Starting event processor for channel handshake	{"src_chain_id": "baton-1", "src_port_id": "transfer", "dst_chain_id": "baton-9", "dst_port_id": "transfer"}
+RELAYER: Connection hops connection-0
+RELAYER: Counterparty hops connection-0
+2024-06-03T05:15:36.931030Z	info	Initializing channel	{"chain_id": "baton-1", "port_id": "transfer", "conn_id": "connection-0", "counter_conn_hops": "connection-0"}
+2024-06-03T05:15:36.938620Z	info	Chain is in sync	{"chain_name": "baton-9", "chain_id": "baton-9", "chain_id": "baton-9"}
+2024-06-03T05:15:36.940326Z	info	Chain is in sync	{"chain_name": "baton-1", "chain_id": "baton-1", "chain_id": "baton-1"}
+2024-06-03T05:15:38.946466Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-1", "chain_id": "baton-1", "height": 3200, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3200"}
+2024-06-03T05:15:43.039924Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-1", "gas_used": 159177, "fees": "264031stake", "fee_payer": "cosmos1gzrzcw5xr4j84jp6mqre96wrth3rz2dwuwx9w4", "height": 3202, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgChannelOpenInit"], "tx_hash": "B424C9BC1D5B9A555982D84DC80D5E7A1E1C9AB0303B5227D2E8A12C34DD6CF0"}
+2024-06-03T05:15:43.945982Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-1", "chain_id": "baton-1", "height": 3203, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3203"}
+2024-06-03T05:15:47.010551Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-9", "gas_used": 173115, "fees": "283926stake", "fee_payer": "cosmos1qlt3a9d2qhl8ar3sfaqnzqw7dh6mfkxzer2v5a", "height": 3322, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgChannelOpenTry"], "tx_hash": "9CA78C0E9309AED938163A91DEEDB0BEB64CFD3A5C48D7560AF4456995A06FC3"}
+2024-06-03T05:15:47.947898Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-9", "chain_id": "baton-9", "height": 3323, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3323"}
+2024-06-03T05:15:49.948057Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-1", "chain_id": "baton-1", "height": 3206, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3206"}
+2024-06-03T05:15:51.950529Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-1", "chain_id": "baton-1", "height": 3207, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3207"}
+2024-06-03T05:15:52.896335Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-1", "gas_used": 141985, "fees": "233085stake", "fee_payer": "cosmos1gzrzcw5xr4j84jp6mqre96wrth3rz2dwuwx9w4", "height": 3207, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgChannelOpenAck"], "tx_hash": "570B4C4118D01E5679B483A7BFCE636D6E6522865580C9BD8BBDC0F6A335CCFA"}
+2024-06-03T05:15:52.949858Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-9", "chain_id": "baton-9", "height": 3326, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3326"}
+2024-06-03T05:15:52.961030Z	info	Successfully created new channel	{"chain_name": "baton-1", "chain_id": "baton-1", "channel_id": "channel-13", "connection_id": "connection-11", "port_id": "transfer"}
+2024-06-03T05:15:52.961141Z	info	Successfully created new channel	{"chain_name": "baton-1", "chain_id": "baton-1", "channel_id": "channel-14", "connection_id": "connection-0", "port_id": "transfer"}
+2024-06-03T05:15:53.951377Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-1", "chain_id": "baton-1", "height": 3208, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3208"}
+2024-06-03T05:15:55.951988Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-1", "chain_id": "baton-1", "height": 3209, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3209"}
+2024-06-03T05:15:57.952820Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-1", "chain_id": "baton-1", "height": 3210, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3210"}
+2024-06-03T05:15:57.964078Z	info	Successfully created new channel	{"chain_name": "baton-9", "chain_id": "baton-9", "channel_id": "channel-8", "connection_id": "connection-0", "port_id": "transfer"}
+2024-06-03T05:15:57.964310Z	info	Channel handshake termination candidate	{"path_name": "path-baton-1-baton-9", "chain_id": "baton-9", "client_id": "07-tendermint-1", "termination_port_id": "transfer", "observed_port_id": "transfer", "termination_counterparty_port_id": "transfer", "observed_counterparty_port_id": "transfer"}
+2024-06-03T05:15:57.964350Z	info	Found termination condition for channel handshake	{"path_name": "path-baton-1-baton-9", "chain_id": "baton-9", "client_id": "07-tendermint-1"}
+2024-06-03T05:15:57.964472Z	error	Failed to wait for block inclusion	{"provider_type": "cosmos", "error": "context canceled"}
+ERROR update: failed to get header height: post failed: Post "http://baton-leader.1.e6d4pi22zd7tf0fgmrywct7jz:26657": context canceled
+ERROR update: failed to get header height: post failed: Post "http://baton-leader.9.bu8mjw4nvufg9yieqw0wljh0l:26657": context canceled
+
+Checking relayer /relayer.2.u19d0hufptyk8hy4l8xcvj7uc chain baton-1
+Checking relayer /relayer.8.onnuyf621urc843cqz77rxcup chain baton-9
+Checking relayer /relayer.2.u19d0hufptyk8hy4l8xcvj7uc chain baton-16
+Checking relayer /relayer.8.onnuyf621urc843cqz77rxcup chain baton-1
+Generating reverse path: [baton-16 baton-1 baton-9]
+Checking relayer /relayer.8.onnuyf621urc843cqz77rxcup chain baton-1
+Checking relayer /relayer.2.u19d0hufptyk8hy4l8xcvj7uc chain baton-16
+Checking relayer /relayer.8.onnuyf621urc843cqz77rxcup chain baton-9
+Checking relayer /relayer.2.u19d0hufptyk8hy4l8xcvj7uc chain baton-1
+Start Height: 3315, End Height 3332, RTT: 17
+Generating path: [baton-5 baton-13 baton-20]
+Checking relayer /relayer.3.iln9s92cvo43cyk0x37lr8hks chain baton-13
+path-baton-13-baton-20: Relayer relayer-6 creates channel between baton-13 and baton-20
+Checking relayer /relayer.7.zy6i4b860nh3j1h4sifnvo9hx chain baton-5
+path-baton-5-baton-13: Relayer relayer-4 creates channel between baton-5 and baton-13
+New Path: baton-5:cl(07-tendermint-14):co(connection-6) -> baton-13:cl(07-tendermint-5):co(connection-2)
+2024-06-03T05:16:09.249693Z	info	Starting event processor for channel handshake	{"src_chain_id": "baton-5", "src_port_id": "transfer", "dst_chain_id": "baton-13", "dst_port_id": "transfer"}
+RELAYER: Connection hops connection-6
+RELAYER: Counterparty hops connection-2
+2024-06-03T05:16:09.254513Z	info	Initializing channel	{"chain_id": "baton-5", "port_id": "transfer", "conn_id": "connection-6", "counter_conn_hops": "connection-2"}
+2024-06-03T05:16:09.262652Z	info	Chain is in sync	{"chain_name": "baton-5", "chain_id": "baton-5", "chain_id": "baton-5"}
+2024-06-03T05:16:09.263653Z	info	Chain is in sync	{"chain_name": "baton-13", "chain_id": "baton-13", "chain_id": "baton-13"}
+2024-06-03T05:16:13.463706Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-5", "gas_used": 161986, "fees": "263894stake", "fee_payer": "cosmos175ylxyxytrsnmwe7amat3esym498dy8wysmp62", "height": 3338, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgChannelOpenInit"], "tx_hash": "5B182D667E4D4F53F13442B995744D6F424D6E7AC01A87A6F0198A1FE298045C"}
+2024-06-03T05:16:16.742054Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-13", "gas_used": 173183, "fees": "284049stake", "fee_payer": "cosmos13ezvj34v6xhvsltq0y0hazrav7g0zgjlc0avzl", "height": 3425, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgChannelOpenTry"], "tx_hash": "7D9D6AA52AE4A12AA2CDAD2B6E45C3F2107527D470A80DC0E21DBFB1A5B127E3"}
+2024-06-03T05:16:19.269927Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-5", "chain_id": "baton-5", "height": 3342, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3342"}
+2024-06-03T05:16:19.270688Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-13", "chain_id": "baton-13", "height": 3427, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3427"}
+2024-06-03T05:16:20.276181Z	info	Successfully created new channel	{"chain_name": "baton-5", "chain_id": "baton-5", "channel_id": "channel-9", "connection_id": "connection-6", "port_id": "transfer"}
+2024-06-03T05:16:20.316398Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-5", "gas_used": 144094, "fees": "231688stake", "fee_payer": "cosmos175ylxyxytrsnmwe7amat3esym498dy8wysmp62", "height": 3342, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgChannelOpenAck"], "tx_hash": "B9CDFFA9ED205214822F5122C8115345C65F1B3FB55BD044BB46B4BA41303C64"}
+2024-06-03T05:16:21.277560Z	info	Successfully created new channel	{"chain_name": "baton-13", "chain_id": "baton-13", "channel_id": "channel-7", "connection_id": "connection-5", "port_id": "transfer"}
+2024-06-03T05:16:23.284301Z	info	Successfully created new channel	{"chain_name": "baton-13", "chain_id": "baton-13", "channel_id": "channel-8", "connection_id": "connection-2", "port_id": "transfer"}
+2024-06-03T05:16:23.302133Z	info	Channel handshake termination candidate	{"path_name": "path-baton-5-baton-13", "chain_id": "baton-13", "client_id": "07-tendermint-5", "termination_port_id": "transfer", "observed_port_id": "transfer", "termination_counterparty_port_id": "transfer", "observed_counterparty_port_id": "transfer"}
+2024-06-03T05:16:23.302235Z	info	Found termination condition for channel handshake	{"path_name": "path-baton-5-baton-13", "chain_id": "baton-13", "client_id": "07-tendermint-5"}
+2024-06-03T05:16:23.302381Z	error	Failed to wait for block inclusion	{"provider_type": "cosmos", "error": "context canceled"}
+ERROR update: failed to get header height: post failed: Post "http://baton-leader.5.gwbmjhf874mocb1kqc7hjcuwh:26657": context canceled
+ERROR update: failed to get header height: post failed: Post "http://baton-leader.13.lmf0mvkbtfm4f1870hp84mwut:26657": context canceled
+
+Checking relayer /relayer.7.zy6i4b860nh3j1h4sifnvo9hx chain baton-5
+Checking relayer /relayer.7.zy6i4b860nh3j1h4sifnvo9hx chain baton-13
+New Path: baton-13:cl(07-tendermint-11):co(connection-5) -> baton-20:cl(07-tendermint-5):co(connection-2)
+2024-06-03T05:16:08.790603Z	info	Starting event processor for channel handshake	{"src_chain_id": "baton-13", "src_port_id": "transfer", "dst_chain_id": "baton-20", "dst_port_id": "transfer"}
+RELAYER: Connection hops connection-5
+RELAYER: Counterparty hops connection-2
+2024-06-03T05:16:08.919712Z	info	Initializing channel	{"chain_id": "baton-13", "port_id": "transfer", "conn_id": "connection-5", "counter_conn_hops": "connection-2"}
+2024-06-03T05:16:08.926837Z	info	Chain is in sync	{"chain_name": "baton-20", "chain_id": "baton-20", "chain_id": "baton-20"}
+2024-06-03T05:16:08.927620Z	info	Chain is in sync	{"chain_name": "baton-13", "chain_id": "baton-13", "chain_id": "baton-13"}
+2024-06-03T05:16:11.932356Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-20", "chain_id": "baton-20", "height": 3254, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3254"}
+2024-06-03T05:16:13.841127Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-13", "gas_used": 161928, "fees": "263849stake", "fee_payer": "cosmos1frd2gn66q8zsa6grpu45d7c8rl9fq9vtrsmf70", "height": 3423, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgChannelOpenInit"], "tx_hash": "5B5F75CD3CC32DE0B4FD429FBC9A481A206378D3B8D978A3D0407C2B1964EC63"}
+2024-06-03T05:16:18.759759Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-20", "gas_used": 172768, "fees": "283361stake", "fee_payer": "cosmos15xgqxhf74a6d39zpqtexdwga26ngfmc0c22qjx", "height": 3256, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgChannelOpenTry"], "tx_hash": "3FEE244975A291DBEB899C33ADE037511B5CC01EC2910D1DC5ED81633C6444F7"}
+2024-06-03T05:16:20.937370Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-13", "chain_id": "baton-13", "height": 3428, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3428"}
+2024-06-03T05:16:21.769266Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-13", "gas_used": 144450, "fees": "232389stake", "fee_payer": "cosmos1frd2gn66q8zsa6grpu45d7c8rl9fq9vtrsmf70", "height": 3428, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgChannelOpenAck"], "tx_hash": "9DF2B16E3A7D33346A7F076F057BC8E511FFBD17737407411A176F138842611E"}
+2024-06-03T05:16:21.943915Z	info	Successfully created new channel	{"chain_name": "baton-13", "chain_id": "baton-13", "channel_id": "channel-7", "connection_id": "connection-5", "port_id": "transfer"}
+2024-06-03T05:16:22.943531Z	info	Successfully created new channel	{"chain_name": "baton-13", "chain_id": "baton-13", "channel_id": "channel-8", "connection_id": "connection-2", "port_id": "transfer"}
+2024-06-03T05:16:24.939115Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-20", "chain_id": "baton-20", "height": 3260, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3260"}
+2024-06-03T05:16:25.842278Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-20", "gas_used": 143640, "fees": "230931stake", "fee_payer": "cosmos15xgqxhf74a6d39zpqtexdwga26ngfmc0c22qjx", "height": 3260, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgChannelOpenConfirm"], "tx_hash": "4B90D99C3EED9716444BDBA96518CFB8AA63690ABE2950BB87CFD9642C11810B"}
+2024-06-03T05:16:25.946321Z	info	Successfully created new channel	{"chain_name": "baton-20", "chain_id": "baton-20", "channel_id": "channel-4", "connection_id": "connection-2", "port_id": "transfer"}
+2024-06-03T05:16:25.946520Z	info	Channel handshake termination candidate	{"path_name": "path-baton-13-baton-20", "chain_id": "baton-20", "client_id": "07-tendermint-5", "termination_port_id": "transfer", "observed_port_id": "transfer", "termination_counterparty_port_id": "transfer", "observed_counterparty_port_id": "transfer"}
+2024-06-03T05:16:25.946557Z	info	Found termination condition for channel handshake	{"path_name": "path-baton-13-baton-20", "chain_id": "baton-20", "client_id": "07-tendermint-5"}
+ERROR update: failed to get header height: post failed: Post "http://baton-leader.13.lmf0mvkbtfm4f1870hp84mwut:26657": context canceled
+ERROR update: failed to get header height: post failed: Post "http://baton-leader.20.x18yo2szh9na7r2hgpl0g941h:26657": context canceled
+
+Checking relayer /relayer.3.iln9s92cvo43cyk0x37lr8hks chain baton-13
+Checking relayer /relayer.3.iln9s92cvo43cyk0x37lr8hks chain baton-20
+Generating reverse path: [baton-20 baton-13 baton-5]
+Checking relayer /relayer.3.iln9s92cvo43cyk0x37lr8hks chain baton-20
+Checking relayer /relayer.7.zy6i4b860nh3j1h4sifnvo9hx chain baton-13
+Checking relayer /relayer.3.iln9s92cvo43cyk0x37lr8hks chain baton-13
+Checking relayer /relayer.7.zy6i4b860nh3j1h4sifnvo9hx chain baton-5
+Start Height: 3334, End Height 3348, RTT: 14
+Generating path: [baton-8 baton-10 baton-13 baton-20]
+Checking relayer /relayer.3.iln9s92cvo43cyk0x37lr8hks chain baton-8
+Checking relayer /relayer.7.zy6i4b860nh3j1h4sifnvo9hx chain baton-10
+path-baton-10-baton-8: Relayer relayer-6 creates channel between baton-8 and baton-10
+path-baton-10-baton-13: Relayer relayer-7 creates channel between baton-10 and baton-13
+New Path: baton-10:cl(07-tendermint-21):co(connection-8) -> baton-13:cl(07-tendermint-1):co(connection-0)
+2024-06-03T05:16:36.051082Z	info	Starting event processor for channel handshake	{"src_chain_id": "baton-10", "src_port_id": "transfer", "dst_chain_id": "baton-13", "dst_port_id": "transfer"}
+RELAYER: Connection hops connection-8
+RELAYER: Counterparty hops connection-0
+2024-06-03T05:16:36.055219Z	info	Initializing channel	{"chain_id": "baton-10", "port_id": "transfer", "conn_id": "connection-8", "counter_conn_hops": "connection-0"}
+2024-06-03T05:16:36.062215Z	info	Chain is in sync	{"chain_name": "baton-13", "chain_id": "baton-13", "chain_id": "baton-13"}
+2024-06-03T05:16:36.063467Z	info	Chain is in sync	{"chain_name": "baton-10", "chain_id": "baton-10", "chain_id": "baton-10"}
+2024-06-03T05:16:38.068428Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-13", "chain_id": "baton-13", "height": 3437, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3437"}
+2024-06-03T05:16:39.177759Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-10", "gas_used": 162316, "fees": "264547stake", "fee_payer": "cosmos1ww7rgnqdafy8l0mcchgz6vwq07t72ce5vs8d4l", "height": 3242, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgChannelOpenInit"], "tx_hash": "A7E36A730F3F95DE5D16F3F20DE45186E8D0BED71C19DD2625DEC88F77BF5558"}
+2024-06-03T05:16:42.239414Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-13", "gas_used": 172892, "fees": "283525stake", "fee_payer": "cosmos1z0e43mv32usfjcgyw4e0rhm9jnh8lyhf0kqcnd", "height": 3439, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgChannelOpenTry"], "tx_hash": "271F7C5EE63AD2373C3462FD98920F5EF7ABB69B17A112DFE6142FB6AAFE8E36"}
+2024-06-03T05:16:45.070536Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-13", "chain_id": "baton-13", "height": 3441, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3441"}
+2024-06-03T05:16:46.077972Z	info	Successfully created new channel	{"chain_name": "baton-10", "chain_id": "baton-10", "channel_id": "channel-13", "connection_id": "connection-8", "port_id": "transfer"}
+2024-06-03T05:16:46.338786Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-10", "gas_used": 144222, "fees": "231978stake", "fee_payer": "cosmos1ww7rgnqdafy8l0mcchgz6vwq07t72ce5vs8d4l", "height": 3246, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgChannelOpenAck"], "tx_hash": "8B50535FBA0D705A56F760363F00753150BBB7EDF9DB7D5C497B25F041483432"}
+2024-06-03T05:16:47.071794Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-13", "chain_id": "baton-13", "height": 3442, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3442"}
+2024-06-03T05:16:48.115931Z	info	Queried messages	{"chain_name": "baton-10", "chain_id": "baton-10", "num msgs": 1}
+2024-06-03T05:16:49.072170Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-13", "chain_id": "baton-13", "height": 3443, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3443"}
+2024-06-03T05:16:50.080026Z	info	Successfully created new channel	{"chain_name": "baton-10", "chain_id": "baton-10", "channel_id": "channel-14", "connection_id": "connection-10", "port_id": "transfer"}
+2024-06-03T05:16:51.072778Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-13", "chain_id": "baton-13", "height": 3444, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3444"}
+2024-06-03T05:16:51.073123Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-10", "chain_id": "baton-10", "height": 3249, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3249"}
+2024-06-03T05:16:51.978376Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-13", "gas_used": 143732, "fees": "231037stake", "fee_payer": "cosmos1z0e43mv32usfjcgyw4e0rhm9jnh8lyhf0kqcnd", "height": 3444, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgChannelOpenConfirm"], "tx_hash": "D7CF1CD65CDD3EE5466366E6E057E62C596C12C5D7994F42AE16D7CFD904DB6D"}
+2024-06-03T05:16:52.080887Z	info	Successfully created new channel	{"chain_name": "baton-13", "chain_id": "baton-13", "channel_id": "channel-9", "connection_id": "connection-0", "port_id": "transfer"}
+2024-06-03T05:16:52.081157Z	info	Channel handshake termination candidate	{"path_name": "path-baton-10-baton-13", "chain_id": "baton-13", "client_id": "07-tendermint-1", "termination_port_id": "transfer", "observed_port_id": "transfer", "termination_counterparty_port_id": "transfer", "observed_counterparty_port_id": "transfer"}
+2024-06-03T05:16:52.081207Z	info	Found termination condition for channel handshake	{"path_name": "path-baton-10-baton-13", "chain_id": "baton-13", "client_id": "07-tendermint-1"}
+ERROR update: failed to get header height: post failed: Post "http://baton-leader.10.ca1fars2mbys8c5dwdaowmuwf:26657": context canceled
+ERROR update: failed to get header height: post failed: Post "http://baton-leader.13.lmf0mvkbtfm4f1870hp84mwut:26657": context canceled
+2024-06-03T05:16:52.112240Z	error	Failed to query client state to get trusting period	{"chain_name": "baton-10", "chain_id": "baton-10", "client_id": "07-tendermint-16", "error": "post failed: Post \"http://baton-leader.10.ca1fars2mbys8c5dwdaowmuwf:26657\": context canceled"}
+2024-06-03T05:16:52.112381Z	info	Queried messages	{"chain_name": "baton-10", "chain_id": "baton-10", "num msgs": 2}
+
+Checking relayer /relayer.7.zy6i4b860nh3j1h4sifnvo9hx chain baton-10
+Checking relayer /relayer.7.zy6i4b860nh3j1h4sifnvo9hx chain baton-13
+New Path: baton-10:cl(07-tendermint-23):co(connection-10) -> baton-8:cl(07-tendermint-1):co(connection-0)
+2024-06-03T05:16:35.900109Z	info	Starting event processor for channel handshake	{"src_chain_id": "baton-10", "src_port_id": "transfer", "dst_chain_id": "baton-8", "dst_port_id": "transfer"}
+RELAYER: Connection hops connection-10
+RELAYER: Counterparty hops connection-0
+2024-06-03T05:16:35.903666Z	info	Initializing channel	{"chain_id": "baton-10", "port_id": "transfer", "conn_id": "connection-10", "counter_conn_hops": "connection-0"}
+2024-06-03T05:16:35.909821Z	info	Chain is in sync	{"chain_name": "baton-8", "chain_id": "baton-8", "chain_id": "baton-8"}
+2024-06-03T05:16:35.912539Z	info	Chain is in sync	{"chain_name": "baton-10", "chain_id": "baton-10", "chain_id": "baton-10"}
+2024-06-03T05:16:39.917395Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-10", "chain_id": "baton-10", "height": 3243, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3243"}
+2024-06-03T05:16:40.720734Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-10", "gas_used": 162150, "fees": "264249stake", "fee_payer": "cosmos1ky98fkckh76hdh4n8ncafg40xzr4wmcn8eusjv", "height": 3243, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgChannelOpenInit"], "tx_hash": "C3B9170C2057E26B5FDA00CD91A8670B448021A1095A9CFC8E1917BE552F4DA9"}
+2024-06-03T05:16:41.917871Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-10", "chain_id": "baton-10", "height": 3244, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3244"}
+2024-06-03T05:16:42.917816Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-8", "chain_id": "baton-8", "height": 3267, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3267"}
+2024-06-03T05:16:45.441129Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-8", "gas_used": 172888, "fees": "283577stake", "fee_payer": "cosmos1qmkxrufqggvc7cqp4uqmef5qql7x60gqyqq8n3", "height": 3268, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgChannelOpenTry"], "tx_hash": "1065621F108F60AC29CA7CD1CB15F3BC8685C876DAC37CE2FA89CEC502BC5D60"}
+2024-06-03T05:16:45.927244Z	info	Successfully created new channel	{"chain_name": "baton-10", "chain_id": "baton-10", "channel_id": "channel-13", "connection_id": "connection-8", "port_id": "transfer"}
+2024-06-03T05:16:47.953911Z	info	Queried messages	{"chain_name": "baton-10", "chain_id": "baton-10", "num msgs": 1}
+2024-06-03T05:16:48.919198Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-8", "chain_id": "baton-8", "height": 3270, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3270"}
+2024-06-03T05:16:49.930146Z	info	Successfully created new channel	{"chain_name": "baton-10", "chain_id": "baton-10", "channel_id": "channel-14", "connection_id": "connection-10", "port_id": "transfer"}
+2024-06-03T05:16:50.154457Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-10", "gas_used": 144128, "fees": "231809stake", "fee_payer": "cosmos1ky98fkckh76hdh4n8ncafg40xzr4wmcn8eusjv", "height": 3248, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgChannelOpenAck"], "tx_hash": "E98625112C4198F481F65B64F19BC29EE9EAA535C21256E91CBFBD523323448D"}
+2024-06-03T05:16:51.957008Z	info	Queried messages	{"chain_name": "baton-10", "chain_id": "baton-10", "num msgs": 2}
+2024-06-03T05:16:52.093997Z	info	Queried messages	{"chain_name": "baton-8", "chain_id": "baton-8", "num msgs": 1}
+2024-06-03T05:16:52.924179Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-10", "chain_id": "baton-10", "height": 3250, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3250"}
+2024-06-03T05:16:53.929628Z	info	Successfully created new channel	{"chain_name": "baton-8", "chain_id": "baton-8", "channel_id": "channel-5", "connection_id": "connection-0", "port_id": "transfer"}
+2024-06-03T05:16:53.963379Z	info	Channel handshake termination candidate	{"path_name": "path-baton-10-baton-8", "chain_id": "baton-8", "client_id": "07-tendermint-1", "termination_port_id": "transfer", "observed_port_id": "transfer", "termination_counterparty_port_id": "transfer", "observed_counterparty_port_id": "transfer"}
+2024-06-03T05:16:53.963472Z	info	Found termination condition for channel handshake	{"path_name": "path-baton-10-baton-8", "chain_id": "baton-8", "client_id": "07-tendermint-1"}
+ERROR update: failed to get header height: post failed: Post "http://baton-leader.10.ca1fars2mbys8c5dwdaowmuwf:26657": context canceled
+2024-06-03T05:16:53.963874Z	error	Failed to wait for block inclusion	{"provider_type": "cosmos", "error": "context canceled"}
+ERROR update: failed to get header height: post failed: Post "http://baton-leader.8.s1dhkgej6qr3jbygt7tj9uccg:26657": context canceled
+
+Checking relayer /relayer.3.iln9s92cvo43cyk0x37lr8hks chain baton-8
+Checking relayer /relayer.3.iln9s92cvo43cyk0x37lr8hks chain baton-10
+Checking relayer /relayer.3.iln9s92cvo43cyk0x37lr8hks chain baton-13
+Checking relayer /relayer.3.iln9s92cvo43cyk0x37lr8hks chain baton-20
+Generating reverse path: [baton-20 baton-15 baton-17 baton-8]
+Checking relayer /relayer.8.onnuyf621urc843cqz77rxcup chain baton-17
+Checking relayer /relayer.7.zy6i4b860nh3j1h4sifnvo9hx chain baton-20
+Checking relayer /relayer.2.u19d0hufptyk8hy4l8xcvj7uc chain baton-15
+path-baton-17-baton-8: Relayer relayer-8 creates channel between baton-17 and baton-8
+path-baton-15-baton-17: Relayer relayer-2 creates channel between baton-15 and baton-17
+path-baton-15-baton-20: Relayer relayer-4 creates channel between baton-20 and baton-15
+New Path: baton-15:cl(07-tendermint-15):co(connection-7) -> baton-17:cl(07-tendermint-3):co(connection-1)
+2024-06-03T05:17:00.866853Z	info	Starting event processor for channel handshake	{"src_chain_id": "baton-15", "src_port_id": "transfer", "dst_chain_id": "baton-17", "dst_port_id": "transfer"}
+RELAYER: Connection hops connection-7
+RELAYER: Counterparty hops connection-1
+2024-06-03T05:17:00.871856Z	info	Initializing channel	{"chain_id": "baton-15", "port_id": "transfer", "conn_id": "connection-7", "counter_conn_hops": "connection-1"}
+2024-06-03T05:17:00.881897Z	info	Chain is in sync	{"chain_name": "baton-15", "chain_id": "baton-15", "chain_id": "baton-15"}
+2024-06-03T05:17:00.882703Z	info	Chain is in sync	{"chain_name": "baton-17", "chain_id": "baton-17", "chain_id": "baton-17"}
+2024-06-03T05:17:03.885660Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-15", "chain_id": "baton-15", "height": 3258, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3258"}
+2024-06-03T05:17:05.893079Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-17", "chain_id": "baton-17", "height": 3276, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3276"}
+2024-06-03T05:17:07.888349Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-15", "chain_id": "baton-15", "height": 3259, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3259"}
+2024-06-03T05:17:08.827157Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-15", "gas_used": 159442, "fees": "263844stake", "fee_payer": "cosmos1s0vvgg9nnm496zgmccsukdgmvrj45dv3gjzcdm", "height": 3259, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgChannelOpenInit"], "tx_hash": "2C0A29E787F7C914C2DB9214DACF9624A7DF4760AC58A630CDDB8AEA137068C5"}
+2024-06-03T05:17:08.927491Z	info	Queried messages	{"chain_name": "baton-15", "chain_id": "baton-15", "num msgs": 1}
+2024-06-03T05:17:11.890839Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-17", "chain_id": "baton-17", "height": 3279, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3279"}
+2024-06-03T05:17:12.774018Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-17", "gas_used": 172887, "fees": "283575stake", "fee_payer": "cosmos1ehnj7xgam86v0u2keepp2d42lxhgpug0yf33fp", "height": 3279, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgChannelOpenTry"], "tx_hash": "E2029183BD670094076F324604F2125E6B8BBB1C3335E8C2CFC5D17437EBFC18"}
+2024-06-03T05:17:15.898240Z	info	Successfully created new channel	{"chain_name": "baton-17", "chain_id": "baton-17", "channel_id": "channel-8", "connection_id": "connection-4", "port_id": "transfer"}
+2024-06-03T05:17:15.906995Z	info	Successfully created new channel	{"chain_name": "baton-15", "chain_id": "baton-15", "channel_id": "channel-9", "connection_id": "connection-8", "port_id": "transfer"}
+2024-06-03T05:17:15.907129Z	info	Successfully created new channel	{"chain_name": "baton-15", "chain_id": "baton-15", "channel_id": "channel-10", "connection_id": "connection-7", "port_id": "transfer"}
+2024-06-03T05:17:15.975205Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-15", "gas_used": 141798, "fees": "232689stake", "fee_payer": "cosmos1s0vvgg9nnm496zgmccsukdgmvrj45dv3gjzcdm", "height": 3263, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgChannelOpenAck"], "tx_hash": "FA4A43DE801AC63E19F5959701756DC50B19B33ACB5D7665777132061C5C8B49"}
+2024-06-03T05:17:16.892606Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-15", "chain_id": "baton-15", "height": 3264, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3264"}
+2024-06-03T05:17:17.907493Z	info	Queried messages	{"chain_name": "baton-15", "chain_id": "baton-15", "num msgs": 1}
+2024-06-03T05:17:18.892690Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-15", "chain_id": "baton-15", "height": 3265, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3265"}
+2024-06-03T05:17:19.907017Z	info	Successfully created new channel	{"chain_name": "baton-17", "chain_id": "baton-17", "channel_id": "channel-9", "connection_id": "connection-1", "port_id": "transfer"}
+2024-06-03T05:17:19.949196Z	info	Channel handshake termination candidate	{"path_name": "path-baton-15-baton-17", "chain_id": "baton-17", "client_id": "07-tendermint-3", "termination_port_id": "transfer", "observed_port_id": "transfer", "termination_counterparty_port_id": "transfer", "observed_counterparty_port_id": "transfer"}
+2024-06-03T05:17:19.949306Z	info	Found termination condition for channel handshake	{"path_name": "path-baton-15-baton-17", "chain_id": "baton-17", "client_id": "07-tendermint-3"}
+2024-06-03T05:17:19.949472Z	error	Failed to wait for block inclusion	{"provider_type": "cosmos", "error": "context canceled"}
+ERROR update: failed to get header height: post failed: Post "http://baton-leader.17.oxwaf6kbusxfx91o7noegws4u:26657": context canceled
+ERROR update: failed to get header height: post failed: Post "http://baton-leader.15.oj83h8r2tnikk21xbtk3jbvxc:26657": context canceled
+
+Checking relayer /relayer.2.u19d0hufptyk8hy4l8xcvj7uc chain baton-15
+New Path: baton-17:cl(07-tendermint-9):co(connection-4) -> baton-8:cl(07-tendermint-9):co(connection-4)
+2024-06-03T05:17:00.768346Z	info	Starting event processor for channel handshake	{"src_chain_id": "baton-17", "src_port_id": "transfer", "dst_chain_id": "baton-8", "dst_port_id": "transfer"}
+RELAYER: Connection hops connection-4
+RELAYER: Counterparty hops connection-4
+2024-06-03T05:17:00.773334Z	info	Initializing channel	{"chain_id": "baton-17", "port_id": "transfer", "conn_id": "connection-4", "counter_conn_hops": "connection-4"}
+2024-06-03T05:17:00.781187Z	info	Chain is in sync	{"chain_name": "baton-17", "chain_id": "baton-17", "chain_id": "baton-17"}
+2024-06-03T05:17:00.781494Z	info	Chain is in sync	{"chain_name": "baton-8", "chain_id": "baton-8", "chain_id": "baton-8"}
+2024-06-03T05:17:06.998678Z	info	Queried messages	{"chain_name": "baton-8", "chain_id": "baton-8", "num msgs": 1}
+2024-06-03T05:17:07.104761Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-17", "gas_used": 161594, "fees": "263248stake", "fee_payer": "cosmos1c2mjnsyh5meurxu3qc2q2x8x9s9ngzm9kddqwz", "height": 3276, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgChannelOpenInit"], "tx_hash": "0EF3B9066F9EA9D94FB70138B9F5DCD1BC19AE056CBED7BCD9BF850FAA3888DB"}
+2024-06-03T05:17:11.439046Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-8", "gas_used": 173276, "fees": "284216stake", "fee_payer": "cosmos1zg5lwu82t2wcafrzsld8ygcr9rrnwuk6q0jpdl", "height": 3280, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgChannelOpenTry"], "tx_hash": "A3B0F8AE97113DF3A2B21FBC2A1BBAE5153B609E4FF7D766DD871A72C15DDA1A"}
+2024-06-03T05:17:15.801849Z	info	Successfully created new channel	{"chain_name": "baton-17", "chain_id": "baton-17", "channel_id": "channel-8", "connection_id": "connection-4", "port_id": "transfer"}
+2024-06-03T05:17:16.153355Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-17", "gas_used": 143662, "fees": "230970stake", "fee_payer": "cosmos1c2mjnsyh5meurxu3qc2q2x8x9s9ngzm9kddqwz", "height": 3281, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgChannelOpenAck"], "tx_hash": "342FD732E70DA320165DD8D02562E96FF5E9DB4DB3F1CCE7DF6AC8A38B250895"}
+2024-06-03T05:17:19.795277Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-8", "chain_id": "baton-8", "height": 3285, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3285"}
+2024-06-03T05:17:19.802661Z	info	Successfully created new channel	{"chain_name": "baton-17", "chain_id": "baton-17", "channel_id": "channel-9", "connection_id": "connection-1", "port_id": "transfer"}
+2024-06-03T05:17:20.626107Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-8", "gas_used": 144086, "fees": "231674stake", "fee_payer": "cosmos1zg5lwu82t2wcafrzsld8ygcr9rrnwuk6q0jpdl", "height": 3285, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgChannelOpenConfirm"], "tx_hash": "65ECBBD2B9AF6F1C140CBD9BDC16E957DEC7C92528E6A45525841A6422F0FA44"}
+2024-06-03T05:17:20.803333Z	info	Successfully created new channel	{"chain_name": "baton-8", "chain_id": "baton-8", "channel_id": "channel-6", "connection_id": "connection-4", "port_id": "transfer"}
+2024-06-03T05:17:20.803570Z	info	Channel handshake termination candidate	{"path_name": "path-baton-17-baton-8", "chain_id": "baton-8", "client_id": "07-tendermint-9", "termination_port_id": "transfer", "observed_port_id": "transfer", "termination_counterparty_port_id": "transfer", "observed_counterparty_port_id": "transfer"}
+2024-06-03T05:17:20.803621Z	info	Found termination condition for channel handshake	{"path_name": "path-baton-17-baton-8", "chain_id": "baton-8", "client_id": "07-tendermint-9"}
+ERROR update: failed to get header height: post failed: Post "http://baton-leader.17.oxwaf6kbusxfx91o7noegws4u:26657": context canceled
+ERROR update: failed to get header height: post failed: Post "http://baton-leader.8.s1dhkgej6qr3jbygt7tj9uccg:26657": context canceled
+
+New Path: baton-15:cl(07-tendermint-16):co(connection-8) -> baton-20:cl(07-tendermint-3):co(connection-1)
+2024-06-03T05:17:00.960071Z	info	Starting event processor for channel handshake	{"src_chain_id": "baton-15", "src_port_id": "transfer", "dst_chain_id": "baton-20", "dst_port_id": "transfer"}
+RELAYER: Connection hops connection-8
+RELAYER: Counterparty hops connection-1
+2024-06-03T05:17:00.965221Z	info	Initializing channel	{"chain_id": "baton-15", "port_id": "transfer", "conn_id": "connection-8", "counter_conn_hops": "connection-1"}
+2024-06-03T05:17:00.972566Z	info	Chain is in sync	{"chain_name": "baton-20", "chain_id": "baton-20", "chain_id": "baton-20"}
+2024-06-03T05:17:00.974188Z	info	Chain is in sync	{"chain_name": "baton-15", "chain_id": "baton-15", "chain_id": "baton-15"}
+2024-06-03T05:17:08.025026Z	info	Queried messages	{"chain_name": "baton-15", "chain_id": "baton-15", "num msgs": 1}
+2024-06-03T05:17:08.781588Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-15", "gas_used": 161958, "fees": "263844stake", "fee_payer": "cosmos1lw0cxwt8jcmccqutu7ahyelvlnqz0w59m7lz5z", "height": 3259, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgChannelOpenInit"], "tx_hash": "057FD06AE34983FD997568F145575CD43AD789E06E8562E87EA9128E57116B4F"}
+2024-06-03T05:17:12.317900Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-20", "gas_used": 172834, "fees": "283480stake", "fee_payer": "cosmos1t9gqn8095w0qadnv92dfgkvjet07jja87q0pa6", "height": 3284, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgChannelOpenTry"], "tx_hash": "2E0A2CE4E05D57C75E3EDAEA09E93738D06CAFAC1D167EA8D4DBDE298351C7CC"}
+2024-06-03T05:17:15.995397Z	info	Successfully created new channel	{"chain_name": "baton-15", "chain_id": "baton-15", "channel_id": "channel-9", "connection_id": "connection-8", "port_id": "transfer"}
+2024-06-03T05:17:15.995580Z	info	Successfully created new channel	{"chain_name": "baton-15", "chain_id": "baton-15", "channel_id": "channel-10", "connection_id": "connection-7", "port_id": "transfer"}
+2024-06-03T05:17:16.050156Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-15", "gas_used": 144447, "fees": "232324stake", "fee_payer": "cosmos1lw0cxwt8jcmccqutu7ahyelvlnqz0w59m7lz5z", "height": 3263, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgChannelOpenAck"], "tx_hash": "BAFC35C3471A8A61AC6D07B23A810E1BDFF8F482B6C2399F4717A73CEAF97662"}
+2024-06-03T05:17:16.985976Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-15", "chain_id": "baton-15", "height": 3264, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3264"}
+2024-06-03T05:17:18.000755Z	info	Queried messages	{"chain_name": "baton-15", "chain_id": "baton-15", "num msgs": 1}
+2024-06-03T05:17:18.987150Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-15", "chain_id": "baton-15", "height": 3265, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3265"}
+2024-06-03T05:17:20.997095Z	info	Successfully created new channel	{"chain_name": "baton-20", "chain_id": "baton-20", "channel_id": "channel-5", "connection_id": "connection-1", "port_id": "transfer"}
+2024-06-03T05:17:21.016747Z	info	Channel handshake termination candidate	{"path_name": "path-baton-15-baton-20", "chain_id": "baton-20", "client_id": "07-tendermint-3", "termination_port_id": "transfer", "observed_port_id": "transfer", "termination_counterparty_port_id": "transfer", "observed_counterparty_port_id": "transfer"}
+2024-06-03T05:17:21.016827Z	info	Found termination condition for channel handshake	{"path_name": "path-baton-15-baton-20", "chain_id": "baton-20", "client_id": "07-tendermint-3"}
+2024-06-03T05:17:21.016880Z	error	Failed to wait for block inclusion	{"provider_type": "cosmos", "error": "context canceled"}
+ERROR update: failed to get header height: post failed: Post "http://baton-leader.15.oj83h8r2tnikk21xbtk3jbvxc:26657": context canceled
+ERROR update: failed to get header height: post failed: Post "http://baton-leader.20.x18yo2szh9na7r2hgpl0g941h:26657": context canceled
+
+Checking relayer /relayer.2.u19d0hufptyk8hy4l8xcvj7uc chain baton-17
+Checking relayer /relayer.8.onnuyf621urc843cqz77rxcup chain baton-17
+Checking relayer /relayer.7.zy6i4b860nh3j1h4sifnvo9hx chain baton-20
+Checking relayer /relayer.7.zy6i4b860nh3j1h4sifnvo9hx chain baton-15
+Checking relayer /relayer.8.onnuyf621urc843cqz77rxcup chain baton-8
+Start Height: 3261, End Height 3287, RTT: 26
+Generating path: [baton-8 baton-3 baton-16]
+Checking relayer /relayer.7.zy6i4b860nh3j1h4sifnvo9hx chain baton-8
+Checking relayer /relayer.2.u19d0hufptyk8hy4l8xcvj7uc chain baton-3
+path-baton-3-baton-8: Relayer relayer-7 creates channel between baton-8 and baton-3
+path-baton-3-baton-16: Relayer relayer-5 creates channel between baton-3 and baton-16
+New Path: baton-3:cl(07-tendermint-11):co(connection-5) -> baton-16:cl(07-tendermint-3):co(connection-1)
+2024-06-03T05:17:28.406526Z	info	Starting event processor for channel handshake	{"src_chain_id": "baton-3", "src_port_id": "transfer", "dst_chain_id": "baton-16", "dst_port_id": "transfer"}
+RELAYER: Connection hops connection-5
+RELAYER: Counterparty hops connection-1
+2024-06-03T05:17:28.411771Z	info	Initializing channel	{"chain_id": "baton-3", "port_id": "transfer", "conn_id": "connection-5", "counter_conn_hops": "connection-1"}
+2024-06-03T05:17:28.418705Z	info	Chain is in sync	{"chain_name": "baton-3", "chain_id": "baton-3", "chain_id": "baton-3"}
+2024-06-03T05:17:28.420149Z	info	Chain is in sync	{"chain_name": "baton-16", "chain_id": "baton-16", "chain_id": "baton-16"}
+2024-06-03T05:17:29.425006Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-16", "chain_id": "baton-16", "height": 3486, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3486"}
+2024-06-03T05:17:34.141820Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-3", "gas_used": 159101, "fees": "263894stake", "fee_payer": "cosmos17snhj0egqxjj0ymktgqwxs4vslk30j08x8sm49", "height": 3261, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgChannelOpenInit"], "tx_hash": "2A57A47B90CFB516E5B2F363A6742E37C9EAABDA55B20F3D4DDA4CD0AC827B49"}
+ERROR cancel: error getting IBC header at height: 3263 for chain_id: baton-3, height requested is too high
+2024-06-03T05:17:37.551364Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-16", "gas_used": 172289, "fees": "282439stake", "fee_payer": "cosmos1m7qeetmyzug2u7mzz9j3qg8t8wkjaz0ny8tkr4", "height": 3490, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgChannelOpenTry"], "tx_hash": "3006B4340F63E6A8502F4CAAEA5BA125F4929705247B3D5A204E2D7B2636A839"}
+2024-06-03T05:17:38.428595Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-3", "chain_id": "baton-3", "height": 3263, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3263"}
+2024-06-03T05:17:40.428549Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-3", "chain_id": "baton-3", "height": 3264, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3264"}
+2024-06-03T05:17:42.439492Z	info	Successfully created new channel	{"chain_name": "baton-3", "chain_id": "baton-3", "channel_id": "channel-8", "connection_id": "connection-5", "port_id": "transfer"}
+2024-06-03T05:17:42.439600Z	info	Successfully created new channel	{"chain_name": "baton-3", "chain_id": "baton-3", "channel_id": "channel-7", "connection_id": "connection-6", "port_id": "transfer"}
+2024-06-03T05:17:42.906679Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-3", "gas_used": 144071, "fees": "231706stake", "fee_payer": "cosmos17snhj0egqxjj0ymktgqwxs4vslk30j08x8sm49", "height": 3265, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgChannelOpenAck"], "tx_hash": "8CEC062346EDDC66FFC601EFCBB96D5D9CCC65486CA560987B4CFFCDBBB1B3EF"}
+2024-06-03T05:17:47.432434Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-3", "chain_id": "baton-3", "height": 3268, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3268"}
+2024-06-03T05:17:47.452033Z	info	Successfully created new channel	{"chain_name": "baton-16", "chain_id": "baton-16", "channel_id": "channel-8", "connection_id": "connection-1", "port_id": "transfer"}
+2024-06-03T05:17:47.452631Z	info	Channel handshake termination candidate	{"path_name": "path-baton-3-baton-16", "chain_id": "baton-16", "client_id": "07-tendermint-3", "termination_port_id": "transfer", "observed_port_id": "transfer", "termination_counterparty_port_id": "transfer", "observed_counterparty_port_id": "transfer"}
+2024-06-03T05:17:47.452685Z	info	Found termination condition for channel handshake	{"path_name": "path-baton-3-baton-16", "chain_id": "baton-16", "client_id": "07-tendermint-3"}
+2024-06-03T05:17:47.452895Z	error	Failed to wait for block inclusion	{"provider_type": "cosmos", "error": "context canceled"}
+ERROR update: failed to get header height: post failed: Post "http://baton-leader.16.6iy5d16jjv9t0g8k5tebxduon:26657": context canceled
+ERROR update: failed to get header height: post failed: Post "http://baton-leader.3.2hawicx6fhvawzb1xn12orsqc:26657": context canceled
+
+New Path: baton-3:cl(07-tendermint-13):co(connection-6) -> baton-8:cl(07-tendermint-3):co(connection-1)
+2024-06-03T05:17:28.482208Z	info	Starting event processor for channel handshake	{"src_chain_id": "baton-3", "src_port_id": "transfer", "dst_chain_id": "baton-8", "dst_port_id": "transfer"}
+RELAYER: Connection hops connection-6
+RELAYER: Counterparty hops connection-1
+2024-06-03T05:17:28.486279Z	info	Initializing channel	{"chain_id": "baton-3", "port_id": "transfer", "conn_id": "connection-6", "counter_conn_hops": "connection-1"}
+2024-06-03T05:17:28.494397Z	info	Chain is in sync	{"chain_name": "baton-3", "chain_id": "baton-3", "chain_id": "baton-3"}
+2024-06-03T05:17:28.496180Z	info	Chain is in sync	{"chain_name": "baton-8", "chain_id": "baton-8", "chain_id": "baton-8"}
+2024-06-03T05:17:28.500541Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-8", "chain_id": "baton-8", "height": 3289, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3289"}
+2024-06-03T05:17:29.884561Z	info	Queried messages	{"chain_name": "baton-8", "chain_id": "baton-8", "num msgs": 2}
+2024-06-03T05:17:32.499108Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-8", "chain_id": "baton-8", "height": 3291, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3291"}
+2024-06-03T05:17:34.116636Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-3", "gas_used": 161692, "fees": "263365stake", "fee_payer": "cosmos1daez8s4dkm57r5d56lw72sxgn2s2sygsx5f8em", "height": 3261, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgChannelOpenInit"], "tx_hash": "F3AC97645A43193FD4927F4E2B7E6057E7840D7DE015E4D01E5BAE883AAF5DD5"}
+2024-06-03T05:17:34.500573Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-8", "chain_id": "baton-8", "height": 3292, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3292"}
+2024-06-03T05:17:39.016609Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-8", "gas_used": 172191, "fees": "282322stake", "fee_payer": "cosmos1trx52x6vd4nfglee7v8shddq6l0x64xx7qcf2h", "height": 3294, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgChannelOpenTry"], "tx_hash": "0B844EA7D5938585EB0F32F2455CACA03E54DA9ED7415A0FB7BC63E8F0CF42B4"}
+2024-06-03T05:17:40.504498Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-3", "chain_id": "baton-3", "height": 3264, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3264"}
+2024-06-03T05:17:41.504583Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-8", "chain_id": "baton-8", "height": 3296, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3296"}
+2024-06-03T05:17:42.514920Z	info	Successfully created new channel	{"chain_name": "baton-3", "chain_id": "baton-3", "channel_id": "channel-8", "connection_id": "connection-5", "port_id": "transfer"}
+2024-06-03T05:17:42.515036Z	info	Successfully created new channel	{"chain_name": "baton-3", "chain_id": "baton-3", "channel_id": "channel-7", "connection_id": "connection-6", "port_id": "transfer"}
+2024-06-03T05:17:42.924557Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-3", "gas_used": 141023, "fees": "231294stake", "fee_payer": "cosmos1daez8s4dkm57r5d56lw72sxgn2s2sygsx5f8em", "height": 3265, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgChannelOpenAck"], "tx_hash": "3E0A15A187C12C6172F8EC9C091BBEA166DCCD1411D4A2D6E0FB6E318D45D956"}
+2024-06-03T05:17:45.506080Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-8", "chain_id": "baton-8", "height": 3298, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3298"}
+2024-06-03T05:17:46.640408Z	info	Queried messages	{"chain_name": "baton-8", "chain_id": "baton-8", "num msgs": 1}
+2024-06-03T05:17:47.509461Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-3", "chain_id": "baton-3", "height": 3268, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3268"}
+2024-06-03T05:17:47.516455Z	info	Successfully created new channel	{"chain_name": "baton-8", "chain_id": "baton-8", "channel_id": "channel-7", "connection_id": "connection-1", "port_id": "transfer"}
+2024-06-03T05:17:47.516720Z	info	Channel handshake termination candidate	{"path_name": "path-baton-3-baton-8", "chain_id": "baton-8", "client_id": "07-tendermint-3", "termination_port_id": "transfer", "observed_port_id": "transfer", "termination_counterparty_port_id": "transfer", "observed_counterparty_port_id": "transfer"}
+2024-06-03T05:17:47.516902Z	info	Found termination condition for channel handshake	{"path_name": "path-baton-3-baton-8", "chain_id": "baton-8", "client_id": "07-tendermint-3"}
+2024-06-03T05:17:47.517153Z	error	Failed to wait for block inclusion	{"provider_type": "cosmos", "error": "context canceled"}
+ERROR update: failed to get header height: post failed: Post "http://baton-leader.3.2hawicx6fhvawzb1xn12orsqc:26657": context canceled
+ERROR update: failed to get header height: post failed: Post "http://baton-leader.8.s1dhkgej6qr3jbygt7tj9uccg:26657": context canceled
+
+Checking relayer /relayer.7.zy6i4b860nh3j1h4sifnvo9hx chain baton-8
+Checking relayer /relayer.2.u19d0hufptyk8hy4l8xcvj7uc chain baton-3
+Checking relayer /relayer.7.zy6i4b860nh3j1h4sifnvo9hx chain baton-3
+Checking relayer /relayer.2.u19d0hufptyk8hy4l8xcvj7uc chain baton-16
+Generating reverse path: [baton-16 baton-3 baton-8]
+Checking relayer /relayer.2.u19d0hufptyk8hy4l8xcvj7uc chain baton-16
+Checking relayer /relayer.7.zy6i4b860nh3j1h4sifnvo9hx chain baton-3
+Checking relayer /relayer.2.u19d0hufptyk8hy4l8xcvj7uc chain baton-3
+Checking relayer /relayer.7.zy6i4b860nh3j1h4sifnvo9hx chain baton-8
+Start Height: 3287, End Height 3301, RTT: 14
+Generating path: [baton-11 baton-18 baton-20]
+Checking relayer /relayer.8.onnuyf621urc843cqz77rxcup chain baton-18
+Checking relayer /relayer.3.iln9s92cvo43cyk0x37lr8hks chain baton-11
+path-baton-18-baton-20: Relayer relayer-8 creates channel between baton-18 and baton-20
+path-baton-18-baton-11: Relayer relayer-3 creates channel between baton-11 and baton-18
+New Path: baton-18:cl(07-tendermint-16):co(connection-7) -> baton-20:cl(07-tendermint-1):co(connection-0)
+2024-06-03T05:17:57.626158Z	info	Starting event processor for channel handshake	{"src_chain_id": "baton-18", "src_port_id": "transfer", "dst_chain_id": "baton-20", "dst_port_id": "transfer"}
+RELAYER: Connection hops connection-7
+RELAYER: Counterparty hops connection-0
+2024-06-03T05:17:57.755033Z	info	Initializing channel	{"chain_id": "baton-18", "port_id": "transfer", "conn_id": "connection-7", "counter_conn_hops": "connection-0"}
+2024-06-03T05:17:57.762435Z	info	Chain is in sync	{"chain_name": "baton-20", "chain_id": "baton-20", "chain_id": "baton-20"}
+2024-06-03T05:17:57.763303Z	info	Chain is in sync	{"chain_name": "baton-18", "chain_id": "baton-18", "chain_id": "baton-18"}
+2024-06-03T05:17:59.772077Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-18", "chain_id": "baton-18", "height": 3281, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3281"}
+2024-06-03T05:18:06.179155Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-18", "gas_used": 162271, "fees": "264407stake", "fee_payer": "cosmos1l4szjt83lj5drjgx3cee54wgp7afqtem9qtgwe", "height": 3284, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgChannelOpenInit"], "tx_hash": "73D3EDDEEF0EE8B5C31D4B8848575B9C19EC476A668D84F17F1568A41742B913"}
+2024-06-03T05:18:09.779172Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-18", "chain_id": "baton-18", "height": 3286, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3286"}
+2024-06-03T05:18:11.656715Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-20", "gas_used": 173294, "fees": "284248stake", "fee_payer": "cosmos1tthxzkuufvfwtvv5jxdd5hcvkcv0awwmle93jj", "height": 3313, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgChannelOpenTry"], "tx_hash": "6861C5CFB32828EE3CD3891365FF330C60368972FFED588E636230DB7FA528C4"}
+2024-06-03T05:18:14.791519Z	info	Successfully created new channel	{"chain_name": "baton-18", "chain_id": "baton-18", "channel_id": "channel-10", "connection_id": "connection-7", "port_id": "transfer"}
+2024-06-03T05:18:15.193674Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-18", "gas_used": 144572, "fees": "232549stake", "fee_payer": "cosmos1l4szjt83lj5drjgx3cee54wgp7afqtem9qtgwe", "height": 3288, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgChannelOpenAck"], "tx_hash": "291090458083A3FAA8740DBD357AFD1B5CCA67ADDB229CA0E06939456072D53F"}
+2024-06-03T05:18:16.791800Z	info	Successfully created new channel	{"chain_name": "baton-18", "chain_id": "baton-18", "channel_id": "channel-11", "connection_id": "connection-9", "port_id": "transfer"}
+2024-06-03T05:18:17.783656Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-18", "chain_id": "baton-18", "height": 3290, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3290"}
+2024-06-03T05:18:18.792005Z	info	Successfully created new channel	{"chain_name": "baton-20", "chain_id": "baton-20", "channel_id": "channel-6", "connection_id": "connection-0", "port_id": "transfer"}
+2024-06-03T05:18:18.815807Z	info	Channel handshake termination candidate	{"path_name": "path-baton-18-baton-20", "chain_id": "baton-20", "client_id": "07-tendermint-1", "termination_port_id": "transfer", "observed_port_id": "transfer", "termination_counterparty_port_id": "transfer", "observed_counterparty_port_id": "transfer"}
+2024-06-03T05:18:18.815887Z	info	Found termination condition for channel handshake	{"path_name": "path-baton-18-baton-20", "chain_id": "baton-20", "client_id": "07-tendermint-1"}
+2024-06-03T05:18:18.816021Z	error	Failed to wait for block inclusion	{"provider_type": "cosmos", "error": "context canceled"}
+ERROR update: failed to get header height: post failed: Post "http://baton-leader.20.x18yo2szh9na7r2hgpl0g941h:26657": context canceled
+ERROR update: failed to get header height: post failed: Post "http://baton-leader.18.ohmzb5p64jmkz49xep8g5eux6:26657": context canceled
+
+Checking relayer /relayer.8.onnuyf621urc843cqz77rxcup chain baton-18
+Checking relayer /relayer.8.onnuyf621urc843cqz77rxcup chain baton-20
+New Path: baton-18:cl(07-tendermint-19):co(connection-9) -> baton-11:cl(07-tendermint-1):co(connection-0)
+2024-06-03T05:17:57.615309Z	info	Starting event processor for channel handshake	{"src_chain_id": "baton-18", "src_port_id": "transfer", "dst_chain_id": "baton-11", "dst_port_id": "transfer"}
+RELAYER: Connection hops connection-9
+RELAYER: Counterparty hops connection-0
+2024-06-03T05:17:57.618727Z	info	Initializing channel	{"chain_id": "baton-18", "port_id": "transfer", "conn_id": "connection-9", "counter_conn_hops": "connection-0"}
+2024-06-03T05:17:57.624329Z	info	Chain is in sync	{"chain_name": "baton-11", "chain_id": "baton-11", "chain_id": "baton-11"}
+2024-06-03T05:17:57.625793Z	info	Chain is in sync	{"chain_name": "baton-18", "chain_id": "baton-18", "chain_id": "baton-18"}
+2024-06-03T05:18:01.630123Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-18", "chain_id": "baton-18", "height": 3282, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3282"}
+2024-06-03T05:18:06.137265Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-18", "gas_used": 159406, "fees": "264384stake", "fee_payer": "cosmos1mn44f5qrwy75qp7rtercsln4c5ddenhpv0ghvr", "height": 3284, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgChannelOpenInit"], "tx_hash": "2383C622B0680316E57713046B3490EF8355B7C7BC0F32FD5A3553D19F9BF07D"}
+2024-06-03T05:18:09.633538Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-18", "chain_id": "baton-18", "height": 3286, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3286"}
+2024-06-03T05:18:10.634448Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-18", "chain_id": "baton-18", "height": 3286, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3286"}
+2024-06-03T05:18:11.670092Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-11", "gas_used": 173271, "fees": "284207stake", "fee_payer": "cosmos1smqk4x735n386tagdypc0fa93fcngsllea8njz", "height": 3306, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgChannelOpenTry"], "tx_hash": "9238CCC609E0E963F48B8C9DE6BB3A4EB10F8DEE8C3C912438C6AD9BEC776B6E"}
+2024-06-03T05:18:14.642897Z	info	Successfully created new channel	{"chain_name": "baton-18", "chain_id": "baton-18", "channel_id": "channel-10", "connection_id": "connection-7", "port_id": "transfer"}
+2024-06-03T05:18:16.647300Z	info	Successfully created new channel	{"chain_name": "baton-18", "chain_id": "baton-18", "channel_id": "channel-11", "connection_id": "connection-9", "port_id": "transfer"}
+2024-06-03T05:18:17.069668Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-18", "gas_used": 144198, "fees": "231876stake", "fee_payer": "cosmos1mn44f5qrwy75qp7rtercsln4c5ddenhpv0ghvr", "height": 3289, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgChannelOpenAck"], "tx_hash": "6F5D29BD05153C8A665DC97DAA4E4B130C5F3056F9AA1359921F0AAAAE4EFF65"}
+2024-06-03T05:18:19.639616Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-18", "chain_id": "baton-18", "height": 3291, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3291"}
+2024-06-03T05:18:21.645419Z	info	Successfully created new channel	{"chain_name": "baton-11", "chain_id": "baton-11", "channel_id": "channel-3", "connection_id": "connection-0", "port_id": "transfer"}
+2024-06-03T05:18:21.669528Z	info	Channel handshake termination candidate	{"path_name": "path-baton-18-baton-11", "chain_id": "baton-11", "client_id": "07-tendermint-1", "termination_port_id": "transfer", "observed_port_id": "transfer", "termination_counterparty_port_id": "transfer", "observed_counterparty_port_id": "transfer"}
+2024-06-03T05:18:21.669615Z	info	Found termination condition for channel handshake	{"path_name": "path-baton-18-baton-11", "chain_id": "baton-11", "client_id": "07-tendermint-1"}
+2024-06-03T05:18:21.669676Z	error	Failed to wait for block inclusion	{"provider_type": "cosmos", "error": "context canceled"}
+ERROR update: failed to get header height: post failed: Post "http://baton-leader.18.ohmzb5p64jmkz49xep8g5eux6:26657": context canceled
+ERROR update: failed to get header height: post failed: Post "http://baton-leader.11.7dr06rzjrpwn3uiz9gtchmb46:26657": context canceled
+
+Checking relayer /relayer.3.iln9s92cvo43cyk0x37lr8hks chain baton-11
+Checking relayer /relayer.3.iln9s92cvo43cyk0x37lr8hks chain baton-18
+Generating reverse path: [baton-20 baton-18 baton-11]
+Checking relayer /relayer.8.onnuyf621urc843cqz77rxcup chain baton-20
+Checking relayer /relayer.3.iln9s92cvo43cyk0x37lr8hks chain baton-18
+Checking relayer /relayer.8.onnuyf621urc843cqz77rxcup chain baton-18
+Checking relayer /relayer.3.iln9s92cvo43cyk0x37lr8hks chain baton-11
+Start Height: 3299, End Height 3314, RTT: 15
+Generating path: [baton-1 baton-7]
+Checking relayer /relayer.3.iln9s92cvo43cyk0x37lr8hks chain baton-1
+path-baton-1-baton-7: Relayer relayer-6 creates channel between baton-1 and baton-7
+New Path: baton-1:cl(07-tendermint-10):co(connection-6) -> baton-7:cl(07-tendermint-1):co(connection-0)
+2024-06-03T05:18:30.868676Z	info	Starting event processor for channel handshake	{"src_chain_id": "baton-1", "src_port_id": "transfer", "dst_chain_id": "baton-7", "dst_port_id": "transfer"}
+RELAYER: Connection hops connection-6
+RELAYER: Counterparty hops connection-0
+2024-06-03T05:18:30.872795Z	info	Initializing channel	{"chain_id": "baton-1", "port_id": "transfer", "conn_id": "connection-6", "counter_conn_hops": "connection-0"}
+2024-06-03T05:18:30.879701Z	info	Chain is in sync	{"chain_name": "baton-7", "chain_id": "baton-7", "chain_id": "baton-7"}
+2024-06-03T05:18:30.881440Z	info	Chain is in sync	{"chain_name": "baton-1", "chain_id": "baton-1", "chain_id": "baton-1"}
+2024-06-03T05:18:33.884547Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-1", "chain_id": "baton-1", "height": 3291, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3291"}
+2024-06-03T05:18:35.989412Z	info	Queried messages	{"chain_name": "baton-1", "chain_id": "baton-1", "num msgs": 1}
+2024-06-03T05:18:36.269436Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-1", "gas_used": 162022, "fees": "264018stake", "fee_payer": "cosmos1u2qynvx5ytv59fu2plj64f99ww04ljzl3pyfd2", "height": 3292, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgChannelOpenInit"], "tx_hash": "45288D9973389DACE9DF5D155BD51946F6FB2B7E4C22CEAAE6D1CF14B7C08522"}
+2024-06-03T05:18:37.886225Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-7", "chain_id": "baton-7", "height": 3434, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3434"}
+2024-06-03T05:18:38.100140Z	info	Queried messages	{"chain_name": "baton-1", "chain_id": "baton-1", "num msgs": 1}
+2024-06-03T05:18:40.139161Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-7", "gas_used": 173074, "fees": "283912stake", "fee_payer": "cosmos1jdx8u70s2zytq2m2fv0eewnwqmh5652s6ftmfz", "height": 3435, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgChannelOpenTry"], "tx_hash": "E4580678269A0401EAC4789246CB94291FF95F33501D1340B03EA428EDB7897A"}
+2024-06-03T05:18:46.889879Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-1", "chain_id": "baton-1", "height": 3296, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3296"}
+2024-06-03T05:18:47.690051Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-1", "gas_used": 143930, "fees": "231453stake", "fee_payer": "cosmos1u2qynvx5ytv59fu2plj64f99ww04ljzl3pyfd2", "height": 3296, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgChannelOpenAck"], "tx_hash": "354861478522C0441682C117003BF4FDA35167F197F56C661967E4F81A2DA4F3"}
+2024-06-03T05:18:47.890817Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-7", "chain_id": "baton-7", "height": 3439, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3439"}
+2024-06-03T05:18:47.935181Z	info	Successfully created new channel	{"chain_name": "baton-1", "chain_id": "baton-1", "channel_id": "channel-15", "connection_id": "connection-6", "port_id": "transfer"}
+2024-06-03T05:18:47.935448Z	info	Queried messages	{"chain_name": "baton-1", "chain_id": "baton-1", "num msgs": 1}
+2024-06-03T05:18:48.891376Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-1", "chain_id": "baton-1", "height": 3297, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3297"}
+2024-06-03T05:18:50.054857Z	info	Queried messages	{"chain_name": "baton-1", "chain_id": "baton-1", "num msgs": 1}
+2024-06-03T05:18:51.900180Z	info	Successfully created new channel	{"chain_name": "baton-7", "chain_id": "baton-7", "channel_id": "channel-6", "connection_id": "connection-0", "port_id": "transfer"}
+2024-06-03T05:18:51.900383Z	info	Channel handshake termination candidate	{"path_name": "path-baton-1-baton-7", "chain_id": "baton-7", "client_id": "07-tendermint-1", "termination_port_id": "transfer", "observed_port_id": "transfer", "termination_counterparty_port_id": "transfer", "observed_counterparty_port_id": "transfer"}
+2024-06-03T05:18:51.900441Z	info	Found termination condition for channel handshake	{"path_name": "path-baton-1-baton-7", "chain_id": "baton-7", "client_id": "07-tendermint-1"}
+2024-06-03T05:18:51.900569Z	error	Failed to wait for block inclusion	{"provider_type": "cosmos", "error": "context canceled"}
+ERROR update: failed to get header height: post failed: Post "http://baton-leader.1.e6d4pi22zd7tf0fgmrywct7jz:26657": context canceled
+ERROR update: failed to get header height: post failed: Post "http://baton-leader.7.7badv4gqo1gkfqe3o57ei0qrn:26657": context canceled
+
+Checking relayer /relayer.3.iln9s92cvo43cyk0x37lr8hks chain baton-1
+Checking relayer /relayer.3.iln9s92cvo43cyk0x37lr8hks chain baton-7
+Generating reverse path: [baton-7 baton-1]
+Checking relayer /relayer.3.iln9s92cvo43cyk0x37lr8hks chain baton-7
+Checking relayer /relayer.3.iln9s92cvo43cyk0x37lr8hks chain baton-1
+Start Height: 3287, End Height 3301, RTT: 14
+Generating path: [baton-15 baton-20]
+Checking relayer /relayer.7.zy6i4b860nh3j1h4sifnvo9hx chain baton-15
+Checking relayer /relayer.7.zy6i4b860nh3j1h4sifnvo9hx chain baton-20
+Generating reverse path: [baton-20 baton-15]
+Checking relayer /relayer.7.zy6i4b860nh3j1h4sifnvo9hx chain baton-20
+Checking relayer /relayer.7.zy6i4b860nh3j1h4sifnvo9hx chain baton-15
+Start Height: 3318, End Height 3321, RTT: 3
+Generating path: [baton-15 baton-1 baton-16]
+Checking relayer /relayer.2.u19d0hufptyk8hy4l8xcvj7uc chain baton-1
+Checking relayer /relayer.7.zy6i4b860nh3j1h4sifnvo9hx chain baton-15
+path-baton-1-baton-15: Relayer relayer-7 creates channel between baton-15 and baton-1
+Checking relayer /relayer.2.u19d0hufptyk8hy4l8xcvj7uc chain baton-16
+New Path: baton-1:cl(07-tendermint-15):co(connection-5) -> baton-15:cl(07-tendermint-1):co(connection-0)
+2024-06-03T05:19:07.024581Z	info	Starting event processor for channel handshake	{"src_chain_id": "baton-1", "src_port_id": "transfer", "dst_chain_id": "baton-15", "dst_port_id": "transfer"}
+RELAYER: Connection hops connection-5
+RELAYER: Counterparty hops connection-0
+2024-06-03T05:19:07.029202Z	info	Initializing channel	{"chain_id": "baton-1", "port_id": "transfer", "conn_id": "connection-5", "counter_conn_hops": "connection-0"}
+2024-06-03T05:19:07.036001Z	info	Chain is in sync	{"chain_name": "baton-15", "chain_id": "baton-15", "chain_id": "baton-15"}
+2024-06-03T05:19:07.037276Z	info	Chain is in sync	{"chain_name": "baton-1", "chain_id": "baton-1", "chain_id": "baton-1"}
+2024-06-03T05:19:08.041760Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-1", "chain_id": "baton-1", "height": 3308, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3308"}
+2024-06-03T05:19:08.041807Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-15", "chain_id": "baton-15", "height": 3324, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3324"}
+2024-06-03T05:19:12.266742Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-1", "gas_used": 162225, "fees": "264384stake", "fee_payer": "cosmos1p2k32v63ajfyyn25af8rd7md7fhw53078rgs2m", "height": 3310, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgChannelOpenInit"], "tx_hash": "1EEAB07D4031B0F12391F292C9B21E3089DC35BE0A4B2B63C2CE06C8369EC699"}
+2024-06-03T05:19:13.044422Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-15", "chain_id": "baton-15", "height": 3327, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3327"}
+2024-06-03T05:19:13.045504Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-1", "chain_id": "baton-1", "height": 3311, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3311"}
+2024-06-03T05:19:14.087007Z	info	Queried messages	{"chain_name": "baton-15", "chain_id": "baton-15", "num msgs": 1}
+2024-06-03T05:19:15.044162Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-1", "chain_id": "baton-1", "height": 3312, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3312"}
+2024-06-03T05:19:15.044504Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-15", "chain_id": "baton-15", "height": 3328, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3328"}
+2024-06-03T05:19:16.044762Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-1", "chain_id": "baton-1", "height": 3312, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3312"}
+2024-06-03T05:19:16.044864Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-15", "chain_id": "baton-15", "height": 3328, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3328"}
+2024-06-03T05:19:18.642363Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-15", "gas_used": 173392, "fees": "284484stake", "fee_payer": "cosmos1m7nyje5ceppnhwnj05n3g2ju4zsepp5m9n6ye3", "height": 3329, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgChannelOpenTry"], "tx_hash": "B490A72C78AB61409838BD5B2683361FB57321B325B9333786BF7B46B1E0F2B4"}
+2024-06-03T05:19:22.059226Z	info	Queried messages	{"chain_name": "baton-1", "chain_id": "baton-1", "num msgs": 1}
+2024-06-03T05:19:23.050072Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-1", "chain_id": "baton-1", "height": 3316, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3316"}
+2024-06-03T05:19:23.906546Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-1", "gas_used": 144142, "fees": "231834stake", "fee_payer": "cosmos1p2k32v63ajfyyn25af8rd7md7fhw53078rgs2m", "height": 3316, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgChannelOpenAck"], "tx_hash": "D4034E64AD56A67F20736229BE1BF5D8F6F6C60C081F3AF50221F41D7B88F855"}
+2024-06-03T05:19:24.155266Z	info	Successfully created new channel	{"chain_name": "baton-1", "chain_id": "baton-1", "channel_id": "channel-16", "connection_id": "connection-5", "port_id": "transfer"}
+2024-06-03T05:19:24.158721Z	info	Queried messages	{"chain_name": "baton-1", "chain_id": "baton-1", "num msgs": 2}
+2024-06-03T05:19:25.049912Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-15", "chain_id": "baton-15", "height": 3333, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3333"}
+2024-06-03T05:19:27.050629Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-15", "chain_id": "baton-15", "height": 3334, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3334"}
+2024-06-03T05:19:27.058828Z	info	Queried messages	{"chain_name": "baton-1", "chain_id": "baton-1", "num msgs": 1}
+2024-06-03T05:19:27.685750Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-15", "gas_used": 144083, "fees": "231728stake", "fee_payer": "cosmos1m7nyje5ceppnhwnj05n3g2ju4zsepp5m9n6ye3", "height": 3334, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgChannelOpenConfirm"], "tx_hash": "EEC031C8E8141D9BC68CB8374F8F1ED5C60C52687885F513FBA4D0A9C2F19499"}
+2024-06-03T05:19:28.052578Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-1", "chain_id": "baton-1", "height": 3319, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #3319"}
+2024-06-03T05:19:28.059964Z	info	Successfully created new channel	{"chain_name": "baton-15", "chain_id": "baton-15", "channel_id": "channel-11", "connection_id": "connection-0", "port_id": "transfer"}
+2024-06-03T05:19:28.060187Z	info	Channel handshake termination candidate	{"path_name": "path-baton-1-baton-15", "chain_id": "baton-15", "client_id": "07-tendermint-1", "termination_port_id": "transfer", "observed_port_id": "transfer", "termination_counterparty_port_id": "transfer", "observed_counterparty_port_id": "transfer"}
+2024-06-03T05:19:28.060235Z	info	Found termination condition for channel handshake	{"path_name": "path-baton-1-baton-15", "chain_id": "baton-15", "client_id": "07-tendermint-1"}
+ERROR update: failed to get header height: post failed: Post "http://baton-leader.1.e6d4pi22zd7tf0fgmrywct7jz:26657": context canceled
+ERROR update: failed to get header height: post failed: Post "http://baton-leader.15.oj83h8r2tnikk21xbtk3jbvxc:26657": context canceled
+
+Checking relayer /relayer.7.zy6i4b860nh3j1h4sifnvo9hx chain baton-15
+Checking relayer /relayer.7.zy6i4b860nh3j1h4sifnvo9hx chain baton-1
+Generating reverse path: [baton-16 baton-1 baton-15]
+Checking relayer /relayer.2.u19d0hufptyk8hy4l8xcvj7uc chain baton-16
+Checking relayer /relayer.7.zy6i4b860nh3j1h4sifnvo9hx chain baton-1
+Checking relayer /relayer.2.u19d0hufptyk8hy4l8xcvj7uc chain baton-1
+Checking relayer /relayer.7.zy6i4b860nh3j1h4sifnvo9hx chain baton-15
+Start Height: 3322, End Height 3337, RTT: 15
+Generating path: [baton-7 baton-1]
+Checking relayer /relayer.3.iln9s92cvo43cyk0x37lr8hks chain baton-7
+Checking relayer /relayer.3.iln9s92cvo43cyk0x37lr8hks chain baton-1
+Generating reverse path: [baton-1 baton-7]
+Checking relayer /relayer.3.iln9s92cvo43cyk0x37lr8hks chain baton-1
+Checking relayer /relayer.3.iln9s92cvo43cyk0x37lr8hks chain baton-7
+Start Height: 3465, End Height 3467, RTT: 2
+Generating path: [baton-20 baton-13 baton-5]
+Checking relayer /relayer.3.iln9s92cvo43cyk0x37lr8hks chain baton-20
+Checking relayer /relayer.7.zy6i4b860nh3j1h4sifnvo9hx chain baton-13
+Checking relayer /relayer.3.iln9s92cvo43cyk0x37lr8hks chain baton-13
+Checking relayer /relayer.7.zy6i4b860nh3j1h4sifnvo9hx chain baton-5
+Generating reverse path: [baton-5 baton-13 baton-20]
+Checking relayer /relayer.3.iln9s92cvo43cyk0x37lr8hks chain baton-13
+Checking relayer /relayer.7.zy6i4b860nh3j1h4sifnvo9hx chain baton-5
+Checking relayer /relayer.3.iln9s92cvo43cyk0x37lr8hks chain baton-20
+Checking relayer /relayer.7.zy6i4b860nh3j1h4sifnvo9hx chain baton-13
+Start Height: 3359, End Height 3362, RTT: 3
+Generating path: [baton-20 baton-15 baton-17 baton-8]
+Checking relayer /relayer.2.u19d0hufptyk8hy4l8xcvj7uc chain baton-15
+Checking relayer /relayer.8.onnuyf621urc843cqz77rxcup chain baton-17
+Checking relayer /relayer.7.zy6i4b860nh3j1h4sifnvo9hx chain baton-20
+Checking relayer /relayer.2.u19d0hufptyk8hy4l8xcvj7uc chain baton-17
+Checking relayer /relayer.8.onnuyf621urc843cqz77rxcup chain baton-8
+Checking relayer /relayer.7.zy6i4b860nh3j1h4sifnvo9hx chain baton-15
+Generating reverse path: [baton-8 baton-10 baton-13 baton-20]
+Checking relayer /relayer.3.iln9s92cvo43cyk0x37lr8hks chain baton-8
+Checking relayer /relayer.7.zy6i4b860nh3j1h4sifnvo9hx chain baton-10
+Checking relayer /relayer.3.iln9s92cvo43cyk0x37lr8hks chain baton-10
+Checking relayer /relayer.7.zy6i4b860nh3j1h4sifnvo9hx chain baton-13
+Checking relayer /relayer.3.iln9s92cvo43cyk0x37lr8hks chain baton-13
+Checking relayer /relayer.3.iln9s92cvo43cyk0x37lr8hks chain baton-20
+Start Height: 3363, End Height 3366, RTT: 3
+Generating path: [baton-20 baton-18 baton-11]
+Checking relayer /relayer.3.iln9s92cvo43cyk0x37lr8hks chain baton-18
+Checking relayer /relayer.8.onnuyf621urc843cqz77rxcup chain baton-20
+Checking relayer /relayer.3.iln9s92cvo43cyk0x37lr8hks chain baton-11
+Checking relayer /relayer.8.onnuyf621urc843cqz77rxcup chain baton-18
+Generating reverse path: [baton-11 baton-18 baton-20]
+Checking relayer /relayer.8.onnuyf621urc843cqz77rxcup chain baton-18
+Checking relayer /relayer.3.iln9s92cvo43cyk0x37lr8hks chain baton-11
+Checking relayer /relayer.8.onnuyf621urc843cqz77rxcup chain baton-20
+Checking relayer /relayer.3.iln9s92cvo43cyk0x37lr8hks chain baton-18
+Start Height: 3367, End Height 3369, RTT: 2
+Generating path: [baton-20 baton-15]
+Checking relayer /relayer.7.zy6i4b860nh3j1h4sifnvo9hx chain baton-20
+Checking relayer /relayer.7.zy6i4b860nh3j1h4sifnvo9hx chain baton-15
+Generating reverse path: [baton-15 baton-20]
+Checking relayer /relayer.7.zy6i4b860nh3j1h4sifnvo9hx chain baton-15
+Checking relayer /relayer.7.zy6i4b860nh3j1h4sifnvo9hx chain baton-20
+Start Height: 3370, End Height 3372, RTT: 2
+Generating path: [baton-16 baton-3 baton-8]
+Checking relayer /relayer.2.u19d0hufptyk8hy4l8xcvj7uc chain baton-16
+Checking relayer /relayer.7.zy6i4b860nh3j1h4sifnvo9hx chain baton-3
+Checking relayer /relayer.7.zy6i4b860nh3j1h4sifnvo9hx chain baton-8
+Checking relayer /relayer.2.u19d0hufptyk8hy4l8xcvj7uc chain baton-3
+Generating reverse path: [baton-8 baton-3 baton-16]
+Checking relayer /relayer.7.zy6i4b860nh3j1h4sifnvo9hx chain baton-8
+Checking relayer /relayer.2.u19d0hufptyk8hy4l8xcvj7uc chain baton-3
+Checking relayer /relayer.2.u19d0hufptyk8hy4l8xcvj7uc chain baton-16
+Checking relayer /relayer.7.zy6i4b860nh3j1h4sifnvo9hx chain baton-3
+Start Height: 3576, End Height 3578, RTT: 2
+Generating path: [baton-16 baton-1 baton-9]
+Checking relayer /relayer.2.u19d0hufptyk8hy4l8xcvj7uc chain baton-16
+Checking relayer /relayer.8.onnuyf621urc843cqz77rxcup chain baton-1
+Checking relayer /relayer.2.u19d0hufptyk8hy4l8xcvj7uc chain baton-1
+Checking relayer /relayer.8.onnuyf621urc843cqz77rxcup chain baton-9
+Generating reverse path: [baton-9 baton-1 baton-16]
+Checking relayer /relayer.2.u19d0hufptyk8hy4l8xcvj7uc chain baton-1
+Checking relayer /relayer.8.onnuyf621urc843cqz77rxcup chain baton-9
+Checking relayer /relayer.8.onnuyf621urc843cqz77rxcup chain baton-1
+Checking relayer /relayer.2.u19d0hufptyk8hy4l8xcvj7uc chain baton-16
+Start Height: 3578, End Height 3581, RTT: 3
+Generating path: [baton-16 baton-1 baton-15]
+Checking relayer /relayer.7.zy6i4b860nh3j1h4sifnvo9hx chain baton-1
+Checking relayer /relayer.2.u19d0hufptyk8hy4l8xcvj7uc chain baton-16
+Checking relayer /relayer.2.u19d0hufptyk8hy4l8xcvj7uc chain baton-1
+Checking relayer /relayer.7.zy6i4b860nh3j1h4sifnvo9hx chain baton-15
+Generating reverse path: [baton-15 baton-1 baton-16]
+Checking relayer /relayer.2.u19d0hufptyk8hy4l8xcvj7uc chain baton-1
+Checking relayer /relayer.7.zy6i4b860nh3j1h4sifnvo9hx chain baton-15
+Checking relayer /relayer.2.u19d0hufptyk8hy4l8xcvj7uc chain baton-16
+Checking relayer /relayer.7.zy6i4b860nh3j1h4sifnvo9hx chain baton-1
+Start Height: 3582, End Height 3585, RTT: 3
+{cosmos1u2qynvx5ytv59fu2plj64f99ww04ljzl3pyfd2 9999999963777742stake}
+relayer-6 : baton-1 : {"address":"cosmos1u2qynvx5ytv59fu2plj64f99ww04ljzl3pyfd2","balance":"9999999963777742stake"}
+{cosmos1rzn8cflr74nt0d96sdqap6dxtn4alf98eeks05 9999999926734944stake}
+relayer-3 : baton-1 : {"address":"cosmos1rzn8cflr74nt0d96sdqap6dxtn4alf98eeks05","balance":"9999999926734944stake"}
+{cosmos18w0jx8n5luwc5fsdnk6nr8960m5ed7fdp4xk3t 19999999913683664stake}
+relayer-2 : baton-1 : {"address":"cosmos18w0jx8n5luwc5fsdnk6nr8960m5ed7fdp4xk3t","balance":"19999999913683664stake"}
+{cosmos1ham6mxtlzdtw62pp6tnuqv5kwuwktld8qar3mn 19999999959337761stake}
+relayer-8 : baton-1 : {"address":"cosmos1ham6mxtlzdtw62pp6tnuqv5kwuwktld8qar3mn","balance":"19999999959337761stake"}
+{cosmos1gzrzcw5xr4j84jp6mqre96wrth3rz2dwuwx9w4 9999999938147236stake}
+relayer-1 : baton-1 : {"address":"cosmos1gzrzcw5xr4j84jp6mqre96wrth3rz2dwuwx9w4","balance":"9999999938147236stake"}
+{cosmos15kwwngn805fazkrv9rqvqvxxuqpalj395fwefr 9999999923690834stake}
+relayer-5 : baton-1 : {"address":"cosmos15kwwngn805fazkrv9rqvqvxxuqpalj395fwefr","balance":"9999999923690834stake"}
+{cosmos1ayuv9wm808vxn0q9rjqe320wymlxzqzm8llxxf 19999999924389795stake}
+relayer-4 : baton-1 : {"address":"cosmos1ayuv9wm808vxn0q9rjqe320wymlxzqzm8llxxf","balance":"19999999924389795stake"}
+{cosmos1p2k32v63ajfyyn25af8rd7md7fhw53078rgs2m 9999999953277143stake}
+relayer-7 : baton-1 : {"address":"cosmos1p2k32v63ajfyyn25af8rd7md7fhw53078rgs2m","balance":"9999999953277143stake"}
+{cosmos1c7qcj8ccx97837ag4cdk9qg6d2nj39hr77k4cv 19999999961905778stake}
+relayer-1 : baton-2 : {"address":"cosmos1c7qcj8ccx97837ag4cdk9qg6d2nj39hr77k4cv","balance":"19999999961905778stake"}
+{cosmos1hcz42xqqw2jzzdflehlsrfnym6kettpc2kvuel 19999999929793041stake}
+relayer-8 : baton-2 : {"address":"cosmos1hcz42xqqw2jzzdflehlsrfnym6kettpc2kvuel","balance":"19999999929793041stake"}
+{cosmos1x8xdy5yqmyqpf6fex0rnr3xmw3ktaspq845e7r 10000000000000000stake}
+relayer-6 : baton-2 : {"address":"cosmos1x8xdy5yqmyqpf6fex0rnr3xmw3ktaspq845e7r","balance":"10000000000000000stake"}
+{cosmos16n87uuyempc4kr0tkgqcl0aahwgw9mam7wsgx0 19999999933631057stake}
+relayer-3 : baton-2 : {"address":"cosmos16n87uuyempc4kr0tkgqcl0aahwgw9mam7wsgx0","balance":"19999999933631057stake"}
+{cosmos1w96zp0dg8zyrzpzxn5uswq7n3fczl888h3z4r7 20000000000000000stake}
+relayer-7 : baton-2 : {"address":"cosmos1w96zp0dg8zyrzpzxn5uswq7n3fczl888h3z4r7","balance":"20000000000000000stake"}
+{cosmos1fuhw2ffxtugptlsnkv7w9grwq9mqhtu0mlckfs 10000000000000000stake}
+relayer-4 : baton-2 : {"address":"cosmos1fuhw2ffxtugptlsnkv7w9grwq9mqhtu0mlckfs","balance":"10000000000000000stake"}
+{cosmos1w37eh9jw829a3x7yxpjlfn4w4jnwjq08f8cqaa 19999999922538043stake}
+relayer-5 : baton-2 : {"address":"cosmos1w37eh9jw829a3x7yxpjlfn4w4jnwjq08f8cqaa","balance":"19999999922538043stake"}
+{cosmos1tcdxqs58wm8vhp6vm4turlzfld5gvushetx9ce 20000000000000000stake}
+relayer-2 : baton-2 : {"address":"cosmos1tcdxqs58wm8vhp6vm4turlzfld5gvushetx9ce","balance":"20000000000000000stake"}
+{cosmos1p4asn89wgne7hywel9l0slmdv6j33xxd98lhuw 10000000000000000stake}
+relayer-8 : baton-3 : {"address":"cosmos1p4asn89wgne7hywel9l0slmdv6j33xxd98lhuw","balance":"10000000000000000stake"}
+{cosmos1hznntmmgsu08f9n05c367vtcu2j6har33wl7ap 20000000000000000stake}
+relayer-6 : baton-3 : {"address":"cosmos1hznntmmgsu08f9n05c367vtcu2j6har33wl7ap","balance":"20000000000000000stake"}
+{cosmos1zw3ww3uqfs7ay885xr5nhtn9fmjf5lh4smevuu 9999999970823597stake}
+relayer-1 : baton-3 : {"address":"cosmos1zw3ww3uqfs7ay885xr5nhtn9fmjf5lh4smevuu","balance":"9999999970823597stake"}
+{cosmos1nk2ry8yuyvl4zrs6rp9zpwz6k2e7ytd3gfdsvj 20000000000000000stake}
+relayer-3 : baton-3 : {"address":"cosmos1nk2ry8yuyvl4zrs6rp9zpwz6k2e7ytd3gfdsvj","balance":"20000000000000000stake"}
+{cosmos18pdt6dzpq9wvetq7kgt5ynclxjqx6ew3gau60x 19999999896363781stake}
+relayer-4 : baton-3 : {"address":"cosmos18pdt6dzpq9wvetq7kgt5ynclxjqx6ew3gau60x","balance":"19999999896363781stake"}
+{cosmos1daez8s4dkm57r5d56lw72sxgn2s2sygsx5f8em 19999999926947929stake}
+relayer-7 : baton-3 : {"address":"cosmos1daez8s4dkm57r5d56lw72sxgn2s2sygsx5f8em","balance":"19999999926947929stake"}
+{cosmos17snhj0egqxjj0ymktgqwxs4vslk30j08x8sm49 9999999929751037stake}
+relayer-5 : baton-3 : {"address":"cosmos17snhj0egqxjj0ymktgqwxs4vslk30j08x8sm49","balance":"9999999929751037stake"}
+{cosmos1q4p4d82jsacrr8e0ttwethnaxff8x5sx2exzrw 19999999962051148stake}
+relayer-2 : baton-3 : {"address":"cosmos1q4p4d82jsacrr8e0ttwethnaxff8x5sx2exzrw","balance":"19999999962051148stake"}
+{cosmos1yqqwfmt5gv2c9h205t50fr5jgce45ysa378zz6 20000000000000000stake}
+relayer-3 : baton-4 : {"address":"cosmos1yqqwfmt5gv2c9h205t50fr5jgce45ysa378zz6","balance":"20000000000000000stake"}
+{cosmos155fsg3r6gf97padhn3n7x0j8pwh4tvdaw5wemq 9999999958670321stake}
+relayer-6 : baton-4 : {"address":"cosmos155fsg3r6gf97padhn3n7x0j8pwh4tvdaw5wemq","balance":"9999999958670321stake"}
+{cosmos19gdhxvjyr6ev330zl6spdhjnq7zca9877sgt0r 19999999945688447stake}
+relayer-8 : baton-4 : {"address":"cosmos19gdhxvjyr6ev330zl6spdhjnq7zca9877sgt0r","balance":"19999999945688447stake"}
+{cosmos1sqme3w8dkrrw7ev4hk5jy2676fxahkxxukn05q 19999999972188176stake}
+relayer-1 : baton-4 : {"address":"cosmos1sqme3w8dkrrw7ev4hk5jy2676fxahkxxukn05q","balance":"19999999972188176stake"}
+{cosmos1h2slq2x0wxzwccy4l90jx3n0ej3zarqlezsdn7 19999999949681935stake}
+relayer-5 : baton-4 : {"address":"cosmos1h2slq2x0wxzwccy4l90jx3n0ej3zarqlezsdn7","balance":"19999999949681935stake"}
+{cosmos19cjp9sjvvgaa0ed3rymtqm6c2a4ym5gprzvwag 9999999852727200stake}
+relayer-2 : baton-4 : {"address":"cosmos19cjp9sjvvgaa0ed3rymtqm6c2a4ym5gprzvwag","balance":"9999999852727200stake"}
+{cosmos1hz07fdmcylu67r4jmls4auv28zvedq3wa9n39a 10000000000000000stake}
+relayer-7 : baton-4 : {"address":"cosmos1hz07fdmcylu67r4jmls4auv28zvedq3wa9n39a","balance":"10000000000000000stake"}
+{cosmos13n020j0lqyww7utfqu5ten7s7lusn2z9pc63nh 10000000000000000stake}
+relayer-4 : baton-4 : {"address":"cosmos13n020j0lqyww7utfqu5ten7s7lusn2z9pc63nh","balance":"10000000000000000stake"}
+{cosmos1g2fujjswrh8rzc56348480nvkp9tgvyk77yz7x 19999999892836850stake}
+relayer-3 : baton-5 : {"address":"cosmos1g2fujjswrh8rzc56348480nvkp9tgvyk77yz7x","balance":"19999999892836850stake"}
+{cosmos1eexyrzrmlfdw8xhl7rc5cj4ncnfx3und39w373 19999999962238602stake}
+relayer-6 : baton-5 : {"address":"cosmos1eexyrzrmlfdw8xhl7rc5cj4ncnfx3und39w373","balance":"19999999962238602stake"}
+{cosmos17gzerr08hufet824rk0f3kuleu8nxq5tht0fn9 19999999959980821stake}
+relayer-1 : baton-5 : {"address":"cosmos17gzerr08hufet824rk0f3kuleu8nxq5tht0fn9","balance":"19999999959980821stake"}
+{cosmos107x202975kyprgnlu0xnexh4ql9yc6h7kyv6gj 9999999910682891stake}
+relayer-8 : baton-5 : {"address":"cosmos107x202975kyprgnlu0xnexh4ql9yc6h7kyv6gj","balance":"9999999910682891stake"}
+{cosmos1ta53ghusr6p7y7z38n0dmxfqplefs50xx6c982 9999999964374271stake}
+relayer-2 : baton-5 : {"address":"cosmos1ta53ghusr6p7y7z38n0dmxfqplefs50xx6c982","balance":"9999999964374271stake"}
+{cosmos1az3vwe7vussaqxf3uz3k3llwj6ppdquhcjzz7c 20000000000000000stake}
+relayer-5 : baton-5 : {"address":"cosmos1az3vwe7vussaqxf3uz3k3llwj6ppdquhcjzz7c","balance":"20000000000000000stake"}
+{cosmos1q6ttv3cpp6r39awt9l3l8mpmzhtlyruta4vcs7 10000000000000000stake}
+relayer-7 : baton-5 : {"address":"cosmos1q6ttv3cpp6r39awt9l3l8mpmzhtlyruta4vcs7","balance":"10000000000000000stake"}
+{cosmos14tderdscjzauahczq4nqk796uzqm9udxnflpth 10000000000000000stake}
+relayer-6 : baton-6 : {"address":"cosmos14tderdscjzauahczq4nqk796uzqm9udxnflpth","balance":"10000000000000000stake"}
+{cosmos175ylxyxytrsnmwe7amat3esym498dy8wysmp62 19999999927336853stake}
+relayer-4 : baton-5 : {"address":"cosmos175ylxyxytrsnmwe7amat3esym498dy8wysmp62","balance":"19999999927336853stake"}
+{cosmos1xytc30zufdhtq00sp600v57nu6lzpsuz3eru4c 10000000000000000stake}
+relayer-3 : baton-6 : {"address":"cosmos1xytc30zufdhtq00sp600v57nu6lzpsuz3eru4c","balance":"10000000000000000stake"}
+{cosmos17h5469xfy4djq6zmtekfac6r0ye7f2c9x8p4kc 20000000000000000stake}
+relayer-1 : baton-6 : {"address":"cosmos17h5469xfy4djq6zmtekfac6r0ye7f2c9x8p4kc","balance":"20000000000000000stake"}
+{cosmos1jtctl44q3479ganmulsdgz0mgw8u6405t3sesp 19999999941575519stake}
+relayer-8 : baton-6 : {"address":"cosmos1jtctl44q3479ganmulsdgz0mgw8u6405t3sesp","balance":"19999999941575519stake"}
+{cosmos1a8rdzmyrz2qnz5n7fkpj8w8ajt2ys0tsfqzy53 9999999931879553stake}
+relayer-2 : baton-6 : {"address":"cosmos1a8rdzmyrz2qnz5n7fkpj8w8ajt2ys0tsfqzy53","balance":"9999999931879553stake"}
+{cosmos1ka0zsf4ca5a62t7hq0mer48h2hjs5dvem6w485 20000000000000000stake}
+relayer-5 : baton-6 : {"address":"cosmos1ka0zsf4ca5a62t7hq0mer48h2hjs5dvem6w485","balance":"20000000000000000stake"}
+{cosmos1jdx8u70s2zytq2m2fv0eewnwqmh5652s6ftmfz 9999999913130412stake}
+relayer-6 : baton-7 : {"address":"cosmos1jdx8u70s2zytq2m2fv0eewnwqmh5652s6ftmfz","balance":"9999999913130412stake"}
+{cosmos10lvn9emd6492xwguzyqypu4g94r9wrz89e99gc 19999999956966999stake}
+relayer-3 : baton-7 : {"address":"cosmos10lvn9emd6492xwguzyqypu4g94r9wrz89e99gc","balance":"19999999956966999stake"}
+{cosmos1ur3dm3h70vp59gwnrf04jzk7efx6pxwkcwp233 19999999878183071stake}
+relayer-7 : baton-6 : {"address":"cosmos1ur3dm3h70vp59gwnrf04jzk7efx6pxwkcwp233","balance":"19999999878183071stake"}
+{cosmos1gzxz8x07h0vfkhkhmw2dzn7x4xtmg6qywv0acy 19999999897416388stake}
+relayer-4 : baton-6 : {"address":"cosmos1gzxz8x07h0vfkhkhmw2dzn7x4xtmg6qywv0acy","balance":"19999999897416388stake"}
+{cosmos1hmvn6zr7gz490kad2sqxw4sd8em99kmqx4hlsh 20000000000000000stake}
+relayer-1 : baton-7 : {"address":"cosmos1hmvn6zr7gz490kad2sqxw4sd8em99kmqx4hlsh","balance":"20000000000000000stake"}
+{cosmos128zdg2tkus40mz0sqvqy7rulffgxvjkdry4n7s 20000000000000000stake}
+relayer-8 : baton-7 : {"address":"cosmos128zdg2tkus40mz0sqvqy7rulffgxvjkdry4n7s","balance":"20000000000000000stake"}
+{cosmos17pjf0rwgv99gzpcrmjtv6e4q3wcrfs84nckhkt 10000000000000000stake}
+relayer-2 : baton-7 : {"address":"cosmos17pjf0rwgv99gzpcrmjtv6e4q3wcrfs84nckhkt","balance":"10000000000000000stake"}
+{cosmos1r3tt9ga76332txxes3907ksv8svaca06qwkx33 9999999957424397stake}
+relayer-5 : baton-7 : {"address":"cosmos1r3tt9ga76332txxes3907ksv8svaca06qwkx33","balance":"9999999957424397stake"}
+{cosmos1rckk5cc98u0z4dxa4kjjeuflhk4avefzqna3lr 20000000000000000stake}
+relayer-3 : baton-8 : {"address":"cosmos1rckk5cc98u0z4dxa4kjjeuflhk4avefzqna3lr","balance":"20000000000000000stake"}
+{cosmos1qmkxrufqggvc7cqp4uqmef5qql7x60gqyqq8n3 9999999880926182stake}
+relayer-6 : baton-8 : {"address":"cosmos1qmkxrufqggvc7cqp4uqmef5qql7x60gqyqq8n3","balance":"9999999880926182stake"}
+{cosmos1lwwhu63qz7d0msugak9v3pqvqa937pc462ps2q 19999999907160092stake}
+relayer-7 : baton-7 : {"address":"cosmos1lwwhu63qz7d0msugak9v3pqvqa937pc462ps2q","balance":"19999999907160092stake"}
+{cosmos1rzn0jfm0ym6uzp2d2jc0s6nfsq5n3n2mne6mpt 20000000000000000stake}
+relayer-4 : baton-7 : {"address":"cosmos1rzn0jfm0ym6uzp2d2jc0s6nfsq5n3n2mne6mpt","balance":"20000000000000000stake"}
+{cosmos1qkc9h7quc4ywtvhyf0fk85yu9gaewe6u3n2aat 19999999976099803stake}
+relayer-1 : baton-8 : {"address":"cosmos1qkc9h7quc4ywtvhyf0fk85yu9gaewe6u3n2aat","balance":"19999999976099803stake"}
+{cosmos1zg5lwu82t2wcafrzsld8ygcr9rrnwuk6q0jpdl 19999999910013950stake}
+relayer-8 : baton-8 : {"address":"cosmos1zg5lwu82t2wcafrzsld8ygcr9rrnwuk6q0jpdl","balance":"19999999910013950stake"}
+{cosmos1wm04laktdxmkwzs2egpkz64g06xffgxkf2wq7j 10000000000000000stake}
+relayer-2 : baton-8 : {"address":"cosmos1wm04laktdxmkwzs2egpkz64g06xffgxkf2wq7j","balance":"10000000000000000stake"}
+{cosmos13emh5yu3p5876cq78h7hldmz2v4vvsm5dkx2ap 20000000000000000stake}
+relayer-3 : baton-9 : {"address":"cosmos13emh5yu3p5876cq78h7hldmz2v4vvsm5dkx2ap","balance":"20000000000000000stake"}
+{cosmos1ye6cdw3a8gj0ttjcnwukflutk3g2l4n52gjcht 10000000000000000stake}
+relayer-5 : baton-8 : {"address":"cosmos1ye6cdw3a8gj0ttjcnwukflutk3g2l4n52gjcht","balance":"10000000000000000stake"}
+{cosmos1xanndcg87vkfvzv9fy6qwshhrjl86pwsdkp0ww 9999999944284540stake}
+relayer-6 : baton-9 : {"address":"cosmos1xanndcg87vkfvzv9fy6qwshhrjl86pwsdkp0ww","balance":"9999999944284540stake"}
+{cosmos13x337dyv6t69mu6m6pr5xu7qmu7mgk3t6x9k2s 10000000000000000stake}
+relayer-4 : baton-8 : {"address":"cosmos13x337dyv6t69mu6m6pr5xu7qmu7mgk3t6x9k2s","balance":"10000000000000000stake"}
+{cosmos1trx52x6vd4nfglee7v8shddq6l0x64xx7qcf2h 9999999938815270stake}
+relayer-7 : baton-8 : {"address":"cosmos1trx52x6vd4nfglee7v8shddq6l0x64xx7qcf2h","balance":"9999999938815270stake"}
+{cosmos1qlt3a9d2qhl8ar3sfaqnzqw7dh6mfkxzer2v5a 19999999950500938stake}
+relayer-1 : baton-9 : {"address":"cosmos1qlt3a9d2qhl8ar3sfaqnzqw7dh6mfkxzer2v5a","balance":"19999999950500938stake"}
+{cosmos1hww82l88qutd649dz5p6unw6rh08ygh4ywfu9q 20000000000000000stake}
+relayer-2 : baton-9 : {"address":"cosmos1hww82l88qutd649dz5p6unw6rh08ygh4ywfu9q","balance":"20000000000000000stake"}
+{cosmos1ky98fkckh76hdh4n8ncafg40xzr4wmcn8eusjv 9999999891580340stake}
+relayer-6 : baton-10 : {"address":"cosmos1ky98fkckh76hdh4n8ncafg40xzr4wmcn8eusjv","balance":"9999999891580340stake"}
+{cosmos16gkvdrd240h4t59ws6j3hn2daw6qwtlye6mgvu 19999999957174890stake}
+relayer-8 : baton-9 : {"address":"cosmos16gkvdrd240h4t59ws6j3hn2daw6qwtlye6mgvu","balance":"19999999957174890stake"}
+{cosmos1jjcvv0gaymq7zcvh3x7aat2mghzu20pr3lhskg 9999999900467957stake}
+relayer-5 : baton-9 : {"address":"cosmos1jjcvv0gaymq7zcvh3x7aat2mghzu20pr3lhskg","balance":"9999999900467957stake"}
+{cosmos1nkl3hcef033phjlf3ryx3rh2rtzd228wympykq 19999999893389429stake}
+relayer-3 : baton-10 : {"address":"cosmos1nkl3hcef033phjlf3ryx3rh2rtzd228wympykq","balance":"19999999893389429stake"}
+{cosmos1w5wxn83mm8hnvnq5w8m0g7lr8qd32wd8hdq0a3 9999999953396327stake}
+relayer-7 : baton-9 : {"address":"cosmos1w5wxn83mm8hnvnq5w8m0g7lr8qd32wd8hdq0a3","balance":"9999999953396327stake"}
+{cosmos1u8p2v36e9j8utr3u0p84e708v4p7k0gegn6xf3 19999999950905355stake}
+relayer-4 : baton-9 : {"address":"cosmos1u8p2v36e9j8utr3u0p84e708v4p7k0gegn6xf3","balance":"19999999950905355stake"}
+{cosmos1fcj3kqajfrlesq0ls8h5l388m5lk7l2nr39ryq 19999999950215055stake}
+relayer-1 : baton-10 : {"address":"cosmos1fcj3kqajfrlesq0ls8h5l388m5lk7l2nr39ryq","balance":"19999999950215055stake"}
+{cosmos1q8mdvf3ul26cmvxngrf6kf57hatejtelnn74l0 20000000000000000stake}
+relayer-6 : baton-11 : {"address":"cosmos1q8mdvf3ul26cmvxngrf6kf57hatejtelnn74l0","balance":"20000000000000000stake"}
+{cosmos1smqk4x735n386tagdypc0fa93fcngsllea8njz 19999999938514415stake}
+relayer-3 : baton-11 : {"address":"cosmos1smqk4x735n386tagdypc0fa93fcngsllea8njz","balance":"19999999938514415stake"}
+{cosmos1xhzxvhdufakt6hhsxn8xka6yfzj4x80w98e3p4 19999999876744658stake}
+relayer-8 : baton-10 : {"address":"cosmos1xhzxvhdufakt6hhsxn8xka6yfzj4x80w98e3p4","balance":"19999999876744658stake"}
+{cosmos19gktjwx2strlgvuuwe8uyaml254vwpt3t220zn 9999999896645226stake}
+relayer-5 : baton-10 : {"address":"cosmos19gktjwx2strlgvuuwe8uyaml254vwpt3t220zn","balance":"9999999896645226stake"}
+{cosmos1csrsh5nnsdw5ntnnxcxpkug020k0vcpzvml42x 9999999957419937stake}
+relayer-2 : baton-10 : {"address":"cosmos1csrsh5nnsdw5ntnnxcxpkug020k0vcpzvml42x","balance":"9999999957419937stake"}
+{cosmos1ww7rgnqdafy8l0mcchgz6vwq07t72ce5vs8d4l 9999999914882768stake}
+relayer-7 : baton-10 : {"address":"cosmos1ww7rgnqdafy8l0mcchgz6vwq07t72ce5vs8d4l","balance":"9999999914882768stake"}
+{cosmos1dtrzfvp6f5rjpesjxcy5x5ywcnu0uelaf3z2yr 19999999947595449stake}
+relayer-4 : baton-10 : {"address":"cosmos1dtrzfvp6f5rjpesjxcy5x5ywcnu0uelaf3z2yr","balance":"19999999947595449stake"}
+{cosmos1v2al2242psjtp2pnzh7zzq4c4n8290yc9rhz4p 19999999887381736stake}
+relayer-3 : baton-12 : {"address":"cosmos1v2al2242psjtp2pnzh7zzq4c4n8290yc9rhz4p","balance":"19999999887381736stake"}
+{cosmos127xz23ga4r6snnnu4afw3ayq3rfths4mxk93v2 19999999872993076stake}
+relayer-6 : baton-12 : {"address":"cosmos127xz23ga4r6snnnu4afw3ayq3rfths4mxk93v2","balance":"19999999872993076stake"}
+{cosmos1frd2gn66q8zsa6grpu45d7c8rl9fq9vtrsmf70 9999999878424296stake}
+relayer-6 : baton-13 : {"address":"cosmos1frd2gn66q8zsa6grpu45d7c8rl9fq9vtrsmf70","balance":"9999999878424296stake"}
+{cosmos1ltkkj8pc3pnf23n239jwuuvu73mk9kec2qg94l 10000000000000000stake}
+relayer-3 : baton-13 : {"address":"cosmos1ltkkj8pc3pnf23n239jwuuvu73mk9kec2qg94l","balance":"10000000000000000stake"}
+{cosmos1aeyx99sg7p7vjw2l2pck5tsvtr9puwqvt46ux2 9999999944523479stake}
+relayer-6 : baton-14 : {"address":"cosmos1aeyx99sg7p7vjw2l2pck5tsvtr9puwqvt46ux2","balance":"9999999944523479stake"}
+{cosmos1s62e0l3pjw7ykrdd6wd7k96d9gww9dv2a5n6e9 19999999958161544stake}
+relayer-3 : baton-14 : {"address":"cosmos1s62e0l3pjw7ykrdd6wd7k96d9gww9dv2a5n6e9","balance":"19999999958161544stake"}
+{cosmos1dxwtdtgadmnl70lg096p609prstv3xfqxe5rza 19999999952412442stake}
+relayer-7 : baton-11 : {"address":"cosmos1dxwtdtgadmnl70lg096p609prstv3xfqxe5rza","balance":"19999999952412442stake"}
+{cosmos1s2wcvrgmnegg6esrmh9uge8ptf38gl5akm3jwy 10000000000000000stake}
+relayer-2 : baton-11 : {"address":"cosmos1s2wcvrgmnegg6esrmh9uge8ptf38gl5akm3jwy","balance":"10000000000000000stake"}
+{cosmos1c0wff5mzep6t7hzghs7drxe39ltrdja6zhmn07 10000000000000000stake}
+relayer-8 : baton-11 : {"address":"cosmos1c0wff5mzep6t7hzghs7drxe39ltrdja6zhmn07","balance":"10000000000000000stake"}
+{cosmos1xy3du0z7s869mye6mn5dw26r2g4had2ph7cjnr 10000000000000000stake}
+relayer-1 : baton-11 : {"address":"cosmos1xy3du0z7s869mye6mn5dw26r2g4had2ph7cjnr","balance":"10000000000000000stake"}
+{cosmos1xdg5rgh02wkefhfz0kmpg23p0neg5ewrf3nnvk 9999999941993395stake}
+relayer-4 : baton-11 : {"address":"cosmos1xdg5rgh02wkefhfz0kmpg23p0neg5ewrf3nnvk","balance":"9999999941993395stake"}
+{cosmos1tlp7xuz5hrua555c2hy97v4h8l8le8ptphk5a6 10000000000000000stake}
+relayer-5 : baton-11 : {"address":"cosmos1tlp7xuz5hrua555c2hy97v4h8l8le8ptphk5a6","balance":"10000000000000000stake"}
+{cosmos1xuzrrp65kvvzl5y54zm9mgamr65djh90zzk5pp 19999999958242977stake}
+relayer-6 : baton-15 : {"address":"cosmos1xuzrrp65kvvzl5y54zm9mgamr65djh90zzk5pp","balance":"19999999958242977stake"}
+{cosmos17h3munxz9kc4ycapmxas46af0ez806lm0s8v3d 9999999939224326stake}
+relayer-3 : baton-15 : {"address":"cosmos17h3munxz9kc4ycapmxas46af0ez806lm0s8v3d","balance":"9999999939224326stake"}
+{cosmos13sy2q46fwmncnufee39q5rrlsa5m64rcageew2 19999999951043736stake}
+relayer-1 : baton-12 : {"address":"cosmos13sy2q46fwmncnufee39q5rrlsa5m64rcageew2","balance":"19999999951043736stake"}
+{cosmos18mx2pt3hwcwwx2qfv4jhlsn6ekjt6lgutz8gm4 9999999950991128stake}
+relayer-8 : baton-12 : {"address":"cosmos18mx2pt3hwcwwx2qfv4jhlsn6ekjt6lgutz8gm4","balance":"9999999950991128stake"}
+{cosmos1pqs29kmdx8hrfsw7n58yfkl25smpzg0dpsv9z7 10000000000000000stake}
+relayer-7 : baton-12 : {"address":"cosmos1pqs29kmdx8hrfsw7n58yfkl25smpzg0dpsv9z7","balance":"10000000000000000stake"}
+{cosmos1uxxj35cylxl27drhke2x5ehphdwu6dseud4x3e 9999999939617649stake}
+relayer-2 : baton-12 : {"address":"cosmos1uxxj35cylxl27drhke2x5ehphdwu6dseud4x3e","balance":"9999999939617649stake"}
+{cosmos16fx4cakkj7qq46ct76arav76rg53r6yrf7e3jv 20000000000000000stake}
+relayer-5 : baton-12 : {"address":"cosmos16fx4cakkj7qq46ct76arav76rg53r6yrf7e3jv","balance":"20000000000000000stake"}
+{cosmos1uutlqr8x942f8j9xvvargdzt5xqskdzr0j2tpr 20000000000000000stake}
+relayer-4 : baton-12 : {"address":"cosmos1uutlqr8x942f8j9xvvargdzt5xqskdzr0j2tpr","balance":"20000000000000000stake"}
+{cosmos1tne6lkj2p09dq4uhpefm27vzzzrvrseeq0skjf 10000000000000000stake}
+relayer-6 : baton-16 : {"address":"cosmos1tne6lkj2p09dq4uhpefm27vzzzrvrseeq0skjf","balance":"10000000000000000stake"}
+{cosmos13y6a2e5fqkz68tw0y84eswgfhmkvjpf067xqun 20000000000000000stake}
+relayer-3 : baton-16 : {"address":"cosmos13y6a2e5fqkz68tw0y84eswgfhmkvjpf067xqun","balance":"20000000000000000stake"}
+{cosmos1z0e43mv32usfjcgyw4e0rhm9jnh8lyhf0kqcnd 19999999889208759stake}
+relayer-7 : baton-13 : {"address":"cosmos1z0e43mv32usfjcgyw4e0rhm9jnh8lyhf0kqcnd","balance":"19999999889208759stake"}
+{cosmos13ezvj34v6xhvsltq0y0hazrav7g0zgjlc0avzl 19999999885848694stake}
+relayer-4 : baton-13 : {"address":"cosmos13ezvj34v6xhvsltq0y0hazrav7g0zgjlc0avzl","balance":"19999999885848694stake"}
+{cosmos10uca7f0jxf8guce3m5ttw9y3v40ek5hpw33jg6 10000000000000000stake}
+relayer-2 : baton-13 : {"address":"cosmos10uca7f0jxf8guce3m5ttw9y3v40ek5hpw33jg6","balance":"10000000000000000stake"}
+{cosmos10gm7x65hzvzum8ec7h5clxqgyku0wz6uyq37ve 10000000000000000stake}
+relayer-8 : baton-13 : {"address":"cosmos10gm7x65hzvzum8ec7h5clxqgyku0wz6uyq37ve","balance":"10000000000000000stake"}
+{cosmos1k8ffd2m58kje5cffm3xdmnn6ze4qxv7n7gql3c 20000000000000000stake}
+relayer-1 : baton-13 : {"address":"cosmos1k8ffd2m58kje5cffm3xdmnn6ze4qxv7n7gql3c","balance":"20000000000000000stake"}
+{cosmos1y4ut74rxm7uwdchejjl2k7ffuj6t8mj7mayx9d 10000000000000000stake}
+relayer-5 : baton-13 : {"address":"cosmos1y4ut74rxm7uwdchejjl2k7ffuj6t8mj7mayx9d","balance":"10000000000000000stake"}
+{cosmos1zwckx93t6yzeurhuc86hlj8essdgdz7x4ecr79 20000000000000000stake}
+relayer-6 : baton-17 : {"address":"cosmos1zwckx93t6yzeurhuc86hlj8essdgdz7x4ecr79","balance":"20000000000000000stake"}
+{cosmos1uuhxmg0exqc5lhz9yhm86mr5gys2rju4jxw5em 10000000000000000stake}
+relayer-3 : baton-17 : {"address":"cosmos1uuhxmg0exqc5lhz9yhm86mr5gys2rju4jxw5em","balance":"10000000000000000stake"}
+{cosmos16lmvph7qezsl9hz29umfjkhnm9ecz067ycepdj 19999999951605537stake}
+relayer-4 : baton-14 : {"address":"cosmos16lmvph7qezsl9hz29umfjkhnm9ecz067ycepdj","balance":"19999999951605537stake"}
+{cosmos1sjj57g3m7aved7ygmc7lspm5zesure43nvl78j 9999999949972514stake}
+relayer-7 : baton-14 : {"address":"cosmos1sjj57g3m7aved7ygmc7lspm5zesure43nvl78j","balance":"9999999949972514stake"}
+{cosmos1mkl0h8avmz2qmmt4we5kkw0fhwv4lk7m9p9v8a 19999999964269574stake}
+relayer-2 : baton-14 : {"address":"cosmos1mkl0h8avmz2qmmt4we5kkw0fhwv4lk7m9p9v8a","balance":"19999999964269574stake"}
+{cosmos1agsmaefzz26jv0zh5xzt2vhryscxtwe8fgyfdp 19999999976348861stake}
+relayer-1 : baton-14 : {"address":"cosmos1agsmaefzz26jv0zh5xzt2vhryscxtwe8fgyfdp","balance":"19999999976348861stake"}
+{cosmos1rcyv3t2yqr4mdm2w8ysc63udyxc7225crujh9c 9999999954735866stake}
+relayer-5 : baton-14 : {"address":"cosmos1rcyv3t2yqr4mdm2w8ysc63udyxc7225crujh9c","balance":"9999999954735866stake"}
+{cosmos18eunru3m6k8hdsq8cdae2xx6jqe6a8xstd3q42 9999999964017578stake}
+relayer-8 : baton-14 : {"address":"cosmos18eunru3m6k8hdsq8cdae2xx6jqe6a8xstd3q42","balance":"9999999964017578stake"}
+{cosmos1lp9d2klayy5pndkkn3443p7fmz3vutj6vw4kjy 9999999958458960stake}
+relayer-6 : baton-18 : {"address":"cosmos1lp9d2klayy5pndkkn3443p7fmz3vutj6vw4kjy","balance":"9999999958458960stake"}
+{cosmos1mn44f5qrwy75qp7rtercsln4c5ddenhpv0ghvr 19999999947341470stake}
+relayer-3 : baton-18 : {"address":"cosmos1mn44f5qrwy75qp7rtercsln4c5ddenhpv0ghvr","balance":"19999999947341470stake"}
+{cosmos1lw0cxwt8jcmccqutu7ahyelvlnqz0w59m7lz5z 19999999959676523stake}
+relayer-4 : baton-15 : {"address":"cosmos1lw0cxwt8jcmccqutu7ahyelvlnqz0w59m7lz5z","balance":"19999999959676523stake"}
+{cosmos1m7nyje5ceppnhwnj05n3g2ju4zsepp5m9n6ye3 9999999942694195stake}
+relayer-7 : baton-15 : {"address":"cosmos1m7nyje5ceppnhwnj05n3g2ju4zsepp5m9n6ye3","balance":"9999999942694195stake"}
+{cosmos15z4y4e0suzkvasfz0krc4tlyr7n3mumnvcrj2n 9999999941511835stake}
+relayer-3 : baton-19 : {"address":"cosmos15z4y4e0suzkvasfz0krc4tlyr7n3mumnvcrj2n","balance":"9999999941511835stake"}
+{cosmos1lkn08myv72cuhzcdyk8wvaazgd6yafxw307gwu 20000000000000000stake}
+relayer-6 : baton-19 : {"address":"cosmos1lkn08myv72cuhzcdyk8wvaazgd6yafxw307gwu","balance":"20000000000000000stake"}
+{cosmos1zmsqqqgfep8qya0ynu7yyzxcjx7knd775u0kqs 9999999964492436stake}
+relayer-1 : baton-15 : {"address":"cosmos1zmsqqqgfep8qya0ynu7yyzxcjx7knd775u0kqs","balance":"9999999964492436stake"}
+{cosmos1ljytyp0zwf7pceck6elz86tx5d97qaq90urprt 9999999915199773stake}
+relayer-8 : baton-15 : {"address":"cosmos1ljytyp0zwf7pceck6elz86tx5d97qaq90urprt","balance":"9999999915199773stake"}
+{cosmos1s0vvgg9nnm496zgmccsukdgmvrj45dv3gjzcdm 19999999942509067stake}
+relayer-2 : baton-15 : {"address":"cosmos1s0vvgg9nnm496zgmccsukdgmvrj45dv3gjzcdm","balance":"19999999942509067stake"}
+{cosmos1mhvmjj4sed7vax24m2685m7kqylp7kfzks7fwu 20000000000000000stake}
+relayer-5 : baton-15 : {"address":"cosmos1mhvmjj4sed7vax24m2685m7kqylp7kfzks7fwu","balance":"20000000000000000stake"}
+{cosmos1t4ml7uhpweaj4kv36hnqj8h336vm4gvmufy67m 9999999949150823stake}
+relayer-4 : baton-16 : {"address":"cosmos1t4ml7uhpweaj4kv36hnqj8h336vm4gvmufy67m","balance":"9999999949150823stake"}
+{cosmos1n9nsdl6eu2k7zlvqv7wd25t595jz2r9p0ktxf2 10000000000000000stake}
+relayer-7 : baton-16 : {"address":"cosmos1n9nsdl6eu2k7zlvqv7wd25t595jz2r9p0ktxf2","balance":"10000000000000000stake"}
+{cosmos1m7qeetmyzug2u7mzz9j3qg8t8wkjaz0ny8tkr4 19999999848448230stake}
+relayer-5 : baton-16 : {"address":"cosmos1m7qeetmyzug2u7mzz9j3qg8t8wkjaz0ny8tkr4","balance":"19999999848448230stake"}
+{cosmos1tsywcyr0jqacgms88sfjrk0py39r6zuxeed2xy 19999999928259682stake}
+relayer-2 : baton-16 : {"address":"cosmos1tsywcyr0jqacgms88sfjrk0py39r6zuxeed2xy","balance":"19999999928259682stake"}
+{cosmos1mfz7g2xg9zdgyf0xxan9hez78kp6wv5c2440ut 10000000000000000stake}
+relayer-3 : baton-20 : {"address":"cosmos1mfz7g2xg9zdgyf0xxan9hez78kp6wv5c2440ut","balance":"10000000000000000stake"}
+{cosmos15xgqxhf74a6d39zpqtexdwga26ngfmc0c22qjx 9999999945800255stake}
+relayer-6 : baton-20 : {"address":"cosmos15xgqxhf74a6d39zpqtexdwga26ngfmc0c22qjx","balance":"9999999945800255stake"}
+{cosmos1qd6ppvysqqzkud608d2re8t3g3d8ayw3gdp8u6 20000000000000000stake}
+relayer-1 : baton-16 : {"address":"cosmos1qd6ppvysqqzkud608d2re8t3g3d8ayw3gdp8u6","balance":"20000000000000000stake"}
+{cosmos1un9mpa9pslukd850tqkl5q6dqmlmw2twcnxmvz 20000000000000000stake}
+relayer-8 : baton-16 : {"address":"cosmos1un9mpa9pslukd850tqkl5q6dqmlmw2twcnxmvz","balance":"20000000000000000stake"}
+{cosmos1r6ncnmxpcqd58aq0hlukrmtnp0ytkqnpv4ctxe 19999999961775809stake}
+relayer-4 : baton-17 : {"address":"cosmos1r6ncnmxpcqd58aq0hlukrmtnp0ytkqnpv4ctxe","balance":"19999999961775809stake"}
+{cosmos1zcz448r4d4vmj8kzluzvme98tuc2d5aa3eet33 9999999964800860stake}
+relayer-7 : baton-17 : {"address":"cosmos1zcz448r4d4vmj8kzluzvme98tuc2d5aa3eet33","balance":"9999999964800860stake"}
+{cosmos1t9xl0kd37mz024n62dpg4ggewekv4f55lknqvm 19999999936733588stake}
+relayer-5 : baton-17 : {"address":"cosmos1t9xl0kd37mz024n62dpg4ggewekv4f55lknqvm","balance":"19999999936733588stake"}
+{cosmos1ehnj7xgam86v0u2keepp2d42lxhgpug0yf33fp 9999999958583439stake}
+relayer-2 : baton-17 : {"address":"cosmos1ehnj7xgam86v0u2keepp2d42lxhgpug0yf33fp","balance":"9999999958583439stake"}
+{cosmos14hmse6qk9k296s67cgmfnvmpfgdx0rd2w7ujr8 19999999968375137stake}
+relayer-1 : baton-17 : {"address":"cosmos14hmse6qk9k296s67cgmfnvmpfgdx0rd2w7ujr8","balance":"19999999968375137stake"}
+{cosmos1c2mjnsyh5meurxu3qc2q2x8x9s9ngzm9kddqwz 9999999903025327stake}
+relayer-8 : baton-17 : {"address":"cosmos1c2mjnsyh5meurxu3qc2q2x8x9s9ngzm9kddqwz","balance":"9999999903025327stake"}
+{cosmos1p8r0ts2u4m44c6wx2ra3upup63ymm7l8nfmqrc 9999999958071767stake}
+relayer-4 : baton-18 : {"address":"cosmos1p8r0ts2u4m44c6wx2ra3upup63ymm7l8nfmqrc","balance":"9999999958071767stake"}
+{cosmos15qxdr9tp2j8knm4wmkwm78z6aj8xfulpj7trwf 19999999921124041stake}
+relayer-7 : baton-18 : {"address":"cosmos15qxdr9tp2j8knm4wmkwm78z6aj8xfulpj7trwf","balance":"19999999921124041stake"}
+{cosmos100e09jg506ccxk3cjqrd9jhnr5u4k4g9jrzsp8 9999999959030136stake}
+relayer-5 : baton-18 : {"address":"cosmos100e09jg506ccxk3cjqrd9jhnr5u4k4g9jrzsp8","balance":"9999999959030136stake"}
+{cosmos1wwsdkmfr6apju0e2kmkfnq9lczxn2umjp49uyt 9999999903889915stake}
+relayer-2 : baton-18 : {"address":"cosmos1wwsdkmfr6apju0e2kmkfnq9lczxn2umjp49uyt","balance":"9999999903889915stake"}
+{cosmos12qj8q6atezgfm82lfjsn4ft3ym9xuhuxn0qqhf 9999999974511524stake}
+relayer-1 : baton-18 : {"address":"cosmos12qj8q6atezgfm82lfjsn4ft3ym9xuhuxn0qqhf","balance":"9999999974511524stake"}
+{cosmos1l4szjt83lj5drjgx3cee54wgp7afqtem9qtgwe 19999999951468429stake}
+relayer-8 : baton-18 : {"address":"cosmos1l4szjt83lj5drjgx3cee54wgp7afqtem9qtgwe","balance":"19999999951468429stake"}
+{cosmos1a5r0crd8sm673nm0kzl65av0tqdxkrypanf6r8 9999999919028145stake}
+relayer-4 : baton-19 : {"address":"cosmos1a5r0crd8sm673nm0kzl65av0tqdxkrypanf6r8","balance":"9999999919028145stake"}
+{cosmos1gc0et3lxdz9eq8yxvyndzhgn88rlzejsvtmrla 10000000000000000stake}
+relayer-7 : baton-19 : {"address":"cosmos1gc0et3lxdz9eq8yxvyndzhgn88rlzejsvtmrla","balance":"10000000000000000stake"}
+{cosmos1wytuu0zctufm0vgds3z5m3zldgsx6zky3hp53z 10000000000000000stake}
+relayer-2 : baton-19 : {"address":"cosmos1wytuu0zctufm0vgds3z5m3zldgsx6zky3hp53z","balance":"10000000000000000stake"}
+{cosmos17lfhpx4ewx20c0jufafjttrszrn07yzl8fd02s 19999999883468780stake}
+relayer-5 : baton-19 : {"address":"cosmos17lfhpx4ewx20c0jufafjttrszrn07yzl8fd02s","balance":"19999999883468780stake"}
+{cosmos13tkhghmjzjn3pdc9g2n5lkvcq4dqtqk0l55930 9999999934490389stake}
+relayer-1 : baton-19 : {"address":"cosmos13tkhghmjzjn3pdc9g2n5lkvcq4dqtqk0l55930","balance":"9999999934490389stake"}
+{cosmos1u3anjyz0mv4dcu2kmcms25d5tzha0z6ljclj00 10000000000000000stake}
+relayer-8 : baton-19 : {"address":"cosmos1u3anjyz0mv4dcu2kmcms25d5tzha0z6ljclj00","balance":"10000000000000000stake"}
+{cosmos19tt769ppknftdn8jp7dcqadc5wskk7ak34pa6j 20000000000000000stake}
+relayer-7 : baton-20 : {"address":"cosmos19tt769ppknftdn8jp7dcqadc5wskk7ak34pa6j","balance":"20000000000000000stake"}
+{cosmos1t9gqn8095w0qadnv92dfgkvjet07jja87q0pa6 9999999955692603stake}
+relayer-4 : baton-20 : {"address":"cosmos1t9gqn8095w0qadnv92dfgkvjet07jja87q0pa6","balance":"9999999955692603stake"}
+{cosmos16jlsen40rayxqf6nsjyn2n489s868r354c48tl 19999999952515736stake}
+relayer-5 : baton-20 : {"address":"cosmos16jlsen40rayxqf6nsjyn2n489s868r354c48tl","balance":"19999999952515736stake"}
+{cosmos1jvfzecgtsyq2awuydjp53wv669d2dws0epmzwe 10000000000000000stake}
+relayer-2 : baton-20 : {"address":"cosmos1jvfzecgtsyq2awuydjp53wv669d2dws0epmzwe","balance":"10000000000000000stake"}
+{cosmos1j8j2y0g6g298vn7krk2dqsqdvdu856vnvxt4lz 20000000000000000stake}
+relayer-1 : baton-20 : {"address":"cosmos1j8j2y0g6g298vn7krk2dqsqdvdu856vnvxt4lz","balance":"20000000000000000stake"}
+{cosmos1tthxzkuufvfwtvv5jxdd5hcvkcv0awwmle93jj 19999999940285000stake}
+relayer-8 : baton-20 : {"address":"cosmos1tthxzkuufvfwtvv5jxdd5hcvkcv0awwmle93jj","balance":"19999999940285000stake"}
+Total stake: 2419999993147990858
+
+Relayer Gas: 346513408
+Total RTT: 138

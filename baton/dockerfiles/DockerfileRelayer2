@@ -1,0 +1,20 @@
+FROM golang:1.21-bullseye
+
+RUN mkdir -p ./baton/x/ibcx-go/
+RUN mkdir -p ./baton/external/relayer/
+COPY ./x/ibcx-go/ ./baton/x/ibcx-go/
+COPY ./external/relayer/ ./baton/external/relayer/
+
+WORKDIR ./baton/external/relayer/
+RUN make install
+WORKDIR ..
+
+COPY chain0-config.json .
+COPY chain1-config.json .
+COPY chain2-config.json .
+COPY ./scripts/multi_relayer/rly2/setup_demo_1.sh .
+COPY ./scripts/multi_relayer/rly2/setup_demo_2.sh .
+
+EXPOSE 26656 26657 1317 9090 8545 8546 13490 443 80 8080
+
+CMD ["tail", "-f", "/dev/null"]

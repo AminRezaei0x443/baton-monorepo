@@ -1,0 +1,1630 @@
+Error: path with ID link1 and conflicting source client ID (07-tendermint-1) already exists
+{cosmos1a2c4qrfz7nfqmpalsj54axpknwq23d3cs30gd3 9999999998794549stake}
+relayer-1 : baton-1 : {"address":"cosmos1a2c4qrfz7nfqmpalsj54axpknwq23d3cs30gd3","balance":"9999999998794549stake"}
+{cosmos178cy6fy32pewz8kxqch7nqrt05ghgsupjhk0l5 10000000000000000stake}
+relayer-4 : baton-1 : {"address":"cosmos178cy6fy32pewz8kxqch7nqrt05ghgsupjhk0l5","balance":"10000000000000000stake"}
+{cosmos13uvzp840x7c322tvah52xqm6k2p32d2ra49l20 9999999998763845stake}
+relayer-2 : baton-1 : {"address":"cosmos13uvzp840x7c322tvah52xqm6k2p32d2ra49l20","balance":"9999999998763845stake"}
+{cosmos14pa042yp59uzdfazf50a3lts8s6x44ptp0kd5m 10000000000000000stake}
+relayer-3 : baton-1 : {"address":"cosmos14pa042yp59uzdfazf50a3lts8s6x44ptp0kd5m","balance":"10000000000000000stake"}
+{cosmos1sw5pt4rjl9r9v4jcalrt6uz3mw720ner56p57f 19999999998762502stake}
+relayer-1 : baton-2 : {"address":"cosmos1sw5pt4rjl9r9v4jcalrt6uz3mw720ner56p57f","balance":"19999999998762502stake"}
+{cosmos132592kd49ghyu4u46cnsvw4fkfxk5hj7nf06vu 9999999998793814stake}
+relayer-4 : baton-2 : {"address":"cosmos132592kd49ghyu4u46cnsvw4fkfxk5hj7nf06vu","balance":"9999999998793814stake"}
+{cosmos19y0jplu0xcrzhfxuejl0dux2qhq99leed3s3g2 10000000000000000stake}
+relayer-2 : baton-2 : {"address":"cosmos19y0jplu0xcrzhfxuejl0dux2qhq99leed3s3g2","balance":"10000000000000000stake"}
+{cosmos1pkryk3l36vr0625h9nfdje93x24q3ye4xm093m 20000000000000000stake}
+relayer-3 : baton-2 : {"address":"cosmos1pkryk3l36vr0625h9nfdje93x24q3ye4xm093m","balance":"20000000000000000stake"}
+{cosmos1kusx3763wdyz8f42wqehfunjrvjk8558th8lsz 20000000000000000stake}
+relayer-1 : baton-3 : {"address":"cosmos1kusx3763wdyz8f42wqehfunjrvjk8558th8lsz","balance":"20000000000000000stake"}
+{cosmos10yn76gxry6gaz9y2h2zwg4yyd0n9gh2pedlcgw 9999999998760670stake}
+relayer-4 : baton-3 : {"address":"cosmos10yn76gxry6gaz9y2h2zwg4yyd0n9gh2pedlcgw","balance":"9999999998760670stake"}
+{cosmos1wmre2zpmgexfmez90904rphafhpfrss4g8vhmx 9999999998799278stake}
+relayer-2 : baton-3 : {"address":"cosmos1wmre2zpmgexfmez90904rphafhpfrss4g8vhmx","balance":"9999999998799278stake"}
+{cosmos1lg7xqj0e9886re2jlv78pl9l86h58y8xlzjj06 20000000000000000stake}
+relayer-3 : baton-3 : {"address":"cosmos1lg7xqj0e9886re2jlv78pl9l86h58y8xlzjj06","balance":"20000000000000000stake"}
+{cosmos1eg05ctg5alawzw8y3gveaexw6eek3cjx8v04yy 19999999998762668stake}
+relayer-1 : baton-4 : {"address":"cosmos1eg05ctg5alawzw8y3gveaexw6eek3cjx8v04yy","balance":"19999999998762668stake"}
+{cosmos1x8hp8rl64j3ffvn42ychwxaexttd6ecj6rp3qg 20000000000000000stake}
+relayer-2 : baton-4 : {"address":"cosmos1x8hp8rl64j3ffvn42ychwxaexttd6ecj6rp3qg","balance":"20000000000000000stake"}
+{cosmos1trdjtep3dx098caznmm5x3ujtmh5sgup86c48w 10000000000000000stake}
+relayer-4 : baton-4 : {"address":"cosmos1trdjtep3dx098caznmm5x3ujtmh5sgup86c48w","balance":"10000000000000000stake"}
+{cosmos1q7lfwlm0z0yan65f304pzlnyd5xtllh3d0ygl2 20000000000000000stake}
+relayer-3 : baton-4 : {"address":"cosmos1q7lfwlm0z0yan65f304pzlnyd5xtllh3d0ygl2","balance":"20000000000000000stake"}
+{cosmos1yt5lrwnvztads9ldpae50lf0me5ajzdj27k4h3 20000000000000000stake}
+relayer-1 : baton-5 : {"address":"cosmos1yt5lrwnvztads9ldpae50lf0me5ajzdj27k4h3","balance":"20000000000000000stake"}
+{cosmos10t2dd7nave58nd3z2p4amvypywcxmurfh6vv6c 10000000000000000stake}
+relayer-2 : baton-5 : {"address":"cosmos10t2dd7nave58nd3z2p4amvypywcxmurfh6vv6c","balance":"10000000000000000stake"}
+{cosmos1y7le8xpjza3qtvv48vu8pvfljpsmqdwzn3frtc 19999999998761294stake}
+relayer-4 : baton-5 : {"address":"cosmos1y7le8xpjza3qtvv48vu8pvfljpsmqdwzn3frtc","balance":"19999999998761294stake"}
+{cosmos1hyl70rml0yhjph56k002eymvn3xakmpd62m6gc 9999999998795030stake}
+relayer-3 : baton-5 : {"address":"cosmos1hyl70rml0yhjph56k002eymvn3xakmpd62m6gc","balance":"9999999998795030stake"}
+{cosmos1a63mpu5y8dp2ve46hkg2uqg5vglg7f07arqtgt 19999999998796381stake}
+relayer-1 : baton-6 : {"address":"cosmos1a63mpu5y8dp2ve46hkg2uqg5vglg7f07arqtgt","balance":"19999999998796381stake"}
+{cosmos1jn48wftfmhsrfhn6340gfzk5u8ye9xvj00va74 9999999998763410stake}
+relayer-2 : baton-6 : {"address":"cosmos1jn48wftfmhsrfhn6340gfzk5u8ye9xvj00va74","balance":"9999999998763410stake"}
+{cosmos1p0h0qwazy40th7h8rkues3l39syzq0x0e5fqcu 10000000000000000stake}
+relayer-4 : baton-6 : {"address":"cosmos1p0h0qwazy40th7h8rkues3l39syzq0x0e5fqcu","balance":"10000000000000000stake"}
+{cosmos1ee79ctssx55lslcps6vw6wevnwqxrdu2ref9dk 20000000000000000stake}
+relayer-3 : baton-6 : {"address":"cosmos1ee79ctssx55lslcps6vw6wevnwqxrdu2ref9dk","balance":"20000000000000000stake"}
+{cosmos17fchlmvwqhtuudu2vnp7kten6nt3pa5m2zsqer 20000000000000000stake}
+relayer-1 : baton-7 : {"address":"cosmos17fchlmvwqhtuudu2vnp7kten6nt3pa5m2zsqer","balance":"20000000000000000stake"}
+{cosmos10e55gk4gxcm35s8x45rmyln8h2zxsu36q7r8vw 19999999998799549stake}
+relayer-2 : baton-7 : {"address":"cosmos10e55gk4gxcm35s8x45rmyln8h2zxsu36q7r8vw","balance":"19999999998799549stake"}
+{cosmos1yv42k4qjqgdgvd6rdmnygvxeturzsa00jpa6se 10000000000000000stake}
+relayer-4 : baton-7 : {"address":"cosmos1yv42k4qjqgdgvd6rdmnygvxeturzsa00jpa6se","balance":"10000000000000000stake"}
+{cosmos197sm46f2g6m7xaex7ma3hdq8c2rnphc7nsddgl 19999999998761879stake}
+relayer-3 : baton-7 : {"address":"cosmos197sm46f2g6m7xaex7ma3hdq8c2rnphc7nsddgl","balance":"19999999998761879stake"}
+{cosmos1gekj5rxj0xavxc2ygnr34gtcfdyd33slgve9rv 9999999998581657stake}
+relayer-1 : baton-8 : {"address":"cosmos1gekj5rxj0xavxc2ygnr34gtcfdyd33slgve9rv","balance":"9999999998581657stake"}
+{cosmos18u4xfu2aegf60q4w4tgdhus9clqlud9903jmuv 10000000000000000stake}
+relayer-2 : baton-8 : {"address":"cosmos18u4xfu2aegf60q4w4tgdhus9clqlud9903jmuv","balance":"10000000000000000stake"}
+{cosmos1th64323689v0pjnmcg6q8pcpu5h75cw779escw 10000000000000000stake}
+relayer-4 : baton-8 : {"address":"cosmos1th64323689v0pjnmcg6q8pcpu5h75cw779escw","balance":"10000000000000000stake"}
+{cosmos1lcnre6cjkg87crt9c5csz5npvktgewr8t7y3l6 9999999998793515stake}
+relayer-3 : baton-8 : {"address":"cosmos1lcnre6cjkg87crt9c5csz5npvktgewr8t7y3l6","balance":"9999999998793515stake"}
+{cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h 19999999998708135stake}
+relayer-1 : baton-9 : {"address":"cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h","balance":"19999999998708135stake"}
+{cosmos1jzg4rtkwjrz38t3ncuerczgrt6uzut5a2dl8kc 20000000000000000stake}
+relayer-2 : baton-9 : {"address":"cosmos1jzg4rtkwjrz38t3ncuerczgrt6uzut5a2dl8kc","balance":"20000000000000000stake"}
+{cosmos14juvhtdfnhl39zzvafudp6qlzsva4e0c5ea0hx 10000000000000000stake}
+relayer-4 : baton-9 : {"address":"cosmos14juvhtdfnhl39zzvafudp6qlzsva4e0c5ea0hx","balance":"10000000000000000stake"}
+{cosmos1tsprzqxrqur8c35yd6ckf4v5zj2adjrfp2v98p 20000000000000000stake}
+relayer-3 : baton-9 : {"address":"cosmos1tsprzqxrqur8c35yd6ckf4v5zj2adjrfp2v98p","balance":"20000000000000000stake"}
+{cosmos16gdac2ahuxj3g969tvvcqdmjwnh7x3kczaw55c 20000000000000000stake}
+relayer-1 : baton-10 : {"address":"cosmos16gdac2ahuxj3g969tvvcqdmjwnh7x3kczaw55c","balance":"20000000000000000stake"}
+{cosmos1nvxhymgqnc4pvahq75d0f3364tpnwmwj0ljegd 20000000000000000stake}
+relayer-2 : baton-10 : {"address":"cosmos1nvxhymgqnc4pvahq75d0f3364tpnwmwj0ljegd","balance":"20000000000000000stake"}
+{cosmos1huvrrjfr68t580lf2vpayaxpq7n6kgz23k2jgg 19999999998795230stake}
+relayer-4 : baton-10 : {"address":"cosmos1huvrrjfr68t580lf2vpayaxpq7n6kgz23k2jgg","balance":"19999999998795230stake"}
+{cosmos1shug8856yu6rf7sdeegxje5c5f29ay79ze3sxk 9999999998762255stake}
+relayer-3 : baton-10 : {"address":"cosmos1shug8856yu6rf7sdeegxje5c5f29ay79ze3sxk","balance":"9999999998762255stake"}
+Total stake: 599999999977755661
+TX Count for event receives on chain baton-9 is 0
+TX Count for event receives on chain baton-2 is 0
+TX Count for event receives on chain baton-10 is 0
+TX Count for event receives on chain baton-3 is 0
+TX Count for event receives on chain baton-1 is 0
+TX Count for event sends on chain baton-4 is 0
+TX Count for event receives on chain baton-7 is 0
+TX Count for event updates on chain baton-8 is 8
+TX Count for event updates on chain baton-5 is 8
+TX Count for event updates on chain baton-6 is 8
+TX Count for event acknowledgments on chain baton-9 is 0
+TX Count for event acknowledgments on chain baton-2 is 0
+TX Count for event acknowledgments on chain baton-1 is 0
+TX Count for event acknowledgments on chain baton-3 is 0
+TX Count for event acknowledgments on chain baton-10 is 0
+TX Count for event acknowledgments on chain baton-7 is 0
+TX Count for event receives on chain baton-8 is 0
+TX Count for event receives on chain baton-5 is 0
+TX Count for event updates on chain baton-4 is 4
+TX Count for event receives on chain baton-6 is 0
+TX Count for event sends on chain baton-9 is 0
+TX Count for event acknowledgments on chain baton-8 is 0
+TX Count for event sends on chain baton-2 is 0
+TX Count for event sends on chain baton-1 is 0
+TX Count for event sends on chain baton-10 is 0
+TX Count for event sends on chain baton-3 is 0
+TX Count for event sends on chain baton-7 is 0
+TX Count for event receives on chain baton-4 is 0
+TX Count for event acknowledgments on chain baton-5 is 0
+TX Count for event acknowledgments on chain baton-6 is 0
+TX Count for event updates on chain baton-9 is 4
+TX Count for event sends on chain baton-8 is 0
+TX Count for event acknowledgments on chain baton-4 is 0
+TX Count for event sends on chain baton-5 is 0
+TX Count for event sends on chain baton-6 is 0
+TX Count for event updates on chain baton-7 is 8
+TX Count for event updates on chain baton-2 is 8
+TX Count for event updates on chain baton-1 is 8
+TX Count for event updates on chain baton-10 is 8
+TX Count for event updates on chain baton-3 is 8
+Total TXs: Recv = 0, Send = 0, Ack = 0, Update = 72, Total = 72
+New Path: baton-9:cl(07-tendermint-1):co(connection-0) -> baton-8:cl(07-tendermint-2):co(connection-1)
+2024-06-17T19:50:40.067282Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-9", "gas_used": 61306, "fees": "82683stake", "fee_payer": "cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h", "height": 843, "msg_types": ["/baton.router.MsgStoreLsa"], "tx_hash": "C1CA1B55B51988F4F8A00BAF8EA3F2BA4E28B978C2E83C8336B8349E71F88DB4"}
+&{843 C1CA1B55B51988F4F8A00BAF8EA3F2BA4E28B978C2E83C8336B8349E71F88DB4  0 12230A212F6261746F6E2E726F757465722E4D736753746F72654C7361526573706F6E7365 [{message map[action:/baton.router.MsgStoreLsa module:router sender:cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h]}]}
+2024-06-17T19:50:42.967174Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-8", "gas_used": 65983, "fees": "91220stake", "fee_payer": "cosmos1gekj5rxj0xavxc2ygnr34gtcfdyd33slgve9rv", "height": 841, "msg_types": ["/baton.router.MsgStoreLsa"], "tx_hash": "CDBFEEBD6B1BBE57A84F7AF09B6F03EEA13C38BA024335799564C1286E01A244"}
+&{841 CDBFEEBD6B1BBE57A84F7AF09B6F03EEA13C38BA024335799564C1286E01A244  0 12230A212F6261746F6E2E726F757465722E4D736753746F72654C7361526573706F6E7365 [{message map[action:/baton.router.MsgStoreLsa module:router sender:cosmos1gekj5rxj0xavxc2ygnr34gtcfdyd33slgve9rv]}]}
+&{842 2260A2D784500FCD6AC62B422BCFA6BF12CC135A0FA1B71BD319617212A33ACE  0 12240A222F6261746F6E2E726F757465722E4D73674163636570744C7361526573706F6E7365 [{message map[action:/baton.router.MsgAcceptLsa module:router sender:cosmos1gekj5rxj0xavxc2ygnr34gtcfdyd33slgve9rv]}]}
+2024-06-17T19:50:44.550491Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-8", "gas_used": 61901, "fees": "83872stake", "fee_payer": "cosmos1gekj5rxj0xavxc2ygnr34gtcfdyd33slgve9rv", "height": 842, "msg_types": ["/baton.router.MsgAcceptLsa"], "tx_hash": "2260A2D784500FCD6AC62B422BCFA6BF12CC135A0FA1B71BD319617212A33ACE"}
+2024-06-17T19:50:46.775679Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-9", "gas_used": 65854, "fees": "90928stake", "fee_payer": "cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h", "height": 847, "msg_types": ["/baton.router.MsgAcceptLsa"], "tx_hash": "D75E916C30B04289F1115260BB7BD19A7B5A75FAFB4B243ABD204395D130BFCB"}
+&{847 D75E916C30B04289F1115260BB7BD19A7B5A75FAFB4B243ABD204395D130BFCB  0 12240A222F6261746F6E2E726F757465722E4D73674163636570744C7361526573706F6E7365 [{message map[action:/baton.router.MsgAcceptLsa module:router sender:cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h]}]}
+{cosmos1a2c4qrfz7nfqmpalsj54axpknwq23d3cs30gd3 9999999998794549stake}
+relayer-1 : baton-1 : {"address":"cosmos1a2c4qrfz7nfqmpalsj54axpknwq23d3cs30gd3","balance":"9999999998794549stake"}
+{cosmos178cy6fy32pewz8kxqch7nqrt05ghgsupjhk0l5 10000000000000000stake}
+relayer-4 : baton-1 : {"address":"cosmos178cy6fy32pewz8kxqch7nqrt05ghgsupjhk0l5","balance":"10000000000000000stake"}
+{cosmos13uvzp840x7c322tvah52xqm6k2p32d2ra49l20 9999999998763845stake}
+relayer-2 : baton-1 : {"address":"cosmos13uvzp840x7c322tvah52xqm6k2p32d2ra49l20","balance":"9999999998763845stake"}
+{cosmos14pa042yp59uzdfazf50a3lts8s6x44ptp0kd5m 10000000000000000stake}
+relayer-3 : baton-1 : {"address":"cosmos14pa042yp59uzdfazf50a3lts8s6x44ptp0kd5m","balance":"10000000000000000stake"}
+{cosmos1sw5pt4rjl9r9v4jcalrt6uz3mw720ner56p57f 19999999998762502stake}
+relayer-1 : baton-2 : {"address":"cosmos1sw5pt4rjl9r9v4jcalrt6uz3mw720ner56p57f","balance":"19999999998762502stake"}
+{cosmos19y0jplu0xcrzhfxuejl0dux2qhq99leed3s3g2 10000000000000000stake}
+relayer-2 : baton-2 : {"address":"cosmos19y0jplu0xcrzhfxuejl0dux2qhq99leed3s3g2","balance":"10000000000000000stake"}
+{cosmos132592kd49ghyu4u46cnsvw4fkfxk5hj7nf06vu 9999999998793814stake}
+relayer-4 : baton-2 : {"address":"cosmos132592kd49ghyu4u46cnsvw4fkfxk5hj7nf06vu","balance":"9999999998793814stake"}
+{cosmos1pkryk3l36vr0625h9nfdje93x24q3ye4xm093m 20000000000000000stake}
+relayer-3 : baton-2 : {"address":"cosmos1pkryk3l36vr0625h9nfdje93x24q3ye4xm093m","balance":"20000000000000000stake"}
+{cosmos1kusx3763wdyz8f42wqehfunjrvjk8558th8lsz 20000000000000000stake}
+relayer-1 : baton-3 : {"address":"cosmos1kusx3763wdyz8f42wqehfunjrvjk8558th8lsz","balance":"20000000000000000stake"}
+{cosmos1wmre2zpmgexfmez90904rphafhpfrss4g8vhmx 9999999998799278stake}
+relayer-2 : baton-3 : {"address":"cosmos1wmre2zpmgexfmez90904rphafhpfrss4g8vhmx","balance":"9999999998799278stake"}
+{cosmos10yn76gxry6gaz9y2h2zwg4yyd0n9gh2pedlcgw 9999999998760670stake}
+relayer-4 : baton-3 : {"address":"cosmos10yn76gxry6gaz9y2h2zwg4yyd0n9gh2pedlcgw","balance":"9999999998760670stake"}
+{cosmos1lg7xqj0e9886re2jlv78pl9l86h58y8xlzjj06 20000000000000000stake}
+relayer-3 : baton-3 : {"address":"cosmos1lg7xqj0e9886re2jlv78pl9l86h58y8xlzjj06","balance":"20000000000000000stake"}
+{cosmos1eg05ctg5alawzw8y3gveaexw6eek3cjx8v04yy 19999999998762668stake}
+relayer-1 : baton-4 : {"address":"cosmos1eg05ctg5alawzw8y3gveaexw6eek3cjx8v04yy","balance":"19999999998762668stake"}
+{cosmos1x8hp8rl64j3ffvn42ychwxaexttd6ecj6rp3qg 20000000000000000stake}
+relayer-2 : baton-4 : {"address":"cosmos1x8hp8rl64j3ffvn42ychwxaexttd6ecj6rp3qg","balance":"20000000000000000stake"}
+{cosmos1trdjtep3dx098caznmm5x3ujtmh5sgup86c48w 10000000000000000stake}
+relayer-4 : baton-4 : {"address":"cosmos1trdjtep3dx098caznmm5x3ujtmh5sgup86c48w","balance":"10000000000000000stake"}
+{cosmos1q7lfwlm0z0yan65f304pzlnyd5xtllh3d0ygl2 20000000000000000stake}
+relayer-3 : baton-4 : {"address":"cosmos1q7lfwlm0z0yan65f304pzlnyd5xtllh3d0ygl2","balance":"20000000000000000stake"}
+{cosmos1yt5lrwnvztads9ldpae50lf0me5ajzdj27k4h3 20000000000000000stake}
+relayer-1 : baton-5 : {"address":"cosmos1yt5lrwnvztads9ldpae50lf0me5ajzdj27k4h3","balance":"20000000000000000stake"}
+{cosmos10t2dd7nave58nd3z2p4amvypywcxmurfh6vv6c 10000000000000000stake}
+relayer-2 : baton-5 : {"address":"cosmos10t2dd7nave58nd3z2p4amvypywcxmurfh6vv6c","balance":"10000000000000000stake"}
+{cosmos1y7le8xpjza3qtvv48vu8pvfljpsmqdwzn3frtc 19999999998761294stake}
+relayer-4 : baton-5 : {"address":"cosmos1y7le8xpjza3qtvv48vu8pvfljpsmqdwzn3frtc","balance":"19999999998761294stake"}
+{cosmos1hyl70rml0yhjph56k002eymvn3xakmpd62m6gc 9999999998795030stake}
+relayer-3 : baton-5 : {"address":"cosmos1hyl70rml0yhjph56k002eymvn3xakmpd62m6gc","balance":"9999999998795030stake"}
+{cosmos1a63mpu5y8dp2ve46hkg2uqg5vglg7f07arqtgt 19999999998796381stake}
+relayer-1 : baton-6 : {"address":"cosmos1a63mpu5y8dp2ve46hkg2uqg5vglg7f07arqtgt","balance":"19999999998796381stake"}
+{cosmos1jn48wftfmhsrfhn6340gfzk5u8ye9xvj00va74 9999999998763410stake}
+relayer-2 : baton-6 : {"address":"cosmos1jn48wftfmhsrfhn6340gfzk5u8ye9xvj00va74","balance":"9999999998763410stake"}
+{cosmos1p0h0qwazy40th7h8rkues3l39syzq0x0e5fqcu 10000000000000000stake}
+relayer-4 : baton-6 : {"address":"cosmos1p0h0qwazy40th7h8rkues3l39syzq0x0e5fqcu","balance":"10000000000000000stake"}
+{cosmos1ee79ctssx55lslcps6vw6wevnwqxrdu2ref9dk 20000000000000000stake}
+relayer-3 : baton-6 : {"address":"cosmos1ee79ctssx55lslcps6vw6wevnwqxrdu2ref9dk","balance":"20000000000000000stake"}
+{cosmos17fchlmvwqhtuudu2vnp7kten6nt3pa5m2zsqer 20000000000000000stake}
+relayer-1 : baton-7 : {"address":"cosmos17fchlmvwqhtuudu2vnp7kten6nt3pa5m2zsqer","balance":"20000000000000000stake"}
+{cosmos10e55gk4gxcm35s8x45rmyln8h2zxsu36q7r8vw 19999999998799549stake}
+relayer-2 : baton-7 : {"address":"cosmos10e55gk4gxcm35s8x45rmyln8h2zxsu36q7r8vw","balance":"19999999998799549stake"}
+{cosmos1yv42k4qjqgdgvd6rdmnygvxeturzsa00jpa6se 10000000000000000stake}
+relayer-4 : baton-7 : {"address":"cosmos1yv42k4qjqgdgvd6rdmnygvxeturzsa00jpa6se","balance":"10000000000000000stake"}
+{cosmos197sm46f2g6m7xaex7ma3hdq8c2rnphc7nsddgl 19999999998761879stake}
+relayer-3 : baton-7 : {"address":"cosmos197sm46f2g6m7xaex7ma3hdq8c2rnphc7nsddgl","balance":"19999999998761879stake"}
+{cosmos1gekj5rxj0xavxc2ygnr34gtcfdyd33slgve9rv 9999999998406565stake}
+relayer-1 : baton-8 : {"address":"cosmos1gekj5rxj0xavxc2ygnr34gtcfdyd33slgve9rv","balance":"9999999998406565stake"}
+{cosmos18u4xfu2aegf60q4w4tgdhus9clqlud9903jmuv 10000000000000000stake}
+relayer-2 : baton-8 : {"address":"cosmos18u4xfu2aegf60q4w4tgdhus9clqlud9903jmuv","balance":"10000000000000000stake"}
+{cosmos1th64323689v0pjnmcg6q8pcpu5h75cw779escw 10000000000000000stake}
+relayer-4 : baton-8 : {"address":"cosmos1th64323689v0pjnmcg6q8pcpu5h75cw779escw","balance":"10000000000000000stake"}
+{cosmos1lcnre6cjkg87crt9c5csz5npvktgewr8t7y3l6 9999999998793515stake}
+relayer-3 : baton-8 : {"address":"cosmos1lcnre6cjkg87crt9c5csz5npvktgewr8t7y3l6","balance":"9999999998793515stake"}
+{cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h 19999999998534524stake}
+relayer-1 : baton-9 : {"address":"cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h","balance":"19999999998534524stake"}
+{cosmos14juvhtdfnhl39zzvafudp6qlzsva4e0c5ea0hx 10000000000000000stake}
+relayer-4 : baton-9 : {"address":"cosmos14juvhtdfnhl39zzvafudp6qlzsva4e0c5ea0hx","balance":"10000000000000000stake"}
+{cosmos1jzg4rtkwjrz38t3ncuerczgrt6uzut5a2dl8kc 20000000000000000stake}
+relayer-2 : baton-9 : {"address":"cosmos1jzg4rtkwjrz38t3ncuerczgrt6uzut5a2dl8kc","balance":"20000000000000000stake"}
+{cosmos1tsprzqxrqur8c35yd6ckf4v5zj2adjrfp2v98p 20000000000000000stake}
+relayer-3 : baton-9 : {"address":"cosmos1tsprzqxrqur8c35yd6ckf4v5zj2adjrfp2v98p","balance":"20000000000000000stake"}
+{cosmos16gdac2ahuxj3g969tvvcqdmjwnh7x3kczaw55c 20000000000000000stake}
+relayer-1 : baton-10 : {"address":"cosmos16gdac2ahuxj3g969tvvcqdmjwnh7x3kczaw55c","balance":"20000000000000000stake"}
+{cosmos1huvrrjfr68t580lf2vpayaxpq7n6kgz23k2jgg 19999999998795230stake}
+relayer-4 : baton-10 : {"address":"cosmos1huvrrjfr68t580lf2vpayaxpq7n6kgz23k2jgg","balance":"19999999998795230stake"}
+{cosmos1nvxhymgqnc4pvahq75d0f3364tpnwmwj0ljegd 20000000000000000stake}
+relayer-2 : baton-10 : {"address":"cosmos1nvxhymgqnc4pvahq75d0f3364tpnwmwj0ljegd","balance":"20000000000000000stake"}
+{cosmos1shug8856yu6rf7sdeegxje5c5f29ay79ze3sxk 9999999998762255stake}
+relayer-3 : baton-10 : {"address":"cosmos1shug8856yu6rf7sdeegxje5c5f29ay79ze3sxk","balance":"9999999998762255stake"}
+Total stake: 599999999977406958
+TX Count for event receives on chain baton-9 is 0
+TX Count for event receives on chain baton-8 is 0
+TX Count for event receives on chain baton-2 is 0
+TX Count for event receives on chain baton-5 is 0
+TX Count for event receives on chain baton-1 is 0
+TX Count for event sends on chain baton-3 is 0
+TX Count for event receives on chain baton-7 is 0
+TX Count for event receives on chain baton-10 is 0
+TX Count for event sends on chain baton-4 is 0
+TX Count for event receives on chain baton-6 is 0
+TX Count for event acknowledgments on chain baton-8 is 0
+TX Count for event acknowledgments on chain baton-9 is 0
+TX Count for event acknowledgments on chain baton-5 is 0
+TX Count for event acknowledgments on chain baton-1 is 0
+TX Count for event acknowledgments on chain baton-2 is 0
+TX Count for event acknowledgments on chain baton-6 is 0
+TX Count for event acknowledgments on chain baton-7 is 0
+TX Count for event acknowledgments on chain baton-10 is 0
+TX Count for event updates on chain baton-4 is 4
+TX Count for event sends on chain baton-9 is 0
+TX Count for event sends on chain baton-8 is 0
+TX Count for event updates on chain baton-3 is 8
+TX Count for event sends on chain baton-1 is 0
+TX Count for event sends on chain baton-5 is 0
+TX Count for event sends on chain baton-2 is 0
+TX Count for event sends on chain baton-6 is 0
+TX Count for event sends on chain baton-7 is 0
+TX Count for event receives on chain baton-4 is 0
+TX Count for event sends on chain baton-10 is 0
+TX Count for event updates on chain baton-9 is 4
+TX Count for event receives on chain baton-3 is 0
+TX Count for event updates on chain baton-8 is 8
+TX Count for event acknowledgments on chain baton-4 is 0
+TX Count for event updates on chain baton-2 is 8
+TX Count for event updates on chain baton-5 is 8
+TX Count for event updates on chain baton-1 is 8
+TX Count for event updates on chain baton-6 is 8
+TX Count for event updates on chain baton-7 is 8
+TX Count for event acknowledgments on chain baton-3 is 0
+TX Count for event updates on chain baton-10 is 8
+Total TXs: Recv = 0, Send = 0, Ack = 0, Update = 72, Total = 72
+New Path: baton-9:cl(07-tendermint-1):co(connection-0) -> baton-10:cl(07-tendermint-3):co(connection-1)
+&{855 E5F1712CDAFED699957D0E6519C03BED00ADE04153CEBC0B051D954D5945F71B  0 12230A212F6261746F6E2E726F757465722E4D736753746F72654C7361526573706F6E7365 [{message map[action:/baton.router.MsgStoreLsa module:router sender:cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h]}]}
+2024-06-17T19:50:58.790277Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-9", "gas_used": 61333, "fees": "82791stake", "fee_payer": "cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h", "height": 855, "msg_types": ["/baton.router.MsgStoreLsa"], "tx_hash": "E5F1712CDAFED699957D0E6519C03BED00ADE04153CEBC0B051D954D5945F71B"}
+2024-06-17T19:51:00.366400Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-10", "gas_used": 78612, "fees": "113880stake", "fee_payer": "cosmos16gdac2ahuxj3g969tvvcqdmjwnh7x3kczaw55c", "height": 866, "msg_types": ["/baton.router.MsgStoreLsa"], "tx_hash": "9043788943309184E30BFFD2D4ECAD8B82F4D8D07BD91960AE5D218F9EC399B5"}
+&{866 9043788943309184E30BFFD2D4ECAD8B82F4D8D07BD91960AE5D218F9EC399B5  0 12230A212F6261746F6E2E726F757465722E4D736753746F72654C7361526573706F6E7365 [{message map[action:/baton.router.MsgStoreLsa module:router sender:cosmos16gdac2ahuxj3g969tvvcqdmjwnh7x3kczaw55c]}]}
+Forward Hops: {link2 baton-8 07-tendermint-3 connection-0  [] 0}
+CHAN PATH: [[{"chain_id": "baton-9", "client_id": "07-tendermint-1", "connection_id": "connection-0", "kv_proof_height": "8-52", "consensus_height": "8-52"}, {"chain_id": "baton-8", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "9-56", "consensus_height": "9-56"}] [{"chain_id": "baton-8", "client_id": "07-tendermint-3", "connection_id": "connection-0", "kv_proof_height": "10-65", "consensus_height": "10-65"}, {"chain_id": "baton-10", "client_id": "07-tendermint-3", "connection_id": "connection-1", "kv_proof_height": "8-55", "consensus_height": "8-55"}]]
+2024-06-17T19:51:01.688473Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-8", "gas_used": 98347, "fees": "149403stake", "fee_payer": "cosmos1gekj5rxj0xavxc2ygnr34gtcfdyd33slgve9rv", "height": 853, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "C88801BDF5C8943C7018361B1583AB413D4A67144171158ECE8949E77FB3A064"}
+Updated client on baton-8 tracking baton-9 to height 9-856
+2024-06-17T19:51:05.133963Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-10", "gas_used": 98450, "fees": "149529stake", "fee_payer": "cosmos16gdac2ahuxj3g969tvvcqdmjwnh7x3kczaw55c", "height": 869, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "92FBCAC51655C1AD74E765574B442B016FB327A4B01A0BA610B4ABDE34D93639"}
+Updated client on baton-10 tracking baton-8 to height 8-854
+Generating proof for chain baton-8 and connection connection-1
+2024-06-17T19:51:08.488356Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-10", "gas_used": 86226, "fees": "127526stake", "fee_payer": "cosmos16gdac2ahuxj3g969tvvcqdmjwnh7x3kczaw55c", "height": 871, "msg_types": ["/baton.router.MsgAcceptLsa"], "tx_hash": "82BEF23E20D70A2DCE15FC61BCF865FD3B78C9446054071A43FB6053BD268A7A"}
+&{871 82BEF23E20D70A2DCE15FC61BCF865FD3B78C9446054071A43FB6053BD268A7A  0 12240A222F6261746F6E2E726F757465722E4D73674163636570744C7361526573706F6E7365 [{message map[action:/baton.router.MsgAcceptLsa module:router sender:cosmos16gdac2ahuxj3g969tvvcqdmjwnh7x3kczaw55c]}]}
+CHAN PATH: [[{"chain_id": "baton-10", "client_id": "07-tendermint-3", "connection_id": "connection-1", "kv_proof_height": "8-854", "consensus_height": "8-854"}, {"chain_id": "baton-8", "client_id": "07-tendermint-3", "connection_id": "connection-0", "kv_proof_height": "10-65", "consensus_height": "10-65"}] [{"chain_id": "baton-8", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "9-856", "consensus_height": "9-856"}, {"chain_id": "baton-9", "client_id": "07-tendermint-1", "connection_id": "connection-0", "kv_proof_height": "8-52", "consensus_height": "8-52"}]]
+2024-06-17T19:51:11.242450Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-8", "gas_used": 98531, "fees": "149734stake", "fee_payer": "cosmos1gekj5rxj0xavxc2ygnr34gtcfdyd33slgve9rv", "height": 859, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "90E3BE0D4428406151690A794A00A5E54BD07B171EB48C7FAE8AFC690977B7E7"}
+Updated client on baton-8 tracking baton-10 to height 10-871
+2024-06-17T19:51:16.577589Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-9", "gas_used": 98411, "fees": "149459stake", "fee_payer": "cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h", "height": 866, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "27F17BDEC9F3CF6544AEF96C4122C4444AEFDA20663FAF822B7A8C35AE419C1C"}
+Updated client on baton-9 tracking baton-8 to height 8-860
+Generating proof for chain baton-8 and connection connection-0
+&{868 6A8A82ACB5FDDAC4361F9ACBCDA42AF76CD43B1958A889E547806DDBF19B4F7F  0 12240A222F6261746F6E2E726F757465722E4D73674163636570744C7361526573706F6E7365 [{message map[action:/baton.router.MsgAcceptLsa module:router sender:cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h]}]}
+2024-06-17T19:51:19.664531Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-9", "gas_used": 86240, "fees": "127551stake", "fee_payer": "cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h", "height": 868, "msg_types": ["/baton.router.MsgAcceptLsa"], "tx_hash": "6A8A82ACB5FDDAC4361F9ACBCDA42AF76CD43B1958A889E547806DDBF19B4F7F"}
+{cosmos1a2c4qrfz7nfqmpalsj54axpknwq23d3cs30gd3 9999999998794549stake}
+relayer-1 : baton-1 : {"address":"cosmos1a2c4qrfz7nfqmpalsj54axpknwq23d3cs30gd3","balance":"9999999998794549stake"}
+{cosmos13uvzp840x7c322tvah52xqm6k2p32d2ra49l20 9999999998763845stake}
+relayer-2 : baton-1 : {"address":"cosmos13uvzp840x7c322tvah52xqm6k2p32d2ra49l20","balance":"9999999998763845stake"}
+{cosmos14pa042yp59uzdfazf50a3lts8s6x44ptp0kd5m 10000000000000000stake}
+relayer-3 : baton-1 : {"address":"cosmos14pa042yp59uzdfazf50a3lts8s6x44ptp0kd5m","balance":"10000000000000000stake"}
+{cosmos178cy6fy32pewz8kxqch7nqrt05ghgsupjhk0l5 10000000000000000stake}
+relayer-4 : baton-1 : {"address":"cosmos178cy6fy32pewz8kxqch7nqrt05ghgsupjhk0l5","balance":"10000000000000000stake"}
+{cosmos1sw5pt4rjl9r9v4jcalrt6uz3mw720ner56p57f 19999999998762502stake}
+relayer-1 : baton-2 : {"address":"cosmos1sw5pt4rjl9r9v4jcalrt6uz3mw720ner56p57f","balance":"19999999998762502stake"}
+{cosmos19y0jplu0xcrzhfxuejl0dux2qhq99leed3s3g2 10000000000000000stake}
+relayer-2 : baton-2 : {"address":"cosmos19y0jplu0xcrzhfxuejl0dux2qhq99leed3s3g2","balance":"10000000000000000stake"}
+{cosmos132592kd49ghyu4u46cnsvw4fkfxk5hj7nf06vu 9999999998793814stake}
+relayer-4 : baton-2 : {"address":"cosmos132592kd49ghyu4u46cnsvw4fkfxk5hj7nf06vu","balance":"9999999998793814stake"}
+{cosmos1pkryk3l36vr0625h9nfdje93x24q3ye4xm093m 20000000000000000stake}
+relayer-3 : baton-2 : {"address":"cosmos1pkryk3l36vr0625h9nfdje93x24q3ye4xm093m","balance":"20000000000000000stake"}
+{cosmos1kusx3763wdyz8f42wqehfunjrvjk8558th8lsz 20000000000000000stake}
+relayer-1 : baton-3 : {"address":"cosmos1kusx3763wdyz8f42wqehfunjrvjk8558th8lsz","balance":"20000000000000000stake"}
+{cosmos1wmre2zpmgexfmez90904rphafhpfrss4g8vhmx 9999999998799278stake}
+relayer-2 : baton-3 : {"address":"cosmos1wmre2zpmgexfmez90904rphafhpfrss4g8vhmx","balance":"9999999998799278stake"}
+{cosmos10yn76gxry6gaz9y2h2zwg4yyd0n9gh2pedlcgw 9999999998760670stake}
+relayer-4 : baton-3 : {"address":"cosmos10yn76gxry6gaz9y2h2zwg4yyd0n9gh2pedlcgw","balance":"9999999998760670stake"}
+{cosmos1lg7xqj0e9886re2jlv78pl9l86h58y8xlzjj06 20000000000000000stake}
+relayer-3 : baton-3 : {"address":"cosmos1lg7xqj0e9886re2jlv78pl9l86h58y8xlzjj06","balance":"20000000000000000stake"}
+{cosmos1eg05ctg5alawzw8y3gveaexw6eek3cjx8v04yy 19999999998762668stake}
+relayer-1 : baton-4 : {"address":"cosmos1eg05ctg5alawzw8y3gveaexw6eek3cjx8v04yy","balance":"19999999998762668stake"}
+{cosmos1x8hp8rl64j3ffvn42ychwxaexttd6ecj6rp3qg 20000000000000000stake}
+relayer-2 : baton-4 : {"address":"cosmos1x8hp8rl64j3ffvn42ychwxaexttd6ecj6rp3qg","balance":"20000000000000000stake"}
+{cosmos1trdjtep3dx098caznmm5x3ujtmh5sgup86c48w 10000000000000000stake}
+relayer-4 : baton-4 : {"address":"cosmos1trdjtep3dx098caznmm5x3ujtmh5sgup86c48w","balance":"10000000000000000stake"}
+{cosmos1q7lfwlm0z0yan65f304pzlnyd5xtllh3d0ygl2 20000000000000000stake}
+relayer-3 : baton-4 : {"address":"cosmos1q7lfwlm0z0yan65f304pzlnyd5xtllh3d0ygl2","balance":"20000000000000000stake"}
+{cosmos1yt5lrwnvztads9ldpae50lf0me5ajzdj27k4h3 20000000000000000stake}
+relayer-1 : baton-5 : {"address":"cosmos1yt5lrwnvztads9ldpae50lf0me5ajzdj27k4h3","balance":"20000000000000000stake"}
+{cosmos10t2dd7nave58nd3z2p4amvypywcxmurfh6vv6c 10000000000000000stake}
+relayer-2 : baton-5 : {"address":"cosmos10t2dd7nave58nd3z2p4amvypywcxmurfh6vv6c","balance":"10000000000000000stake"}
+{cosmos1y7le8xpjza3qtvv48vu8pvfljpsmqdwzn3frtc 19999999998761294stake}
+relayer-4 : baton-5 : {"address":"cosmos1y7le8xpjza3qtvv48vu8pvfljpsmqdwzn3frtc","balance":"19999999998761294stake"}
+{cosmos1hyl70rml0yhjph56k002eymvn3xakmpd62m6gc 9999999998795030stake}
+relayer-3 : baton-5 : {"address":"cosmos1hyl70rml0yhjph56k002eymvn3xakmpd62m6gc","balance":"9999999998795030stake"}
+{cosmos1a63mpu5y8dp2ve46hkg2uqg5vglg7f07arqtgt 19999999998796381stake}
+relayer-1 : baton-6 : {"address":"cosmos1a63mpu5y8dp2ve46hkg2uqg5vglg7f07arqtgt","balance":"19999999998796381stake"}
+{cosmos1jn48wftfmhsrfhn6340gfzk5u8ye9xvj00va74 9999999998763410stake}
+relayer-2 : baton-6 : {"address":"cosmos1jn48wftfmhsrfhn6340gfzk5u8ye9xvj00va74","balance":"9999999998763410stake"}
+{cosmos1p0h0qwazy40th7h8rkues3l39syzq0x0e5fqcu 10000000000000000stake}
+relayer-4 : baton-6 : {"address":"cosmos1p0h0qwazy40th7h8rkues3l39syzq0x0e5fqcu","balance":"10000000000000000stake"}
+{cosmos1ee79ctssx55lslcps6vw6wevnwqxrdu2ref9dk 20000000000000000stake}
+relayer-3 : baton-6 : {"address":"cosmos1ee79ctssx55lslcps6vw6wevnwqxrdu2ref9dk","balance":"20000000000000000stake"}
+{cosmos17fchlmvwqhtuudu2vnp7kten6nt3pa5m2zsqer 20000000000000000stake}
+relayer-1 : baton-7 : {"address":"cosmos17fchlmvwqhtuudu2vnp7kten6nt3pa5m2zsqer","balance":"20000000000000000stake"}
+{cosmos10e55gk4gxcm35s8x45rmyln8h2zxsu36q7r8vw 19999999998799549stake}
+relayer-2 : baton-7 : {"address":"cosmos10e55gk4gxcm35s8x45rmyln8h2zxsu36q7r8vw","balance":"19999999998799549stake"}
+{cosmos1yv42k4qjqgdgvd6rdmnygvxeturzsa00jpa6se 10000000000000000stake}
+relayer-4 : baton-7 : {"address":"cosmos1yv42k4qjqgdgvd6rdmnygvxeturzsa00jpa6se","balance":"10000000000000000stake"}
+{cosmos197sm46f2g6m7xaex7ma3hdq8c2rnphc7nsddgl 19999999998761879stake}
+relayer-3 : baton-7 : {"address":"cosmos197sm46f2g6m7xaex7ma3hdq8c2rnphc7nsddgl","balance":"19999999998761879stake"}
+{cosmos1gekj5rxj0xavxc2ygnr34gtcfdyd33slgve9rv 9999999998107428stake}
+relayer-1 : baton-8 : {"address":"cosmos1gekj5rxj0xavxc2ygnr34gtcfdyd33slgve9rv","balance":"9999999998107428stake"}
+{cosmos18u4xfu2aegf60q4w4tgdhus9clqlud9903jmuv 10000000000000000stake}
+relayer-2 : baton-8 : {"address":"cosmos18u4xfu2aegf60q4w4tgdhus9clqlud9903jmuv","balance":"10000000000000000stake"}
+{cosmos1th64323689v0pjnmcg6q8pcpu5h75cw779escw 10000000000000000stake}
+relayer-4 : baton-8 : {"address":"cosmos1th64323689v0pjnmcg6q8pcpu5h75cw779escw","balance":"10000000000000000stake"}
+{cosmos1lcnre6cjkg87crt9c5csz5npvktgewr8t7y3l6 9999999998793515stake}
+relayer-3 : baton-8 : {"address":"cosmos1lcnre6cjkg87crt9c5csz5npvktgewr8t7y3l6","balance":"9999999998793515stake"}
+{cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h 19999999998174723stake}
+relayer-1 : baton-9 : {"address":"cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h","balance":"19999999998174723stake"}
+{cosmos1jzg4rtkwjrz38t3ncuerczgrt6uzut5a2dl8kc 20000000000000000stake}
+relayer-2 : baton-9 : {"address":"cosmos1jzg4rtkwjrz38t3ncuerczgrt6uzut5a2dl8kc","balance":"20000000000000000stake"}
+{cosmos14juvhtdfnhl39zzvafudp6qlzsva4e0c5ea0hx 10000000000000000stake}
+relayer-4 : baton-9 : {"address":"cosmos14juvhtdfnhl39zzvafudp6qlzsva4e0c5ea0hx","balance":"10000000000000000stake"}
+{cosmos1tsprzqxrqur8c35yd6ckf4v5zj2adjrfp2v98p 20000000000000000stake}
+relayer-3 : baton-9 : {"address":"cosmos1tsprzqxrqur8c35yd6ckf4v5zj2adjrfp2v98p","balance":"20000000000000000stake"}
+{cosmos16gdac2ahuxj3g969tvvcqdmjwnh7x3kczaw55c 19999999999609065stake}
+relayer-1 : baton-10 : {"address":"cosmos16gdac2ahuxj3g969tvvcqdmjwnh7x3kczaw55c","balance":"19999999999609065stake"}
+{cosmos1nvxhymgqnc4pvahq75d0f3364tpnwmwj0ljegd 20000000000000000stake}
+relayer-2 : baton-10 : {"address":"cosmos1nvxhymgqnc4pvahq75d0f3364tpnwmwj0ljegd","balance":"20000000000000000stake"}
+{cosmos1huvrrjfr68t580lf2vpayaxpq7n6kgz23k2jgg 19999999998795230stake}
+relayer-4 : baton-10 : {"address":"cosmos1huvrrjfr68t580lf2vpayaxpq7n6kgz23k2jgg","balance":"19999999998795230stake"}
+{cosmos1shug8856yu6rf7sdeegxje5c5f29ay79ze3sxk 9999999998762255stake}
+relayer-3 : baton-10 : {"address":"cosmos1shug8856yu6rf7sdeegxje5c5f29ay79ze3sxk","balance":"9999999998762255stake"}
+Total stake: 599999999976357085
+TX Count for event receives on chain baton-8 is 0
+TX Count for event receives on chain baton-2 is 0
+TX Count for event receives on chain baton-1 is 0
+TX Count for event acknowledgments on chain baton-6 is 0
+TX Count for event receives on chain baton-10 is 0
+TX Count for event receives on chain baton-5 is 0
+TX Count for event receives on chain baton-3 is 0
+TX Count for event receives on chain baton-7 is 0
+TX Count for event receives on chain baton-4 is 0
+TX Count for event updates on chain baton-9 is 5
+TX Count for event acknowledgments on chain baton-8 is 0
+TX Count for event sends on chain baton-6 is 0
+TX Count for event acknowledgments on chain baton-4 is 0
+TX Count for event acknowledgments on chain baton-7 is 0
+TX Count for event acknowledgments on chain baton-5 is 0
+TX Count for event acknowledgments on chain baton-1 is 0
+TX Count for event acknowledgments on chain baton-2 is 0
+TX Count for event acknowledgments on chain baton-10 is 0
+TX Count for event receives on chain baton-9 is 0
+TX Count for event acknowledgments on chain baton-3 is 0
+TX Count for event sends on chain baton-8 is 0
+TX Count for event sends on chain baton-4 is 0
+TX Count for event acknowledgments on chain baton-9 is 0
+TX Count for event sends on chain baton-7 is 0
+TX Count for event sends on chain baton-2 is 0
+TX Count for event sends on chain baton-1 is 0
+TX Count for event sends on chain baton-5 is 0
+TX Count for event sends on chain baton-10 is 0
+TX Count for event sends on chain baton-3 is 0
+TX Count for event updates on chain baton-6 is 8
+TX Count for event sends on chain baton-9 is 0
+TX Count for event updates on chain baton-8 is 10
+TX Count for event updates on chain baton-4 is 4
+TX Count for event receives on chain baton-6 is 0
+TX Count for event updates on chain baton-7 is 8
+TX Count for event updates on chain baton-2 is 8
+TX Count for event updates on chain baton-1 is 8
+TX Count for event updates on chain baton-5 is 8
+TX Count for event updates on chain baton-3 is 8
+TX Count for event updates on chain baton-10 is 9
+Total TXs: Recv = 0, Send = 0, Ack = 0, Update = 76, Total = 76
+Searching path baton-8, baton-10
+New Path: baton-9:cl(07-tendermint-1):co(connection-0) -> baton-3:cl(07-tendermint-2):co(connection-1)
+2024-06-17T19:51:31.445840Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-9", "gas_used": 61366, "fees": "82850stake", "fee_payer": "cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h", "height": 876, "msg_types": ["/baton.router.MsgStoreLsa"], "tx_hash": "74EEE14C57C8070D6F371C85B89FBF34BED05208570FE3F812716B0FD858BB86"}
+&{876 74EEE14C57C8070D6F371C85B89FBF34BED05208570FE3F812716B0FD858BB86  0 12230A212F6261746F6E2E726F757465722E4D736753746F72654C7361526573706F6E7365 [{message map[action:/baton.router.MsgStoreLsa module:router sender:cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h]}]}
+2024-06-17T19:51:33.716799Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-3", "gas_used": 78546, "fees": "113702stake", "fee_payer": "cosmos1kusx3763wdyz8f42wqehfunjrvjk8558th8lsz", "height": 892, "msg_types": ["/baton.router.MsgStoreLsa"], "tx_hash": "FC4B7917476E04E5786F594FE52BEA88FDA2ECAB20D010BDA5A6559663BDC945"}
+&{892 FC4B7917476E04E5786F594FE52BEA88FDA2ECAB20D010BDA5A6559663BDC945  0 12230A212F6261746F6E2E726F757465722E4D736753746F72654C7361526573706F6E7365 [{message map[action:/baton.router.MsgStoreLsa module:router sender:cosmos1kusx3763wdyz8f42wqehfunjrvjk8558th8lsz]}]}
+Forward Hops: {link3 baton-8 07-tendermint-3 connection-0  [] 0}
+Forward Hops: {link3 baton-10 07-tendermint-2 connection-0  [] 0}
+CHAN PATH: [[{"chain_id": "baton-9", "client_id": "07-tendermint-1", "connection_id": "connection-0", "kv_proof_height": "8-860", "consensus_height": "8-860"}, {"chain_id": "baton-8", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "9-856", "consensus_height": "9-856"}] [{"chain_id": "baton-8", "client_id": "07-tendermint-3", "connection_id": "connection-0", "kv_proof_height": "10-871", "consensus_height": "10-871"}, {"chain_id": "baton-10", "client_id": "07-tendermint-3", "connection_id": "connection-1", "kv_proof_height": "8-854", "consensus_height": "8-854"}] [{"chain_id": "baton-10", "client_id": "07-tendermint-2", "connection_id": "connection-0", "kv_proof_height": "3-66", "consensus_height": "3-66"}, {"chain_id": "baton-3", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "10-68", "consensus_height": "10-68"}]]
+2024-06-17T19:51:35.574299Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-8", "gas_used": 98333, "fees": "149378stake", "fee_payer": "cosmos1gekj5rxj0xavxc2ygnr34gtcfdyd33slgve9rv", "height": 874, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "529341045C0F80C1B2EEB1C21FBBAB73DA893FA41098C241EE83EFD913DDF302"}
+Updated client on baton-8 tracking baton-9 to height 9-877
+2024-06-17T19:51:40.037894Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-10", "gas_used": 98405, "fees": "149448stake", "fee_payer": "cosmos16gdac2ahuxj3g969tvvcqdmjwnh7x3kczaw55c", "height": 890, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "85A8BD266AF6B0B01D2A0ABBA4614C318727B6621650C4A94F3AD98B59B3BC52"}
+Updated client on baton-10 tracking baton-8 to height 8-875
+2024-06-17T19:51:43.973312Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-3", "gas_used": 98604, "fees": "149806stake", "fee_payer": "cosmos1kusx3763wdyz8f42wqehfunjrvjk8558th8lsz", "height": 898, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "00253A0F571B72B870703F23863D8AA5ADF3793883634020ED0E39B7E5D09852"}
+Updated client on baton-3 tracking baton-10 to height 10-891
+Generating proof for chain baton-8 and connection connection-1
+Generating proof for chain baton-10 and connection connection-1
+2024-06-17T19:51:47.239852Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-3", "gas_used": 106079, "fees": "163261stake", "fee_payer": "cosmos1kusx3763wdyz8f42wqehfunjrvjk8558th8lsz", "height": 900, "msg_types": ["/baton.router.MsgAcceptLsa"], "tx_hash": "43DFF4420C5CD5419B53FEA80C1252247B6129316595FAA0CD86003C6194A8F6"}
+&{900 43DFF4420C5CD5419B53FEA80C1252247B6129316595FAA0CD86003C6194A8F6  0 12240A222F6261746F6E2E726F757465722E4D73674163636570744C7361526573706F6E7365 [{message map[action:/baton.router.MsgAcceptLsa module:router sender:cosmos1kusx3763wdyz8f42wqehfunjrvjk8558th8lsz]}]}
+CHAN PATH: [[{"chain_id": "baton-3", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "10-891", "consensus_height": "10-891"}, {"chain_id": "baton-10", "client_id": "07-tendermint-2", "connection_id": "connection-0", "kv_proof_height": "3-66", "consensus_height": "3-66"}] [{"chain_id": "baton-10", "client_id": "07-tendermint-3", "connection_id": "connection-1", "kv_proof_height": "8-875", "consensus_height": "8-875"}, {"chain_id": "baton-8", "client_id": "07-tendermint-3", "connection_id": "connection-0", "kv_proof_height": "10-871", "consensus_height": "10-871"}] [{"chain_id": "baton-8", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "9-877", "consensus_height": "9-877"}, {"chain_id": "baton-9", "client_id": "07-tendermint-1", "connection_id": "connection-0", "kv_proof_height": "8-860", "consensus_height": "8-860"}]]
+2024-06-17T19:51:50.311623Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-10", "gas_used": 98441, "fees": "149513stake", "fee_payer": "cosmos16gdac2ahuxj3g969tvvcqdmjwnh7x3kczaw55c", "height": 896, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "B98CA6C1CA40EC5C3D432B79FA5DB1D65E2E90F8638B0FA06664C7CD68B34924"}
+Updated client on baton-10 tracking baton-3 to height 3-900
+2024-06-17T19:51:52.689791Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-8", "gas_used": 98507, "fees": "149691stake", "fee_payer": "cosmos1gekj5rxj0xavxc2ygnr34gtcfdyd33slgve9rv", "height": 885, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "C835F71079E030EFE524BFF829CF1D54721B6188B629A525D262D38D28B6E44B"}
+Updated client on baton-8 tracking baton-10 to height 10-897
+2024-06-17T19:51:55.343473Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-9", "gas_used": 98335, "fees": "149322stake", "fee_payer": "cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h", "height": 891, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "B3B235A180797783381678E6F1AF47AA370D6CD47E52718CE37AA7ADC44A1F4D"}
+Updated client on baton-9 tracking baton-8 to height 8-886
+Generating proof for chain baton-10 and connection connection-0
+Generating proof for chain baton-8 and connection connection-0
+2024-06-17T19:51:58.538443Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-9", "gas_used": 106357, "fees": "163762stake", "fee_payer": "cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h", "height": 893, "msg_types": ["/baton.router.MsgAcceptLsa"], "tx_hash": "6829AE7B6CF9417283C0D01D6DF9890445BB3A4EECE258D3C128A8E5A14A3666"}
+&{893 6829AE7B6CF9417283C0D01D6DF9890445BB3A4EECE258D3C128A8E5A14A3666  0 12240A222F6261746F6E2E726F757465722E4D73674163636570744C7361526573706F6E7365 [{message map[action:/baton.router.MsgAcceptLsa module:router sender:cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h]}]}
+{cosmos1a2c4qrfz7nfqmpalsj54axpknwq23d3cs30gd3 9999999998794549stake}
+relayer-1 : baton-1 : {"address":"cosmos1a2c4qrfz7nfqmpalsj54axpknwq23d3cs30gd3","balance":"9999999998794549stake"}
+{cosmos178cy6fy32pewz8kxqch7nqrt05ghgsupjhk0l5 10000000000000000stake}
+relayer-4 : baton-1 : {"address":"cosmos178cy6fy32pewz8kxqch7nqrt05ghgsupjhk0l5","balance":"10000000000000000stake"}
+{cosmos13uvzp840x7c322tvah52xqm6k2p32d2ra49l20 9999999998763845stake}
+relayer-2 : baton-1 : {"address":"cosmos13uvzp840x7c322tvah52xqm6k2p32d2ra49l20","balance":"9999999998763845stake"}
+{cosmos14pa042yp59uzdfazf50a3lts8s6x44ptp0kd5m 10000000000000000stake}
+relayer-3 : baton-1 : {"address":"cosmos14pa042yp59uzdfazf50a3lts8s6x44ptp0kd5m","balance":"10000000000000000stake"}
+{cosmos1sw5pt4rjl9r9v4jcalrt6uz3mw720ner56p57f 19999999998762502stake}
+relayer-1 : baton-2 : {"address":"cosmos1sw5pt4rjl9r9v4jcalrt6uz3mw720ner56p57f","balance":"19999999998762502stake"}
+{cosmos132592kd49ghyu4u46cnsvw4fkfxk5hj7nf06vu 9999999998793814stake}
+relayer-4 : baton-2 : {"address":"cosmos132592kd49ghyu4u46cnsvw4fkfxk5hj7nf06vu","balance":"9999999998793814stake"}
+{cosmos19y0jplu0xcrzhfxuejl0dux2qhq99leed3s3g2 10000000000000000stake}
+relayer-2 : baton-2 : {"address":"cosmos19y0jplu0xcrzhfxuejl0dux2qhq99leed3s3g2","balance":"10000000000000000stake"}
+{cosmos1pkryk3l36vr0625h9nfdje93x24q3ye4xm093m 20000000000000000stake}
+relayer-3 : baton-2 : {"address":"cosmos1pkryk3l36vr0625h9nfdje93x24q3ye4xm093m","balance":"20000000000000000stake"}
+{cosmos1kusx3763wdyz8f42wqehfunjrvjk8558th8lsz 19999999999573231stake}
+relayer-1 : baton-3 : {"address":"cosmos1kusx3763wdyz8f42wqehfunjrvjk8558th8lsz","balance":"19999999999573231stake"}
+{cosmos10yn76gxry6gaz9y2h2zwg4yyd0n9gh2pedlcgw 9999999998760670stake}
+relayer-4 : baton-3 : {"address":"cosmos10yn76gxry6gaz9y2h2zwg4yyd0n9gh2pedlcgw","balance":"9999999998760670stake"}
+{cosmos1wmre2zpmgexfmez90904rphafhpfrss4g8vhmx 9999999998799278stake}
+relayer-2 : baton-3 : {"address":"cosmos1wmre2zpmgexfmez90904rphafhpfrss4g8vhmx","balance":"9999999998799278stake"}
+{cosmos1lg7xqj0e9886re2jlv78pl9l86h58y8xlzjj06 20000000000000000stake}
+relayer-3 : baton-3 : {"address":"cosmos1lg7xqj0e9886re2jlv78pl9l86h58y8xlzjj06","balance":"20000000000000000stake"}
+{cosmos1eg05ctg5alawzw8y3gveaexw6eek3cjx8v04yy 19999999998762668stake}
+relayer-1 : baton-4 : {"address":"cosmos1eg05ctg5alawzw8y3gveaexw6eek3cjx8v04yy","balance":"19999999998762668stake"}
+{cosmos1x8hp8rl64j3ffvn42ychwxaexttd6ecj6rp3qg 20000000000000000stake}
+relayer-2 : baton-4 : {"address":"cosmos1x8hp8rl64j3ffvn42ychwxaexttd6ecj6rp3qg","balance":"20000000000000000stake"}
+{cosmos1trdjtep3dx098caznmm5x3ujtmh5sgup86c48w 10000000000000000stake}
+relayer-4 : baton-4 : {"address":"cosmos1trdjtep3dx098caznmm5x3ujtmh5sgup86c48w","balance":"10000000000000000stake"}
+{cosmos1q7lfwlm0z0yan65f304pzlnyd5xtllh3d0ygl2 20000000000000000stake}
+relayer-3 : baton-4 : {"address":"cosmos1q7lfwlm0z0yan65f304pzlnyd5xtllh3d0ygl2","balance":"20000000000000000stake"}
+{cosmos1yt5lrwnvztads9ldpae50lf0me5ajzdj27k4h3 20000000000000000stake}
+relayer-1 : baton-5 : {"address":"cosmos1yt5lrwnvztads9ldpae50lf0me5ajzdj27k4h3","balance":"20000000000000000stake"}
+{cosmos10t2dd7nave58nd3z2p4amvypywcxmurfh6vv6c 10000000000000000stake}
+relayer-2 : baton-5 : {"address":"cosmos10t2dd7nave58nd3z2p4amvypywcxmurfh6vv6c","balance":"10000000000000000stake"}
+{cosmos1y7le8xpjza3qtvv48vu8pvfljpsmqdwzn3frtc 19999999998761294stake}
+relayer-4 : baton-5 : {"address":"cosmos1y7le8xpjza3qtvv48vu8pvfljpsmqdwzn3frtc","balance":"19999999998761294stake"}
+{cosmos1hyl70rml0yhjph56k002eymvn3xakmpd62m6gc 9999999998795030stake}
+relayer-3 : baton-5 : {"address":"cosmos1hyl70rml0yhjph56k002eymvn3xakmpd62m6gc","balance":"9999999998795030stake"}
+{cosmos1a63mpu5y8dp2ve46hkg2uqg5vglg7f07arqtgt 19999999998796381stake}
+relayer-1 : baton-6 : {"address":"cosmos1a63mpu5y8dp2ve46hkg2uqg5vglg7f07arqtgt","balance":"19999999998796381stake"}
+{cosmos1jn48wftfmhsrfhn6340gfzk5u8ye9xvj00va74 9999999998763410stake}
+relayer-2 : baton-6 : {"address":"cosmos1jn48wftfmhsrfhn6340gfzk5u8ye9xvj00va74","balance":"9999999998763410stake"}
+{cosmos1p0h0qwazy40th7h8rkues3l39syzq0x0e5fqcu 10000000000000000stake}
+relayer-4 : baton-6 : {"address":"cosmos1p0h0qwazy40th7h8rkues3l39syzq0x0e5fqcu","balance":"10000000000000000stake"}
+{cosmos1ee79ctssx55lslcps6vw6wevnwqxrdu2ref9dk 20000000000000000stake}
+relayer-3 : baton-6 : {"address":"cosmos1ee79ctssx55lslcps6vw6wevnwqxrdu2ref9dk","balance":"20000000000000000stake"}
+{cosmos17fchlmvwqhtuudu2vnp7kten6nt3pa5m2zsqer 20000000000000000stake}
+relayer-1 : baton-7 : {"address":"cosmos17fchlmvwqhtuudu2vnp7kten6nt3pa5m2zsqer","balance":"20000000000000000stake"}
+{cosmos10e55gk4gxcm35s8x45rmyln8h2zxsu36q7r8vw 19999999998799549stake}
+relayer-2 : baton-7 : {"address":"cosmos10e55gk4gxcm35s8x45rmyln8h2zxsu36q7r8vw","balance":"19999999998799549stake"}
+{cosmos1yv42k4qjqgdgvd6rdmnygvxeturzsa00jpa6se 10000000000000000stake}
+relayer-4 : baton-7 : {"address":"cosmos1yv42k4qjqgdgvd6rdmnygvxeturzsa00jpa6se","balance":"10000000000000000stake"}
+{cosmos197sm46f2g6m7xaex7ma3hdq8c2rnphc7nsddgl 19999999998761879stake}
+relayer-3 : baton-7 : {"address":"cosmos197sm46f2g6m7xaex7ma3hdq8c2rnphc7nsddgl","balance":"19999999998761879stake"}
+{cosmos1gekj5rxj0xavxc2ygnr34gtcfdyd33slgve9rv 9999999997808359stake}
+relayer-1 : baton-8 : {"address":"cosmos1gekj5rxj0xavxc2ygnr34gtcfdyd33slgve9rv","balance":"9999999997808359stake"}
+{cosmos18u4xfu2aegf60q4w4tgdhus9clqlud9903jmuv 10000000000000000stake}
+relayer-2 : baton-8 : {"address":"cosmos18u4xfu2aegf60q4w4tgdhus9clqlud9903jmuv","balance":"10000000000000000stake"}
+{cosmos1th64323689v0pjnmcg6q8pcpu5h75cw779escw 10000000000000000stake}
+relayer-4 : baton-8 : {"address":"cosmos1th64323689v0pjnmcg6q8pcpu5h75cw779escw","balance":"10000000000000000stake"}
+{cosmos1lcnre6cjkg87crt9c5csz5npvktgewr8t7y3l6 9999999998793515stake}
+relayer-3 : baton-8 : {"address":"cosmos1lcnre6cjkg87crt9c5csz5npvktgewr8t7y3l6","balance":"9999999998793515stake"}
+{cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h 19999999997778789stake}
+relayer-1 : baton-9 : {"address":"cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h","balance":"19999999997778789stake"}
+{cosmos1jzg4rtkwjrz38t3ncuerczgrt6uzut5a2dl8kc 20000000000000000stake}
+relayer-2 : baton-9 : {"address":"cosmos1jzg4rtkwjrz38t3ncuerczgrt6uzut5a2dl8kc","balance":"20000000000000000stake"}
+{cosmos14juvhtdfnhl39zzvafudp6qlzsva4e0c5ea0hx 10000000000000000stake}
+relayer-4 : baton-9 : {"address":"cosmos14juvhtdfnhl39zzvafudp6qlzsva4e0c5ea0hx","balance":"10000000000000000stake"}
+{cosmos1tsprzqxrqur8c35yd6ckf4v5zj2adjrfp2v98p 20000000000000000stake}
+relayer-3 : baton-9 : {"address":"cosmos1tsprzqxrqur8c35yd6ckf4v5zj2adjrfp2v98p","balance":"20000000000000000stake"}
+{cosmos16gdac2ahuxj3g969tvvcqdmjwnh7x3kczaw55c 19999999999310104stake}
+relayer-1 : baton-10 : {"address":"cosmos16gdac2ahuxj3g969tvvcqdmjwnh7x3kczaw55c","balance":"19999999999310104stake"}
+{cosmos1nvxhymgqnc4pvahq75d0f3364tpnwmwj0ljegd 20000000000000000stake}
+relayer-2 : baton-10 : {"address":"cosmos1nvxhymgqnc4pvahq75d0f3364tpnwmwj0ljegd","balance":"20000000000000000stake"}
+{cosmos1huvrrjfr68t580lf2vpayaxpq7n6kgz23k2jgg 19999999998795230stake}
+relayer-4 : baton-10 : {"address":"cosmos1huvrrjfr68t580lf2vpayaxpq7n6kgz23k2jgg","balance":"19999999998795230stake"}
+{cosmos1shug8856yu6rf7sdeegxje5c5f29ay79ze3sxk 9999999998762255stake}
+relayer-3 : baton-10 : {"address":"cosmos1shug8856yu6rf7sdeegxje5c5f29ay79ze3sxk","balance":"9999999998762255stake"}
+Total stake: 599999999974936352
+TX Count for event sends on chain baton-9 is 0
+TX Count for event acknowledgments on chain baton-8 is 0
+TX Count for event receives on chain baton-5 is 0
+TX Count for event receives on chain baton-1 is 0
+TX Count for event receives on chain baton-2 is 0
+TX Count for event receives on chain baton-7 is 0
+TX Count for event receives on chain baton-6 is 0
+TX Count for event acknowledgments on chain baton-4 is 0
+TX Count for event receives on chain baton-10 is 0
+TX Count for event updates on chain baton-3 is 9
+TX Count for event sends on chain baton-8 is 0
+TX Count for event sends on chain baton-4 is 0
+TX Count for event acknowledgments on chain baton-6 is 0
+TX Count for event acknowledgments on chain baton-7 is 0
+TX Count for event updates on chain baton-9 is 6
+TX Count for event acknowledgments on chain baton-1 is 0
+TX Count for event acknowledgments on chain baton-2 is 0
+TX Count for event acknowledgments on chain baton-5 is 0
+TX Count for event acknowledgments on chain baton-10 is 0
+TX Count for event receives on chain baton-3 is 0
+TX Count for event receives on chain baton-9 is 0
+TX Count for event sends on chain baton-7 is 0
+TX Count for event sends on chain baton-6 is 0
+TX Count for event sends on chain baton-2 is 0
+TX Count for event sends on chain baton-5 is 0
+TX Count for event sends on chain baton-1 is 0
+TX Count for event updates on chain baton-8 is 12
+TX Count for event updates on chain baton-4 is 4
+TX Count for event sends on chain baton-10 is 0
+TX Count for event acknowledgments on chain baton-3 is 0
+TX Count for event acknowledgments on chain baton-9 is 0
+TX Count for event receives on chain baton-4 is 0
+TX Count for event receives on chain baton-8 is 0
+TX Count for event updates on chain baton-7 is 8
+TX Count for event updates on chain baton-6 is 8
+TX Count for event updates on chain baton-5 is 8
+TX Count for event updates on chain baton-2 is 8
+TX Count for event updates on chain baton-1 is 8
+TX Count for event sends on chain baton-3 is 0
+TX Count for event updates on chain baton-10 is 11
+Total TXs: Recv = 0, Send = 0, Ack = 0, Update = 82, Total = 82
+Searching path baton-8, baton-10
+Searching path baton-10, baton-3
+New Path: baton-9:cl(07-tendermint-1):co(connection-0) -> baton-1:cl(07-tendermint-1):co(connection-0)
+2024-06-17T19:52:09.345934Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-9", "gas_used": 61360, "fees": "82899stake", "fee_payer": "cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h", "height": 900, "msg_types": ["/baton.router.MsgStoreLsa"], "tx_hash": "D58DE2FD1DFC5D1E89D57AC668DAE765CB5C8789DEF9CE441C2906A6A8BF480B"}
+&{900 D58DE2FD1DFC5D1E89D57AC668DAE765CB5C8789DEF9CE441C2906A6A8BF480B  0 12230A212F6261746F6E2E726F757465722E4D736753746F72654C7361526573706F6E7365 [{message map[action:/baton.router.MsgStoreLsa module:router sender:cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h]}]}
+2024-06-17T19:52:11.026288Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-1", "gas_used": 67767, "fees": "94431stake", "fee_payer": "cosmos1a2c4qrfz7nfqmpalsj54axpknwq23d3cs30gd3", "height": 937, "msg_types": ["/baton.router.MsgStoreLsa"], "tx_hash": "BD21F86ECC86961B6B4B885EA6EC392E46895EA840EE7E76DA989A199F371950"}
+&{937 BD21F86ECC86961B6B4B885EA6EC392E46895EA840EE7E76DA989A199F371950  0 12230A212F6261746F6E2E726F757465722E4D736753746F72654C7361526573706F6E7365 [{message map[action:/baton.router.MsgStoreLsa module:router sender:cosmos1a2c4qrfz7nfqmpalsj54axpknwq23d3cs30gd3]}]}
+Forward Hops: {link4 baton-8 07-tendermint-3 connection-0  [] 0}
+Forward Hops: {link4 baton-10 07-tendermint-2 connection-0  [] 0}
+Forward Hops: {link4 baton-3 07-tendermint-3 connection-0  [] 0}
+CHAN PATH: [[{"chain_id": "baton-9", "client_id": "07-tendermint-1", "connection_id": "connection-0", "kv_proof_height": "8-886", "consensus_height": "8-886"}, {"chain_id": "baton-8", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "9-877", "consensus_height": "9-877"}] [{"chain_id": "baton-8", "client_id": "07-tendermint-3", "connection_id": "connection-0", "kv_proof_height": "10-897", "consensus_height": "10-897"}, {"chain_id": "baton-10", "client_id": "07-tendermint-3", "connection_id": "connection-1", "kv_proof_height": "8-875", "consensus_height": "8-875"}] [{"chain_id": "baton-10", "client_id": "07-tendermint-2", "connection_id": "connection-0", "kv_proof_height": "3-900", "consensus_height": "3-900"}, {"chain_id": "baton-3", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "10-891", "consensus_height": "10-891"}] [{"chain_id": "baton-3", "client_id": "07-tendermint-3", "connection_id": "connection-0", "kv_proof_height": "1-70", "consensus_height": "1-70"}, {"chain_id": "baton-1", "client_id": "07-tendermint-1", "connection_id": "connection-0", "kv_proof_height": "3-69", "consensus_height": "3-69"}]]
+2024-06-17T19:52:12.702411Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-8", "gas_used": 98332, "fees": "149376stake", "fee_payer": "cosmos1gekj5rxj0xavxc2ygnr34gtcfdyd33slgve9rv", "height": 898, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "478D1737E71420A773CF6F4F57E1960BB5223A22CCC816EF19856928F3AD81C5"}
+Updated client on baton-8 tracking baton-9 to height 9-901
+2024-06-17T19:52:16.395510Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-10", "gas_used": 98405, "fees": "149448stake", "fee_payer": "cosmos16gdac2ahuxj3g969tvvcqdmjwnh7x3kczaw55c", "height": 912, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "F3DEC5C7D259E1C3F69661A7955732E735299704D949CD6063978359BE86AF6A"}
+Updated client on baton-10 tracking baton-8 to height 8-899
+2024-06-17T19:52:19.222653Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-3", "gas_used": 98549, "fees": "149707stake", "fee_payer": "cosmos1kusx3763wdyz8f42wqehfunjrvjk8558th8lsz", "height": 920, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "F345FF7424894DC5C327A2A4F7C2E9EF26C31D99FFAA8413ECC5DE4A620813E7"}
+Updated client on baton-3 tracking baton-10 to height 10-913
+2024-06-17T19:52:22.466061Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-1", "gas_used": 98387, "fees": "149475stake", "fee_payer": "cosmos1a2c4qrfz7nfqmpalsj54axpknwq23d3cs30gd3", "height": 944, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "D60960D9AA2AA20BD77ADCF9B9B2CC7C6689B9C977952E69EF0BD5F8ED0ED26B"}
+Updated client on baton-1 tracking baton-3 to height 3-921
+Generating proof for chain baton-8 and connection connection-1
+Generating proof for chain baton-10 and connection connection-1
+Generating proof for chain baton-3 and connection connection-1
+2024-06-17T19:52:25.524484Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-1", "gas_used": 124960, "fees": "197307stake", "fee_payer": "cosmos1a2c4qrfz7nfqmpalsj54axpknwq23d3cs30gd3", "height": 946, "msg_types": ["/baton.router.MsgAcceptLsa"], "tx_hash": "FEFEA1F4FADC5DF20F487CB662A6C2BB6121D3F3D8B1C6C3100127A986510FB5"}
+&{946 FEFEA1F4FADC5DF20F487CB662A6C2BB6121D3F3D8B1C6C3100127A986510FB5  0 12240A222F6261746F6E2E726F757465722E4D73674163636570744C7361526573706F6E7365 [{message map[action:/baton.router.MsgAcceptLsa module:router sender:cosmos1a2c4qrfz7nfqmpalsj54axpknwq23d3cs30gd3]}]}
+CHAN PATH: [[{"chain_id": "baton-1", "client_id": "07-tendermint-1", "connection_id": "connection-0", "kv_proof_height": "3-921", "consensus_height": "3-921"}, {"chain_id": "baton-3", "client_id": "07-tendermint-3", "connection_id": "connection-0", "kv_proof_height": "1-70", "consensus_height": "1-70"}] [{"chain_id": "baton-3", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "10-913", "consensus_height": "10-913"}, {"chain_id": "baton-10", "client_id": "07-tendermint-2", "connection_id": "connection-0", "kv_proof_height": "3-900", "consensus_height": "3-900"}] [{"chain_id": "baton-10", "client_id": "07-tendermint-3", "connection_id": "connection-1", "kv_proof_height": "8-899", "consensus_height": "8-899"}, {"chain_id": "baton-8", "client_id": "07-tendermint-3", "connection_id": "connection-0", "kv_proof_height": "10-897", "consensus_height": "10-897"}] [{"chain_id": "baton-8", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "9-901", "consensus_height": "9-901"}, {"chain_id": "baton-9", "client_id": "07-tendermint-1", "connection_id": "connection-0", "kv_proof_height": "8-886", "consensus_height": "8-886"}]]
+2024-06-17T19:52:28.383960Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-3", "gas_used": 97520, "fees": "147855stake", "fee_payer": "cosmos1kusx3763wdyz8f42wqehfunjrvjk8558th8lsz", "height": 926, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "D5E4F3854715D76992D5D33AAC9BE57A680841270DE85B06CABAD46628591009"}
+Updated client on baton-3 tracking baton-1 to height 1-946
+2024-06-17T19:52:32.080815Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-10", "gas_used": 98395, "fees": "149430stake", "fee_payer": "cosmos16gdac2ahuxj3g969tvvcqdmjwnh7x3kczaw55c", "height": 922, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "AEE8D724AD56CBA0D294C1FF775AF85D478A1218694D98CC00C4BB3E65D28E82"}
+Updated client on baton-10 tracking baton-3 to height 3-927
+2024-06-17T19:52:36.043451Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-8", "gas_used": 98526, "fees": "149725stake", "fee_payer": "cosmos1gekj5rxj0xavxc2ygnr34gtcfdyd33slgve9rv", "height": 913, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "6F45B1486634A7E64DCFC7833C4F0C3302EE6DB9FF7FBB8EB60F37BA4F501A02"}
+Updated client on baton-8 tracking baton-10 to height 10-923
+2024-06-17T19:52:39.562954Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-9", "gas_used": 98326, "fees": "149306stake", "fee_payer": "cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h", "height": 919, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "46AE1DE2CBD5FA7711137A8CC431EB37F093B38CE4902B5194C8E36F6254C012"}
+Updated client on baton-9 tracking baton-8 to height 8-914
+Generating proof for chain baton-3 and connection connection-0
+Generating proof for chain baton-10 and connection connection-0
+Generating proof for chain baton-8 and connection connection-0
+2024-06-17T19:52:42.931073Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-9", "gas_used": 124284, "fees": "196030stake", "fee_payer": "cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h", "height": 921, "msg_types": ["/baton.router.MsgAcceptLsa"], "tx_hash": "AEA7158B6C85C1D97239DD58DADA250769AB19AD6245572511CDCA640169DD79"}
+&{921 AEA7158B6C85C1D97239DD58DADA250769AB19AD6245572511CDCA640169DD79  0 12240A222F6261746F6E2E726F757465722E4D73674163636570744C7361526573706F6E7365 [{message map[action:/baton.router.MsgAcceptLsa module:router sender:cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h]}]}
+{cosmos1a2c4qrfz7nfqmpalsj54axpknwq23d3cs30gd3 9999999998353336stake}
+relayer-1 : baton-1 : {"address":"cosmos1a2c4qrfz7nfqmpalsj54axpknwq23d3cs30gd3","balance":"9999999998353336stake"}
+{cosmos178cy6fy32pewz8kxqch7nqrt05ghgsupjhk0l5 10000000000000000stake}
+relayer-4 : baton-1 : {"address":"cosmos178cy6fy32pewz8kxqch7nqrt05ghgsupjhk0l5","balance":"10000000000000000stake"}
+{cosmos14pa042yp59uzdfazf50a3lts8s6x44ptp0kd5m 10000000000000000stake}
+relayer-3 : baton-1 : {"address":"cosmos14pa042yp59uzdfazf50a3lts8s6x44ptp0kd5m","balance":"10000000000000000stake"}
+{cosmos13uvzp840x7c322tvah52xqm6k2p32d2ra49l20 9999999998763845stake}
+relayer-2 : baton-1 : {"address":"cosmos13uvzp840x7c322tvah52xqm6k2p32d2ra49l20","balance":"9999999998763845stake"}
+{cosmos1sw5pt4rjl9r9v4jcalrt6uz3mw720ner56p57f 19999999998762502stake}
+relayer-1 : baton-2 : {"address":"cosmos1sw5pt4rjl9r9v4jcalrt6uz3mw720ner56p57f","balance":"19999999998762502stake"}
+{cosmos132592kd49ghyu4u46cnsvw4fkfxk5hj7nf06vu 9999999998793814stake}
+relayer-4 : baton-2 : {"address":"cosmos132592kd49ghyu4u46cnsvw4fkfxk5hj7nf06vu","balance":"9999999998793814stake"}
+{cosmos1pkryk3l36vr0625h9nfdje93x24q3ye4xm093m 20000000000000000stake}
+relayer-3 : baton-2 : {"address":"cosmos1pkryk3l36vr0625h9nfdje93x24q3ye4xm093m","balance":"20000000000000000stake"}
+{cosmos19y0jplu0xcrzhfxuejl0dux2qhq99leed3s3g2 10000000000000000stake}
+relayer-2 : baton-2 : {"address":"cosmos19y0jplu0xcrzhfxuejl0dux2qhq99leed3s3g2","balance":"10000000000000000stake"}
+{cosmos1kusx3763wdyz8f42wqehfunjrvjk8558th8lsz 19999999999275669stake}
+relayer-1 : baton-3 : {"address":"cosmos1kusx3763wdyz8f42wqehfunjrvjk8558th8lsz","balance":"19999999999275669stake"}
+{cosmos10yn76gxry6gaz9y2h2zwg4yyd0n9gh2pedlcgw 9999999998760670stake}
+relayer-4 : baton-3 : {"address":"cosmos10yn76gxry6gaz9y2h2zwg4yyd0n9gh2pedlcgw","balance":"9999999998760670stake"}
+{cosmos1lg7xqj0e9886re2jlv78pl9l86h58y8xlzjj06 20000000000000000stake}
+relayer-3 : baton-3 : {"address":"cosmos1lg7xqj0e9886re2jlv78pl9l86h58y8xlzjj06","balance":"20000000000000000stake"}
+{cosmos1wmre2zpmgexfmez90904rphafhpfrss4g8vhmx 9999999998799278stake}
+relayer-2 : baton-3 : {"address":"cosmos1wmre2zpmgexfmez90904rphafhpfrss4g8vhmx","balance":"9999999998799278stake"}
+{cosmos1eg05ctg5alawzw8y3gveaexw6eek3cjx8v04yy 19999999998762668stake}
+relayer-1 : baton-4 : {"address":"cosmos1eg05ctg5alawzw8y3gveaexw6eek3cjx8v04yy","balance":"19999999998762668stake"}
+{cosmos1trdjtep3dx098caznmm5x3ujtmh5sgup86c48w 10000000000000000stake}
+relayer-4 : baton-4 : {"address":"cosmos1trdjtep3dx098caznmm5x3ujtmh5sgup86c48w","balance":"10000000000000000stake"}
+{cosmos1x8hp8rl64j3ffvn42ychwxaexttd6ecj6rp3qg 20000000000000000stake}
+relayer-2 : baton-4 : {"address":"cosmos1x8hp8rl64j3ffvn42ychwxaexttd6ecj6rp3qg","balance":"20000000000000000stake"}
+{cosmos1q7lfwlm0z0yan65f304pzlnyd5xtllh3d0ygl2 20000000000000000stake}
+relayer-3 : baton-4 : {"address":"cosmos1q7lfwlm0z0yan65f304pzlnyd5xtllh3d0ygl2","balance":"20000000000000000stake"}
+{cosmos1yt5lrwnvztads9ldpae50lf0me5ajzdj27k4h3 20000000000000000stake}
+relayer-1 : baton-5 : {"address":"cosmos1yt5lrwnvztads9ldpae50lf0me5ajzdj27k4h3","balance":"20000000000000000stake"}
+{cosmos1y7le8xpjza3qtvv48vu8pvfljpsmqdwzn3frtc 19999999998761294stake}
+relayer-4 : baton-5 : {"address":"cosmos1y7le8xpjza3qtvv48vu8pvfljpsmqdwzn3frtc","balance":"19999999998761294stake"}
+{cosmos10t2dd7nave58nd3z2p4amvypywcxmurfh6vv6c 10000000000000000stake}
+relayer-2 : baton-5 : {"address":"cosmos10t2dd7nave58nd3z2p4amvypywcxmurfh6vv6c","balance":"10000000000000000stake"}
+{cosmos1hyl70rml0yhjph56k002eymvn3xakmpd62m6gc 9999999998795030stake}
+relayer-3 : baton-5 : {"address":"cosmos1hyl70rml0yhjph56k002eymvn3xakmpd62m6gc","balance":"9999999998795030stake"}
+{cosmos1a63mpu5y8dp2ve46hkg2uqg5vglg7f07arqtgt 19999999998796381stake}
+relayer-1 : baton-6 : {"address":"cosmos1a63mpu5y8dp2ve46hkg2uqg5vglg7f07arqtgt","balance":"19999999998796381stake"}
+{cosmos1p0h0qwazy40th7h8rkues3l39syzq0x0e5fqcu 10000000000000000stake}
+relayer-4 : baton-6 : {"address":"cosmos1p0h0qwazy40th7h8rkues3l39syzq0x0e5fqcu","balance":"10000000000000000stake"}
+{cosmos1jn48wftfmhsrfhn6340gfzk5u8ye9xvj00va74 9999999998763410stake}
+relayer-2 : baton-6 : {"address":"cosmos1jn48wftfmhsrfhn6340gfzk5u8ye9xvj00va74","balance":"9999999998763410stake"}
+{cosmos1ee79ctssx55lslcps6vw6wevnwqxrdu2ref9dk 20000000000000000stake}
+relayer-3 : baton-6 : {"address":"cosmos1ee79ctssx55lslcps6vw6wevnwqxrdu2ref9dk","balance":"20000000000000000stake"}
+{cosmos17fchlmvwqhtuudu2vnp7kten6nt3pa5m2zsqer 20000000000000000stake}
+relayer-1 : baton-7 : {"address":"cosmos17fchlmvwqhtuudu2vnp7kten6nt3pa5m2zsqer","balance":"20000000000000000stake"}
+{cosmos1yv42k4qjqgdgvd6rdmnygvxeturzsa00jpa6se 10000000000000000stake}
+relayer-4 : baton-7 : {"address":"cosmos1yv42k4qjqgdgvd6rdmnygvxeturzsa00jpa6se","balance":"10000000000000000stake"}
+{cosmos10e55gk4gxcm35s8x45rmyln8h2zxsu36q7r8vw 19999999998799549stake}
+relayer-2 : baton-7 : {"address":"cosmos10e55gk4gxcm35s8x45rmyln8h2zxsu36q7r8vw","balance":"19999999998799549stake"}
+{cosmos197sm46f2g6m7xaex7ma3hdq8c2rnphc7nsddgl 19999999998761879stake}
+relayer-3 : baton-7 : {"address":"cosmos197sm46f2g6m7xaex7ma3hdq8c2rnphc7nsddgl","balance":"19999999998761879stake"}
+{cosmos1gekj5rxj0xavxc2ygnr34gtcfdyd33slgve9rv 9999999997509258stake}
+relayer-1 : baton-8 : {"address":"cosmos1gekj5rxj0xavxc2ygnr34gtcfdyd33slgve9rv","balance":"9999999997509258stake"}
+{cosmos1th64323689v0pjnmcg6q8pcpu5h75cw779escw 10000000000000000stake}
+relayer-4 : baton-8 : {"address":"cosmos1th64323689v0pjnmcg6q8pcpu5h75cw779escw","balance":"10000000000000000stake"}
+{cosmos18u4xfu2aegf60q4w4tgdhus9clqlud9903jmuv 10000000000000000stake}
+relayer-2 : baton-8 : {"address":"cosmos18u4xfu2aegf60q4w4tgdhus9clqlud9903jmuv","balance":"10000000000000000stake"}
+{cosmos1lcnre6cjkg87crt9c5csz5npvktgewr8t7y3l6 9999999998793515stake}
+relayer-3 : baton-8 : {"address":"cosmos1lcnre6cjkg87crt9c5csz5npvktgewr8t7y3l6","balance":"9999999998793515stake"}
+{cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h 19999999997350554stake}
+relayer-1 : baton-9 : {"address":"cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h","balance":"19999999997350554stake"}
+{cosmos14juvhtdfnhl39zzvafudp6qlzsva4e0c5ea0hx 10000000000000000stake}
+relayer-4 : baton-9 : {"address":"cosmos14juvhtdfnhl39zzvafudp6qlzsva4e0c5ea0hx","balance":"10000000000000000stake"}
+{cosmos1jzg4rtkwjrz38t3ncuerczgrt6uzut5a2dl8kc 20000000000000000stake}
+relayer-2 : baton-9 : {"address":"cosmos1jzg4rtkwjrz38t3ncuerczgrt6uzut5a2dl8kc","balance":"20000000000000000stake"}
+{cosmos16gdac2ahuxj3g969tvvcqdmjwnh7x3kczaw55c 19999999999011226stake}
+relayer-1 : baton-10 : {"address":"cosmos16gdac2ahuxj3g969tvvcqdmjwnh7x3kczaw55c","balance":"19999999999011226stake"}
+{cosmos1tsprzqxrqur8c35yd6ckf4v5zj2adjrfp2v98p 20000000000000000stake}
+relayer-3 : baton-9 : {"address":"cosmos1tsprzqxrqur8c35yd6ckf4v5zj2adjrfp2v98p","balance":"20000000000000000stake"}
+{cosmos1huvrrjfr68t580lf2vpayaxpq7n6kgz23k2jgg 19999999998795230stake}
+relayer-4 : baton-10 : {"address":"cosmos1huvrrjfr68t580lf2vpayaxpq7n6kgz23k2jgg","balance":"19999999998795230stake"}
+{cosmos1nvxhymgqnc4pvahq75d0f3364tpnwmwj0ljegd 20000000000000000stake}
+relayer-2 : baton-10 : {"address":"cosmos1nvxhymgqnc4pvahq75d0f3364tpnwmwj0ljegd","balance":"20000000000000000stake"}
+{cosmos1shug8856yu6rf7sdeegxje5c5f29ay79ze3sxk 9999999998762255stake}
+relayer-3 : baton-10 : {"address":"cosmos1shug8856yu6rf7sdeegxje5c5f29ay79ze3sxk","balance":"9999999998762255stake"}
+Total stake: 599999999973171363
+TX Count for event receives on chain baton-9 is 0
+TX Count for event receives on chain baton-8 is 0
+TX Count for event receives on chain baton-2 is 0
+TX Count for event receives on chain baton-5 is 0
+TX Count for event acknowledgments on chain baton-4 is 0
+TX Count for event receives on chain baton-7 is 0
+TX Count for event sends on chain baton-6 is 0
+TX Count for event receives on chain baton-1 is 0
+TX Count for event sends on chain baton-10 is 0
+TX Count for event sends on chain baton-3 is 0
+TX Count for event acknowledgments on chain baton-8 is 0
+TX Count for event acknowledgments on chain baton-9 is 0
+TX Count for event acknowledgments on chain baton-7 is 0
+TX Count for event acknowledgments on chain baton-1 is 0
+TX Count for event acknowledgments on chain baton-2 is 0
+TX Count for event sends on chain baton-4 is 0
+TX Count for event acknowledgments on chain baton-5 is 0
+TX Count for event updates on chain baton-6 is 8
+TX Count for event sends on chain baton-8 is 0
+TX Count for event sends on chain baton-9 is 0
+TX Count for event updates on chain baton-3 is 11
+TX Count for event updates on chain baton-10 is 13
+TX Count for event sends on chain baton-2 is 0
+TX Count for event sends on chain baton-1 is 0
+TX Count for event sends on chain baton-5 is 0
+TX Count for event sends on chain baton-7 is 0
+TX Count for event updates on chain baton-4 is 4
+TX Count for event receives on chain baton-6 is 0
+TX Count for event receives on chain baton-3 is 0
+TX Count for event receives on chain baton-10 is 0
+TX Count for event updates on chain baton-9 is 7
+TX Count for event updates on chain baton-8 is 14
+TX Count for event acknowledgments on chain baton-6 is 0
+TX Count for event receives on chain baton-4 is 0
+TX Count for event updates on chain baton-2 is 8
+TX Count for event updates on chain baton-5 is 8
+TX Count for event updates on chain baton-1 is 9
+TX Count for event updates on chain baton-7 is 8
+TX Count for event acknowledgments on chain baton-3 is 0
+TX Count for event acknowledgments on chain baton-10 is 0
+Total TXs: Recv = 0, Send = 0, Ack = 0, Update = 90, Total = 90
+Searching path baton-8, baton-10
+Searching path baton-10, baton-3
+Searching path baton-3, baton-1
+New Path: baton-9:cl(07-tendermint-1):co(connection-0) -> baton-2:cl(07-tendermint-2):co(connection-1)
+2024-06-17T19:52:54.802927Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-9", "gas_used": 61387, "fees": "82947stake", "fee_payer": "cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h", "height": 928, "msg_types": ["/baton.router.MsgStoreLsa"], "tx_hash": "FB05674A69FA7C9748A1F001987DC19D1AE83123596A851821051128F75FC174"}
+&{928 FB05674A69FA7C9748A1F001987DC19D1AE83123596A851821051128F75FC174  0 12230A212F6261746F6E2E726F757465722E4D736753746F72654C7361526573706F6E7365 [{message map[action:/baton.router.MsgStoreLsa module:router sender:cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h]}]}
+2024-06-17T19:52:57.188158Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-2", "gas_used": 67800, "fees": "94431stake", "fee_payer": "cosmos1sw5pt4rjl9r9v4jcalrt6uz3mw720ner56p57f", "height": 964, "msg_types": ["/baton.router.MsgStoreLsa"], "tx_hash": "7D0810DE8D53EDC70B67A146D97AB804D5150BA2AE2902E9ABFA07F9A5294428"}
+&{964 7D0810DE8D53EDC70B67A146D97AB804D5150BA2AE2902E9ABFA07F9A5294428  0 12230A212F6261746F6E2E726F757465722E4D736753746F72654C7361526573706F6E7365 [{message map[action:/baton.router.MsgStoreLsa module:router sender:cosmos1sw5pt4rjl9r9v4jcalrt6uz3mw720ner56p57f]}]}
+Forward Hops: {link5 baton-8 07-tendermint-3 connection-0  [] 0}
+Forward Hops: {link5 baton-10 07-tendermint-2 connection-0  [] 0}
+Forward Hops: {link5 baton-3 07-tendermint-3 connection-0  [] 0}
+Forward Hops: {link5 baton-1 07-tendermint-3 connection-1  [] 0}
+CHAN PATH: [[{"chain_id": "baton-9", "client_id": "07-tendermint-1", "connection_id": "connection-0", "kv_proof_height": "8-914", "consensus_height": "8-914"}, {"chain_id": "baton-8", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "9-901", "consensus_height": "9-901"}] [{"chain_id": "baton-8", "client_id": "07-tendermint-3", "connection_id": "connection-0", "kv_proof_height": "10-923", "consensus_height": "10-923"}, {"chain_id": "baton-10", "client_id": "07-tendermint-3", "connection_id": "connection-1", "kv_proof_height": "8-899", "consensus_height": "8-899"}] [{"chain_id": "baton-10", "client_id": "07-tendermint-2", "connection_id": "connection-0", "kv_proof_height": "3-927", "consensus_height": "3-927"}, {"chain_id": "baton-3", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "10-913", "consensus_height": "10-913"}] [{"chain_id": "baton-3", "client_id": "07-tendermint-3", "connection_id": "connection-0", "kv_proof_height": "1-946", "consensus_height": "1-946"}, {"chain_id": "baton-1", "client_id": "07-tendermint-1", "connection_id": "connection-0", "kv_proof_height": "3-921", "consensus_height": "3-921"}] [{"chain_id": "baton-1", "client_id": "07-tendermint-3", "connection_id": "connection-1", "kv_proof_height": "2-91", "consensus_height": "2-91"}, {"chain_id": "baton-2", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "1-93", "consensus_height": "1-93"}]]
+2024-06-17T19:52:59.695673Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-8", "gas_used": 98342, "fees": "149394stake", "fee_payer": "cosmos1gekj5rxj0xavxc2ygnr34gtcfdyd33slgve9rv", "height": 927, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "26C295D44164920D8D9394977B2982FC97FFF29396E8C8DE2C52490151047C5D"}
+Updated client on baton-8 tracking baton-9 to height 9-929
+2024-06-17T19:53:02.559304Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-10", "gas_used": 98405, "fees": "149448stake", "fee_payer": "cosmos16gdac2ahuxj3g969tvvcqdmjwnh7x3kczaw55c", "height": 941, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "E02202B5B4395E6C4EB40083999B9D1A3D013300A08600E25D90984A2F4814F5"}
+Updated client on baton-10 tracking baton-8 to height 8-928
+2024-06-17T19:53:06.214326Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-3", "gas_used": 98559, "fees": "149725stake", "fee_payer": "cosmos1kusx3763wdyz8f42wqehfunjrvjk8558th8lsz", "height": 950, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "98FE3D207B3C32ED35D15C2B43B85EEE9E5186EB0FBD1717D16CD85EE48DDEEF"}
+Updated client on baton-3 tracking baton-10 to height 10-942
+2024-06-17T19:53:10.230569Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-1", "gas_used": 98332, "fees": "149376stake", "fee_payer": "cosmos1a2c4qrfz7nfqmpalsj54axpknwq23d3cs30gd3", "height": 975, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "1347A5234D69A718F9C769155F35E8D17386A466F4AC85A98C93FA9FE2948647"}
+Updated client on baton-1 tracking baton-3 to height 3-951
+2024-06-17T19:53:14.574063Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-2", "gas_used": 97510, "fees": "147837stake", "fee_payer": "cosmos1sw5pt4rjl9r9v4jcalrt6uz3mw720ner56p57f", "height": 975, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "C8AB99466AB9A1A6135C2277A59DE43C286F16E508AE1E5FC75493479231A51E"}
+Updated client on baton-2 tracking baton-1 to height 1-976
+Generating proof for chain baton-8 and connection connection-1
+Generating proof for chain baton-10 and connection connection-1
+Generating proof for chain baton-3 and connection connection-1
+Generating proof for chain baton-1 and connection connection-0
+2024-06-17T19:53:17.780162Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-2", "gas_used": 144843, "fees": "233037stake", "fee_payer": "cosmos1sw5pt4rjl9r9v4jcalrt6uz3mw720ner56p57f", "height": 977, "msg_types": ["/baton.router.MsgAcceptLsa"], "tx_hash": "A0E318F149AFFB5C21AA2EBB6DE6359AF8337D9DF70E377E1C6A643393978580"}
+&{977 A0E318F149AFFB5C21AA2EBB6DE6359AF8337D9DF70E377E1C6A643393978580  0 12240A222F6261746F6E2E726F757465722E4D73674163636570744C7361526573706F6E7365 [{message map[action:/baton.router.MsgAcceptLsa module:router sender:cosmos1sw5pt4rjl9r9v4jcalrt6uz3mw720ner56p57f]}]}
+CHAN PATH: [[{"chain_id": "baton-2", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "1-976", "consensus_height": "1-976"}, {"chain_id": "baton-1", "client_id": "07-tendermint-3", "connection_id": "connection-1", "kv_proof_height": "2-91", "consensus_height": "2-91"}] [{"chain_id": "baton-1", "client_id": "07-tendermint-1", "connection_id": "connection-0", "kv_proof_height": "3-951", "consensus_height": "3-951"}, {"chain_id": "baton-3", "client_id": "07-tendermint-3", "connection_id": "connection-0", "kv_proof_height": "1-946", "consensus_height": "1-946"}] [{"chain_id": "baton-3", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "10-942", "consensus_height": "10-942"}, {"chain_id": "baton-10", "client_id": "07-tendermint-2", "connection_id": "connection-0", "kv_proof_height": "3-927", "consensus_height": "3-927"}] [{"chain_id": "baton-10", "client_id": "07-tendermint-3", "connection_id": "connection-1", "kv_proof_height": "8-928", "consensus_height": "8-928"}, {"chain_id": "baton-8", "client_id": "07-tendermint-3", "connection_id": "connection-0", "kv_proof_height": "10-923", "consensus_height": "10-923"}] [{"chain_id": "baton-8", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "9-929", "consensus_height": "9-929"}, {"chain_id": "baton-9", "client_id": "07-tendermint-1", "connection_id": "connection-0", "kv_proof_height": "8-914", "consensus_height": "8-914"}]]
+2024-06-17T19:53:19.961037Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-1", "gas_used": 97447, "fees": "147783stake", "fee_payer": "cosmos1a2c4qrfz7nfqmpalsj54axpknwq23d3cs30gd3", "height": 981, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "ED432799793CDFC143C230B270D98F8E5D6AF717314D490C59C6D99FF26A7CE3"}
+Updated client on baton-1 tracking baton-2 to height 2-977
+2024-06-17T19:53:24.016052Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-3", "gas_used": 96705, "fees": "146388stake", "fee_payer": "cosmos1kusx3763wdyz8f42wqehfunjrvjk8558th8lsz", "height": 961, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "F6C6B01076B6925D45003282247F885C5458189A576F4B4034C988BE3C904ED7"}
+Updated client on baton-3 tracking baton-1 to height 1-982
+2024-06-17T19:53:28.251124Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-10", "gas_used": 98365, "fees": "149376stake", "fee_payer": "cosmos16gdac2ahuxj3g969tvvcqdmjwnh7x3kczaw55c", "height": 957, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "FAD9E92C10D70DF9136FC7DFCA3C4DA4ECC892F3BD3C9D3E72A5A154E5956D16"}
+Updated client on baton-10 tracking baton-3 to height 3-962
+2024-06-17T19:53:31.852008Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-8", "gas_used": 98526, "fees": "149725stake", "fee_payer": "cosmos1gekj5rxj0xavxc2ygnr34gtcfdyd33slgve9rv", "height": 947, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "90D28514D422D67EA5DECD0861E47953F05917B7F99FF93F7DFEE09F24299F60"}
+Updated client on baton-8 tracking baton-10 to height 10-958
+2024-06-17T19:53:34.818146Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-9", "gas_used": 98366, "fees": "149378stake", "fee_payer": "cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h", "height": 953, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "40DC4F83649AD7D3A0A96E5CAFF103314EE4C860D524892D030F6E33DB2E350C"}
+Updated client on baton-9 tracking baton-8 to height 8-948
+Generating proof for chain baton-1 and connection connection-1
+Generating proof for chain baton-3 and connection connection-0
+Generating proof for chain baton-10 and connection connection-0
+Generating proof for chain baton-8 and connection connection-0
+2024-06-17T19:53:38.011847Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-9", "gas_used": 145724, "fees": "234622stake", "fee_payer": "cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h", "height": 955, "msg_types": ["/baton.router.MsgAcceptLsa"], "tx_hash": "9DBE00545293D78A91FA365105736954DD11A70AEA27A68EAE885AE7EBFFA5F9"}
+&{955 9DBE00545293D78A91FA365105736954DD11A70AEA27A68EAE885AE7EBFFA5F9  0 12240A222F6261746F6E2E726F757465722E4D73674163636570744C7361526573706F6E7365 [{message map[action:/baton.router.MsgAcceptLsa module:router sender:cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h]}]}
+{cosmos1a2c4qrfz7nfqmpalsj54axpknwq23d3cs30gd3 9999999998056177stake}
+relayer-1 : baton-1 : {"address":"cosmos1a2c4qrfz7nfqmpalsj54axpknwq23d3cs30gd3","balance":"9999999998056177stake"}
+{cosmos13uvzp840x7c322tvah52xqm6k2p32d2ra49l20 9999999998763845stake}
+relayer-2 : baton-1 : {"address":"cosmos13uvzp840x7c322tvah52xqm6k2p32d2ra49l20","balance":"9999999998763845stake"}
+{cosmos178cy6fy32pewz8kxqch7nqrt05ghgsupjhk0l5 10000000000000000stake}
+relayer-4 : baton-1 : {"address":"cosmos178cy6fy32pewz8kxqch7nqrt05ghgsupjhk0l5","balance":"10000000000000000stake"}
+{cosmos14pa042yp59uzdfazf50a3lts8s6x44ptp0kd5m 10000000000000000stake}
+relayer-3 : baton-1 : {"address":"cosmos14pa042yp59uzdfazf50a3lts8s6x44ptp0kd5m","balance":"10000000000000000stake"}
+{cosmos1sw5pt4rjl9r9v4jcalrt6uz3mw720ner56p57f 19999999998287197stake}
+relayer-1 : baton-2 : {"address":"cosmos1sw5pt4rjl9r9v4jcalrt6uz3mw720ner56p57f","balance":"19999999998287197stake"}
+{cosmos132592kd49ghyu4u46cnsvw4fkfxk5hj7nf06vu 9999999998793814stake}
+relayer-4 : baton-2 : {"address":"cosmos132592kd49ghyu4u46cnsvw4fkfxk5hj7nf06vu","balance":"9999999998793814stake"}
+{cosmos19y0jplu0xcrzhfxuejl0dux2qhq99leed3s3g2 10000000000000000stake}
+relayer-2 : baton-2 : {"address":"cosmos19y0jplu0xcrzhfxuejl0dux2qhq99leed3s3g2","balance":"10000000000000000stake"}
+{cosmos1pkryk3l36vr0625h9nfdje93x24q3ye4xm093m 20000000000000000stake}
+relayer-3 : baton-2 : {"address":"cosmos1pkryk3l36vr0625h9nfdje93x24q3ye4xm093m","balance":"20000000000000000stake"}
+{cosmos1kusx3763wdyz8f42wqehfunjrvjk8558th8lsz 19999999998979556stake}
+relayer-1 : baton-3 : {"address":"cosmos1kusx3763wdyz8f42wqehfunjrvjk8558th8lsz","balance":"19999999998979556stake"}
+{cosmos10yn76gxry6gaz9y2h2zwg4yyd0n9gh2pedlcgw 9999999998760670stake}
+relayer-4 : baton-3 : {"address":"cosmos10yn76gxry6gaz9y2h2zwg4yyd0n9gh2pedlcgw","balance":"9999999998760670stake"}
+{cosmos1wmre2zpmgexfmez90904rphafhpfrss4g8vhmx 9999999998799278stake}
+relayer-2 : baton-3 : {"address":"cosmos1wmre2zpmgexfmez90904rphafhpfrss4g8vhmx","balance":"9999999998799278stake"}
+{cosmos1lg7xqj0e9886re2jlv78pl9l86h58y8xlzjj06 20000000000000000stake}
+relayer-3 : baton-3 : {"address":"cosmos1lg7xqj0e9886re2jlv78pl9l86h58y8xlzjj06","balance":"20000000000000000stake"}
+{cosmos1eg05ctg5alawzw8y3gveaexw6eek3cjx8v04yy 19999999998762668stake}
+relayer-1 : baton-4 : {"address":"cosmos1eg05ctg5alawzw8y3gveaexw6eek3cjx8v04yy","balance":"19999999998762668stake"}
+{cosmos1trdjtep3dx098caznmm5x3ujtmh5sgup86c48w 10000000000000000stake}
+relayer-4 : baton-4 : {"address":"cosmos1trdjtep3dx098caznmm5x3ujtmh5sgup86c48w","balance":"10000000000000000stake"}
+{cosmos1x8hp8rl64j3ffvn42ychwxaexttd6ecj6rp3qg 20000000000000000stake}
+relayer-2 : baton-4 : {"address":"cosmos1x8hp8rl64j3ffvn42ychwxaexttd6ecj6rp3qg","balance":"20000000000000000stake"}
+{cosmos1q7lfwlm0z0yan65f304pzlnyd5xtllh3d0ygl2 20000000000000000stake}
+relayer-3 : baton-4 : {"address":"cosmos1q7lfwlm0z0yan65f304pzlnyd5xtllh3d0ygl2","balance":"20000000000000000stake"}
+{cosmos1yt5lrwnvztads9ldpae50lf0me5ajzdj27k4h3 20000000000000000stake}
+relayer-1 : baton-5 : {"address":"cosmos1yt5lrwnvztads9ldpae50lf0me5ajzdj27k4h3","balance":"20000000000000000stake"}
+{cosmos1y7le8xpjza3qtvv48vu8pvfljpsmqdwzn3frtc 19999999998761294stake}
+relayer-4 : baton-5 : {"address":"cosmos1y7le8xpjza3qtvv48vu8pvfljpsmqdwzn3frtc","balance":"19999999998761294stake"}
+{cosmos10t2dd7nave58nd3z2p4amvypywcxmurfh6vv6c 10000000000000000stake}
+relayer-2 : baton-5 : {"address":"cosmos10t2dd7nave58nd3z2p4amvypywcxmurfh6vv6c","balance":"10000000000000000stake"}
+{cosmos1hyl70rml0yhjph56k002eymvn3xakmpd62m6gc 9999999998795030stake}
+relayer-3 : baton-5 : {"address":"cosmos1hyl70rml0yhjph56k002eymvn3xakmpd62m6gc","balance":"9999999998795030stake"}
+{cosmos1a63mpu5y8dp2ve46hkg2uqg5vglg7f07arqtgt 19999999998796381stake}
+relayer-1 : baton-6 : {"address":"cosmos1a63mpu5y8dp2ve46hkg2uqg5vglg7f07arqtgt","balance":"19999999998796381stake"}
+{cosmos1p0h0qwazy40th7h8rkues3l39syzq0x0e5fqcu 10000000000000000stake}
+relayer-4 : baton-6 : {"address":"cosmos1p0h0qwazy40th7h8rkues3l39syzq0x0e5fqcu","balance":"10000000000000000stake"}
+{cosmos1jn48wftfmhsrfhn6340gfzk5u8ye9xvj00va74 9999999998763410stake}
+relayer-2 : baton-6 : {"address":"cosmos1jn48wftfmhsrfhn6340gfzk5u8ye9xvj00va74","balance":"9999999998763410stake"}
+{cosmos1ee79ctssx55lslcps6vw6wevnwqxrdu2ref9dk 20000000000000000stake}
+relayer-3 : baton-6 : {"address":"cosmos1ee79ctssx55lslcps6vw6wevnwqxrdu2ref9dk","balance":"20000000000000000stake"}
+{cosmos17fchlmvwqhtuudu2vnp7kten6nt3pa5m2zsqer 20000000000000000stake}
+relayer-1 : baton-7 : {"address":"cosmos17fchlmvwqhtuudu2vnp7kten6nt3pa5m2zsqer","balance":"20000000000000000stake"}
+{cosmos1yv42k4qjqgdgvd6rdmnygvxeturzsa00jpa6se 10000000000000000stake}
+relayer-4 : baton-7 : {"address":"cosmos1yv42k4qjqgdgvd6rdmnygvxeturzsa00jpa6se","balance":"10000000000000000stake"}
+{cosmos10e55gk4gxcm35s8x45rmyln8h2zxsu36q7r8vw 19999999998799549stake}
+relayer-2 : baton-7 : {"address":"cosmos10e55gk4gxcm35s8x45rmyln8h2zxsu36q7r8vw","balance":"19999999998799549stake"}
+{cosmos197sm46f2g6m7xaex7ma3hdq8c2rnphc7nsddgl 19999999998761879stake}
+relayer-3 : baton-7 : {"address":"cosmos197sm46f2g6m7xaex7ma3hdq8c2rnphc7nsddgl","balance":"19999999998761879stake"}
+{cosmos1gekj5rxj0xavxc2ygnr34gtcfdyd33slgve9rv 9999999997210139stake}
+relayer-1 : baton-8 : {"address":"cosmos1gekj5rxj0xavxc2ygnr34gtcfdyd33slgve9rv","balance":"9999999997210139stake"}
+{cosmos18u4xfu2aegf60q4w4tgdhus9clqlud9903jmuv 10000000000000000stake}
+relayer-2 : baton-8 : {"address":"cosmos18u4xfu2aegf60q4w4tgdhus9clqlud9903jmuv","balance":"10000000000000000stake"}
+{cosmos1th64323689v0pjnmcg6q8pcpu5h75cw779escw 10000000000000000stake}
+relayer-4 : baton-8 : {"address":"cosmos1th64323689v0pjnmcg6q8pcpu5h75cw779escw","balance":"10000000000000000stake"}
+{cosmos1lcnre6cjkg87crt9c5csz5npvktgewr8t7y3l6 9999999998793515stake}
+relayer-3 : baton-8 : {"address":"cosmos1lcnre6cjkg87crt9c5csz5npvktgewr8t7y3l6","balance":"9999999998793515stake"}
+{cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h 19999999996883607stake}
+relayer-1 : baton-9 : {"address":"cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h","balance":"19999999996883607stake"}
+{cosmos14juvhtdfnhl39zzvafudp6qlzsva4e0c5ea0hx 10000000000000000stake}
+relayer-4 : baton-9 : {"address":"cosmos14juvhtdfnhl39zzvafudp6qlzsva4e0c5ea0hx","balance":"10000000000000000stake"}
+{cosmos1jzg4rtkwjrz38t3ncuerczgrt6uzut5a2dl8kc 20000000000000000stake}
+relayer-2 : baton-9 : {"address":"cosmos1jzg4rtkwjrz38t3ncuerczgrt6uzut5a2dl8kc","balance":"20000000000000000stake"}
+{cosmos1tsprzqxrqur8c35yd6ckf4v5zj2adjrfp2v98p 20000000000000000stake}
+relayer-3 : baton-9 : {"address":"cosmos1tsprzqxrqur8c35yd6ckf4v5zj2adjrfp2v98p","balance":"20000000000000000stake"}
+{cosmos16gdac2ahuxj3g969tvvcqdmjwnh7x3kczaw55c 19999999998712402stake}
+relayer-1 : baton-10 : {"address":"cosmos16gdac2ahuxj3g969tvvcqdmjwnh7x3kczaw55c","balance":"19999999998712402stake"}
+{cosmos1huvrrjfr68t580lf2vpayaxpq7n6kgz23k2jgg 19999999998795230stake}
+relayer-4 : baton-10 : {"address":"cosmos1huvrrjfr68t580lf2vpayaxpq7n6kgz23k2jgg","balance":"19999999998795230stake"}
+{cosmos1nvxhymgqnc4pvahq75d0f3364tpnwmwj0ljegd 20000000000000000stake}
+relayer-2 : baton-10 : {"address":"cosmos1nvxhymgqnc4pvahq75d0f3364tpnwmwj0ljegd","balance":"20000000000000000stake"}
+{cosmos1shug8856yu6rf7sdeegxje5c5f29ay79ze3sxk 9999999998762255stake}
+relayer-3 : baton-10 : {"address":"cosmos1shug8856yu6rf7sdeegxje5c5f29ay79ze3sxk","balance":"9999999998762255stake"}
+Total stake: 599999999971037896
+TX Count for event receives on chain baton-9 is 0
+TX Count for event sends on chain baton-8 is 0
+TX Count for event receives on chain baton-4 is 0
+TX Count for event receives on chain baton-5 is 0
+TX Count for event receives on chain baton-6 is 0
+TX Count for event receives on chain baton-10 is 0
+TX Count for event receives on chain baton-3 is 0
+TX Count for event receives on chain baton-7 is 0
+TX Count for event sends on chain baton-1 is 0
+TX Count for event receives on chain baton-2 is 0
+TX Count for event acknowledgments on chain baton-9 is 0
+TX Count for event acknowledgments on chain baton-7 is 0
+TX Count for event acknowledgments on chain baton-6 is 0
+TX Count for event acknowledgments on chain baton-4 is 0
+TX Count for event acknowledgments on chain baton-5 is 0
+TX Count for event acknowledgments on chain baton-2 is 0
+TX Count for event acknowledgments on chain baton-3 is 0
+TX Count for event acknowledgments on chain baton-10 is 0
+TX Count for event updates on chain baton-8 is 16
+TX Count for event updates on chain baton-1 is 11
+TX Count for event sends on chain baton-9 is 0
+TX Count for event sends on chain baton-7 is 0
+TX Count for event sends on chain baton-4 is 0
+TX Count for event sends on chain baton-6 is 0
+TX Count for event sends on chain baton-5 is 0
+TX Count for event sends on chain baton-2 is 0
+TX Count for event sends on chain baton-10 is 0
+TX Count for event sends on chain baton-3 is 0
+TX Count for event receives on chain baton-8 is 0
+TX Count for event receives on chain baton-1 is 0
+TX Count for event updates on chain baton-9 is 8
+TX Count for event updates on chain baton-4 is 4
+TX Count for event acknowledgments on chain baton-8 is 0
+TX Count for event updates on chain baton-5 is 8
+TX Count for event updates on chain baton-2 is 9
+TX Count for event updates on chain baton-7 is 8
+TX Count for event updates on chain baton-6 is 8
+TX Count for event acknowledgments on chain baton-1 is 0
+TX Count for event updates on chain baton-3 is 13
+TX Count for event updates on chain baton-10 is 15
+Total TXs: Recv = 0, Send = 0, Ack = 0, Update = 100, Total = 100
+Searching path baton-8, baton-10
+Searching path baton-10, baton-3
+Searching path baton-3, baton-1
+Searching path baton-1, baton-2
+New Path: baton-9:cl(07-tendermint-1):co(connection-0) -> baton-5:cl(07-tendermint-2):co(connection-1)
+&{962 F645E87AAC6256CE000A0E5E04780E69BD6F057ABBF2DB4CCD914E24A0324078  0 12230A212F6261746F6E2E726F757465722E4D736753746F72654C7361526573706F6E7365 [{message map[action:/baton.router.MsgStoreLsa module:router sender:cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h]}]}
+2024-06-17T19:53:49.312240Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-9", "gas_used": 61414, "fees": "82996stake", "fee_payer": "cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h", "height": 962, "msg_types": ["/baton.router.MsgStoreLsa"], "tx_hash": "F645E87AAC6256CE000A0E5E04780E69BD6F057ABBF2DB4CCD914E24A0324078"}
+&{1002 13909A7497727BF17F946CE9293BE7C2FDD53AF4058884BEF939E2C00CBD6013  0 12230A212F6261746F6E2E726F757465722E4D736753746F72654C7361526573706F6E7365 [{message map[action:/baton.router.MsgStoreLsa module:router sender:cosmos1yt5lrwnvztads9ldpae50lf0me5ajzdj27k4h3]}]}
+2024-06-17T19:53:51.809081Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-5", "gas_used": 78549, "fees": "113707stake", "fee_payer": "cosmos1yt5lrwnvztads9ldpae50lf0me5ajzdj27k4h3", "height": 1002, "msg_types": ["/baton.router.MsgStoreLsa"], "tx_hash": "13909A7497727BF17F946CE9293BE7C2FDD53AF4058884BEF939E2C00CBD6013"}
+Forward Hops: {link6 baton-8 07-tendermint-3 connection-0  [] 0}
+Forward Hops: {link6 baton-10 07-tendermint-2 connection-0  [] 0}
+Forward Hops: {link6 baton-3 07-tendermint-3 connection-0  [] 0}
+Forward Hops: {link6 baton-1 07-tendermint-3 connection-1  [] 0}
+Forward Hops: {link6 baton-2 07-tendermint-3 connection-0  [] 0}
+CHAN PATH: [[{"chain_id": "baton-9", "client_id": "07-tendermint-1", "connection_id": "connection-0", "kv_proof_height": "8-948", "consensus_height": "8-948"}, {"chain_id": "baton-8", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "9-929", "consensus_height": "9-929"}] [{"chain_id": "baton-8", "client_id": "07-tendermint-3", "connection_id": "connection-0", "kv_proof_height": "10-958", "consensus_height": "10-958"}, {"chain_id": "baton-10", "client_id": "07-tendermint-3", "connection_id": "connection-1", "kv_proof_height": "8-928", "consensus_height": "8-928"}] [{"chain_id": "baton-10", "client_id": "07-tendermint-2", "connection_id": "connection-0", "kv_proof_height": "3-962", "consensus_height": "3-962"}, {"chain_id": "baton-3", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "10-942", "consensus_height": "10-942"}] [{"chain_id": "baton-3", "client_id": "07-tendermint-3", "connection_id": "connection-0", "kv_proof_height": "1-982", "consensus_height": "1-982"}, {"chain_id": "baton-1", "client_id": "07-tendermint-1", "connection_id": "connection-0", "kv_proof_height": "3-951", "consensus_height": "3-951"}] [{"chain_id": "baton-1", "client_id": "07-tendermint-3", "connection_id": "connection-1", "kv_proof_height": "2-977", "consensus_height": "2-977"}, {"chain_id": "baton-2", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "1-976", "consensus_height": "1-976"}] [{"chain_id": "baton-2", "client_id": "07-tendermint-3", "connection_id": "connection-0", "kv_proof_height": "5-96", "consensus_height": "5-96"}, {"chain_id": "baton-5", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "2-97", "consensus_height": "2-97"}]]
+2024-06-17T19:53:54.325061Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-8", "gas_used": 98332, "fees": "149376stake", "fee_payer": "cosmos1gekj5rxj0xavxc2ygnr34gtcfdyd33slgve9rv", "height": 961, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "D6023E5BF96AC300B5FF9BDF8CC030229889A3518139F5FA31F5F01DE36027EC"}
+Updated client on baton-8 tracking baton-9 to height 9-963
+2024-06-17T19:53:58.574855Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-10", "gas_used": 98395, "fees": "149430stake", "fee_payer": "cosmos16gdac2ahuxj3g969tvvcqdmjwnh7x3kczaw55c", "height": 976, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "85F30E0B2A41ECE2E1274004EB78034DFCDE6DC4246B5A902B721E9A68D917D6"}
+Updated client on baton-10 tracking baton-8 to height 8-962
+2024-06-17T19:54:01.634963Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-3", "gas_used": 98549, "fees": "149707stake", "fee_payer": "cosmos1kusx3763wdyz8f42wqehfunjrvjk8558th8lsz", "height": 985, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "A84B31FE9B6DE5D3577799639C66BADC123FD08FFE553192561BFFD6AA3C2E32"}
+Updated client on baton-3 tracking baton-10 to height 10-977
+2024-06-17T19:54:04.620334Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-1", "gas_used": 98372, "fees": "149448stake", "fee_payer": "cosmos1a2c4qrfz7nfqmpalsj54axpknwq23d3cs30gd3", "height": 1010, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "4D2341B2C00CA33B29FD2BB07DCEE705690106E2B79F3E1BD25485A5C8F4EFC4"}
+Updated client on baton-1 tracking baton-3 to height 3-986
+2024-06-17T19:54:08.626427Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-2", "gas_used": 96901, "fees": "146741stake", "fee_payer": "cosmos1sw5pt4rjl9r9v4jcalrt6uz3mw720ner56p57f", "height": 1010, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "EF491622E72AA1A30EE3AB7FC400CE07AF47A5B7679CF35C93E95BB73526613C"}
+Updated client on baton-2 tracking baton-1 to height 1-1011
+2024-06-17T19:54:11.386261Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-5", "gas_used": 97666, "fees": "148118stake", "fee_payer": "cosmos1yt5lrwnvztads9ldpae50lf0me5ajzdj27k4h3", "height": 1015, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "92B2CF87040A571FF2D09B6C831DF7BD9E1694A51815E933DCD7888F5FB3ADEE"}
+Updated client on baton-5 tracking baton-2 to height 2-1011
+Generating proof for chain baton-8 and connection connection-1
+Generating proof for chain baton-10 and connection connection-1
+Generating proof for chain baton-3 and connection connection-1
+Generating proof for chain baton-1 and connection connection-0
+Generating proof for chain baton-2 and connection connection-1
+&{1017 60F21CB81DAE3A7CA9C7E86F61C741A05CC9D9BE5E9CDD718C9E8B53588AF341  0 12240A222F6261746F6E2E726F757465722E4D73674163636570744C7361526573706F6E7365 [{message map[action:/baton.router.MsgAcceptLsa module:router sender:cosmos1yt5lrwnvztads9ldpae50lf0me5ajzdj27k4h3]}]}
+2024-06-17T19:54:14.322061Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-5", "gas_used": 163846, "fees": "267242stake", "fee_payer": "cosmos1yt5lrwnvztads9ldpae50lf0me5ajzdj27k4h3", "height": 1017, "msg_types": ["/baton.router.MsgAcceptLsa"], "tx_hash": "60F21CB81DAE3A7CA9C7E86F61C741A05CC9D9BE5E9CDD718C9E8B53588AF341"}
+CHAN PATH: [[{"chain_id": "baton-5", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "2-1011", "consensus_height": "2-1011"}, {"chain_id": "baton-2", "client_id": "07-tendermint-3", "connection_id": "connection-0", "kv_proof_height": "5-96", "consensus_height": "5-96"}] [{"chain_id": "baton-2", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "1-1011", "consensus_height": "1-1011"}, {"chain_id": "baton-1", "client_id": "07-tendermint-3", "connection_id": "connection-1", "kv_proof_height": "2-977", "consensus_height": "2-977"}] [{"chain_id": "baton-1", "client_id": "07-tendermint-1", "connection_id": "connection-0", "kv_proof_height": "3-986", "consensus_height": "3-986"}, {"chain_id": "baton-3", "client_id": "07-tendermint-3", "connection_id": "connection-0", "kv_proof_height": "1-982", "consensus_height": "1-982"}] [{"chain_id": "baton-3", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "10-977", "consensus_height": "10-977"}, {"chain_id": "baton-10", "client_id": "07-tendermint-2", "connection_id": "connection-0", "kv_proof_height": "3-962", "consensus_height": "3-962"}] [{"chain_id": "baton-10", "client_id": "07-tendermint-3", "connection_id": "connection-1", "kv_proof_height": "8-962", "consensus_height": "8-962"}, {"chain_id": "baton-8", "client_id": "07-tendermint-3", "connection_id": "connection-0", "kv_proof_height": "10-958", "consensus_height": "10-958"}] [{"chain_id": "baton-8", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "9-963", "consensus_height": "9-963"}, {"chain_id": "baton-9", "client_id": "07-tendermint-1", "connection_id": "connection-0", "kv_proof_height": "8-948", "consensus_height": "8-948"}]]
+2024-06-17T19:54:15.819357Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-2", "gas_used": 98536, "fees": "149684stake", "fee_payer": "cosmos1sw5pt4rjl9r9v4jcalrt6uz3mw720ner56p57f", "height": 1015, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "D8CF775FE40D8FFD62D5A10A687C1FB538BFAF68861AA678C39B044F41E14FE1"}
+Updated client on baton-2 tracking baton-5 to height 5-1017
+2024-06-17T19:54:20.009582Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-1", "gas_used": 96819, "fees": "146653stake", "fee_payer": "cosmos1a2c4qrfz7nfqmpalsj54axpknwq23d3cs30gd3", "height": 1020, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "E361943A4B6B8A1AF9F65513A98A7CBD60E16C7B35CC731F365BA55ACF730DA6"}
+Updated client on baton-1 tracking baton-2 to height 2-1016
+2024-06-17T19:54:22.855286Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-3", "gas_used": 96862, "fees": "146671stake", "fee_payer": "cosmos1kusx3763wdyz8f42wqehfunjrvjk8558th8lsz", "height": 999, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "EC5D7CDAB28FFC57DF1A3A834E2B3913E74755530D85AD1520EC9EF14C116AF7"}
+Updated client on baton-3 tracking baton-1 to height 1-1021
+2024-06-17T19:54:26.771147Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-10", "gas_used": 98482, "fees": "149587stake", "fee_payer": "cosmos16gdac2ahuxj3g969tvvcqdmjwnh7x3kczaw55c", "height": 994, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "D478178ADC6C23B1ABB16CD95B84C67F77D5D218676C364C1D366B339A4CC769"}
+Updated client on baton-10 tracking baton-3 to height 3-1000
+2024-06-17T19:54:30.753751Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-8", "gas_used": 98486, "fees": "149653stake", "fee_payer": "cosmos1gekj5rxj0xavxc2ygnr34gtcfdyd33slgve9rv", "height": 983, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "2D64AF1BE3827504E53C38C1B09FD5BF7F43BD7ED659AD264A45ECDB8BA6FAB7"}
+Updated client on baton-8 tracking baton-10 to height 10-995
+2024-06-17T19:54:34.831931Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-9", "gas_used": 98375, "fees": "149394stake", "fee_payer": "cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h", "height": 990, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "993D5D03541AF3BA52F080ADDB7A33B4B8F8A79C6F2E9D9EC9624780B78810F1"}
+Updated client on baton-9 tracking baton-8 to height 8-984
+Generating proof for chain baton-2 and connection connection-0
+Generating proof for chain baton-1 and connection connection-1
+Generating proof for chain baton-3 and connection connection-0
+Generating proof for chain baton-10 and connection connection-0
+Generating proof for chain baton-8 and connection connection-0
+2024-06-17T19:54:37.861148Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-9", "gas_used": 166051, "fees": "271211stake", "fee_payer": "cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h", "height": 992, "msg_types": ["/baton.router.MsgAcceptLsa"], "tx_hash": "C8A302228E21673DCEF35E0AC38FE3CD72F8F8D1BB7B1E45B8C697B36A9B4CAF"}
+&{992 C8A302228E21673DCEF35E0AC38FE3CD72F8F8D1BB7B1E45B8C697B36A9B4CAF  0 12240A222F6261746F6E2E726F757465722E4D73674163636570744C7361526573706F6E7365 [{message map[action:/baton.router.MsgAcceptLsa module:router sender:cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h]}]}
+{cosmos1a2c4qrfz7nfqmpalsj54axpknwq23d3cs30gd3 9999999997760076stake}
+relayer-1 : baton-1 : {"address":"cosmos1a2c4qrfz7nfqmpalsj54axpknwq23d3cs30gd3","balance":"9999999997760076stake"}
+{cosmos178cy6fy32pewz8kxqch7nqrt05ghgsupjhk0l5 10000000000000000stake}
+relayer-4 : baton-1 : {"address":"cosmos178cy6fy32pewz8kxqch7nqrt05ghgsupjhk0l5","balance":"10000000000000000stake"}
+{cosmos14pa042yp59uzdfazf50a3lts8s6x44ptp0kd5m 10000000000000000stake}
+relayer-3 : baton-1 : {"address":"cosmos14pa042yp59uzdfazf50a3lts8s6x44ptp0kd5m","balance":"10000000000000000stake"}
+{cosmos13uvzp840x7c322tvah52xqm6k2p32d2ra49l20 9999999998763845stake}
+relayer-2 : baton-1 : {"address":"cosmos13uvzp840x7c322tvah52xqm6k2p32d2ra49l20","balance":"9999999998763845stake"}
+{cosmos1sw5pt4rjl9r9v4jcalrt6uz3mw720ner56p57f 19999999997990772stake}
+relayer-1 : baton-2 : {"address":"cosmos1sw5pt4rjl9r9v4jcalrt6uz3mw720ner56p57f","balance":"19999999997990772stake"}
+{cosmos132592kd49ghyu4u46cnsvw4fkfxk5hj7nf06vu 9999999998793814stake}
+relayer-4 : baton-2 : {"address":"cosmos132592kd49ghyu4u46cnsvw4fkfxk5hj7nf06vu","balance":"9999999998793814stake"}
+{cosmos1pkryk3l36vr0625h9nfdje93x24q3ye4xm093m 20000000000000000stake}
+relayer-3 : baton-2 : {"address":"cosmos1pkryk3l36vr0625h9nfdje93x24q3ye4xm093m","balance":"20000000000000000stake"}
+{cosmos19y0jplu0xcrzhfxuejl0dux2qhq99leed3s3g2 10000000000000000stake}
+relayer-2 : baton-2 : {"address":"cosmos19y0jplu0xcrzhfxuejl0dux2qhq99leed3s3g2","balance":"10000000000000000stake"}
+{cosmos1kusx3763wdyz8f42wqehfunjrvjk8558th8lsz 19999999998683178stake}
+relayer-1 : baton-3 : {"address":"cosmos1kusx3763wdyz8f42wqehfunjrvjk8558th8lsz","balance":"19999999998683178stake"}
+{cosmos10yn76gxry6gaz9y2h2zwg4yyd0n9gh2pedlcgw 9999999998760670stake}
+relayer-4 : baton-3 : {"address":"cosmos10yn76gxry6gaz9y2h2zwg4yyd0n9gh2pedlcgw","balance":"9999999998760670stake"}
+{cosmos1lg7xqj0e9886re2jlv78pl9l86h58y8xlzjj06 20000000000000000stake}
+relayer-3 : baton-3 : {"address":"cosmos1lg7xqj0e9886re2jlv78pl9l86h58y8xlzjj06","balance":"20000000000000000stake"}
+{cosmos1wmre2zpmgexfmez90904rphafhpfrss4g8vhmx 9999999998799278stake}
+relayer-2 : baton-3 : {"address":"cosmos1wmre2zpmgexfmez90904rphafhpfrss4g8vhmx","balance":"9999999998799278stake"}
+{cosmos1eg05ctg5alawzw8y3gveaexw6eek3cjx8v04yy 19999999998762668stake}
+relayer-1 : baton-4 : {"address":"cosmos1eg05ctg5alawzw8y3gveaexw6eek3cjx8v04yy","balance":"19999999998762668stake"}
+{cosmos1trdjtep3dx098caznmm5x3ujtmh5sgup86c48w 10000000000000000stake}
+relayer-4 : baton-4 : {"address":"cosmos1trdjtep3dx098caznmm5x3ujtmh5sgup86c48w","balance":"10000000000000000stake"}
+{cosmos1q7lfwlm0z0yan65f304pzlnyd5xtllh3d0ygl2 20000000000000000stake}
+relayer-3 : baton-4 : {"address":"cosmos1q7lfwlm0z0yan65f304pzlnyd5xtllh3d0ygl2","balance":"20000000000000000stake"}
+{cosmos1x8hp8rl64j3ffvn42ychwxaexttd6ecj6rp3qg 20000000000000000stake}
+relayer-2 : baton-4 : {"address":"cosmos1x8hp8rl64j3ffvn42ychwxaexttd6ecj6rp3qg","balance":"20000000000000000stake"}
+{cosmos1yt5lrwnvztads9ldpae50lf0me5ajzdj27k4h3 19999999999470933stake}
+relayer-1 : baton-5 : {"address":"cosmos1yt5lrwnvztads9ldpae50lf0me5ajzdj27k4h3","balance":"19999999999470933stake"}
+{cosmos1y7le8xpjza3qtvv48vu8pvfljpsmqdwzn3frtc 19999999998761294stake}
+relayer-4 : baton-5 : {"address":"cosmos1y7le8xpjza3qtvv48vu8pvfljpsmqdwzn3frtc","balance":"19999999998761294stake"}
+{cosmos1hyl70rml0yhjph56k002eymvn3xakmpd62m6gc 9999999998795030stake}
+relayer-3 : baton-5 : {"address":"cosmos1hyl70rml0yhjph56k002eymvn3xakmpd62m6gc","balance":"9999999998795030stake"}
+{cosmos10t2dd7nave58nd3z2p4amvypywcxmurfh6vv6c 10000000000000000stake}
+relayer-2 : baton-5 : {"address":"cosmos10t2dd7nave58nd3z2p4amvypywcxmurfh6vv6c","balance":"10000000000000000stake"}
+{cosmos1a63mpu5y8dp2ve46hkg2uqg5vglg7f07arqtgt 19999999998796381stake}
+relayer-1 : baton-6 : {"address":"cosmos1a63mpu5y8dp2ve46hkg2uqg5vglg7f07arqtgt","balance":"19999999998796381stake"}
+{cosmos1p0h0qwazy40th7h8rkues3l39syzq0x0e5fqcu 10000000000000000stake}
+relayer-4 : baton-6 : {"address":"cosmos1p0h0qwazy40th7h8rkues3l39syzq0x0e5fqcu","balance":"10000000000000000stake"}
+{cosmos1ee79ctssx55lslcps6vw6wevnwqxrdu2ref9dk 20000000000000000stake}
+relayer-3 : baton-6 : {"address":"cosmos1ee79ctssx55lslcps6vw6wevnwqxrdu2ref9dk","balance":"20000000000000000stake"}
+{cosmos1jn48wftfmhsrfhn6340gfzk5u8ye9xvj00va74 9999999998763410stake}
+relayer-2 : baton-6 : {"address":"cosmos1jn48wftfmhsrfhn6340gfzk5u8ye9xvj00va74","balance":"9999999998763410stake"}
+{cosmos17fchlmvwqhtuudu2vnp7kten6nt3pa5m2zsqer 20000000000000000stake}
+relayer-1 : baton-7 : {"address":"cosmos17fchlmvwqhtuudu2vnp7kten6nt3pa5m2zsqer","balance":"20000000000000000stake"}
+{cosmos1yv42k4qjqgdgvd6rdmnygvxeturzsa00jpa6se 10000000000000000stake}
+relayer-4 : baton-7 : {"address":"cosmos1yv42k4qjqgdgvd6rdmnygvxeturzsa00jpa6se","balance":"10000000000000000stake"}
+{cosmos197sm46f2g6m7xaex7ma3hdq8c2rnphc7nsddgl 19999999998761879stake}
+relayer-3 : baton-7 : {"address":"cosmos197sm46f2g6m7xaex7ma3hdq8c2rnphc7nsddgl","balance":"19999999998761879stake"}
+{cosmos10e55gk4gxcm35s8x45rmyln8h2zxsu36q7r8vw 19999999998799549stake}
+relayer-2 : baton-7 : {"address":"cosmos10e55gk4gxcm35s8x45rmyln8h2zxsu36q7r8vw","balance":"19999999998799549stake"}
+{cosmos1gekj5rxj0xavxc2ygnr34gtcfdyd33slgve9rv 9999999996911110stake}
+relayer-1 : baton-8 : {"address":"cosmos1gekj5rxj0xavxc2ygnr34gtcfdyd33slgve9rv","balance":"9999999996911110stake"}
+{cosmos1th64323689v0pjnmcg6q8pcpu5h75cw779escw 10000000000000000stake}
+relayer-4 : baton-8 : {"address":"cosmos1th64323689v0pjnmcg6q8pcpu5h75cw779escw","balance":"10000000000000000stake"}
+{cosmos18u4xfu2aegf60q4w4tgdhus9clqlud9903jmuv 10000000000000000stake}
+relayer-2 : baton-8 : {"address":"cosmos18u4xfu2aegf60q4w4tgdhus9clqlud9903jmuv","balance":"10000000000000000stake"}
+{cosmos1lcnre6cjkg87crt9c5csz5npvktgewr8t7y3l6 9999999998793515stake}
+relayer-3 : baton-8 : {"address":"cosmos1lcnre6cjkg87crt9c5csz5npvktgewr8t7y3l6","balance":"9999999998793515stake"}
+{cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h 19999999996380006stake}
+relayer-1 : baton-9 : {"address":"cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h","balance":"19999999996380006stake"}
+{cosmos14juvhtdfnhl39zzvafudp6qlzsva4e0c5ea0hx 10000000000000000stake}
+relayer-4 : baton-9 : {"address":"cosmos14juvhtdfnhl39zzvafudp6qlzsva4e0c5ea0hx","balance":"10000000000000000stake"}
+{cosmos1jzg4rtkwjrz38t3ncuerczgrt6uzut5a2dl8kc 20000000000000000stake}
+relayer-2 : baton-9 : {"address":"cosmos1jzg4rtkwjrz38t3ncuerczgrt6uzut5a2dl8kc","balance":"20000000000000000stake"}
+{cosmos1tsprzqxrqur8c35yd6ckf4v5zj2adjrfp2v98p 20000000000000000stake}
+relayer-3 : baton-9 : {"address":"cosmos1tsprzqxrqur8c35yd6ckf4v5zj2adjrfp2v98p","balance":"20000000000000000stake"}
+{cosmos16gdac2ahuxj3g969tvvcqdmjwnh7x3kczaw55c 19999999998413385stake}
+relayer-1 : baton-10 : {"address":"cosmos16gdac2ahuxj3g969tvvcqdmjwnh7x3kczaw55c","balance":"19999999998413385stake"}
+{cosmos1huvrrjfr68t580lf2vpayaxpq7n6kgz23k2jgg 19999999998795230stake}
+relayer-4 : baton-10 : {"address":"cosmos1huvrrjfr68t580lf2vpayaxpq7n6kgz23k2jgg","balance":"19999999998795230stake"}
+{cosmos1nvxhymgqnc4pvahq75d0f3364tpnwmwj0ljegd 20000000000000000stake}
+relayer-2 : baton-10 : {"address":"cosmos1nvxhymgqnc4pvahq75d0f3364tpnwmwj0ljegd","balance":"20000000000000000stake"}
+{cosmos1shug8856yu6rf7sdeegxje5c5f29ay79ze3sxk 9999999998762255stake}
+relayer-3 : baton-10 : {"address":"cosmos1shug8856yu6rf7sdeegxje5c5f29ay79ze3sxk","balance":"9999999998762255stake"}
+Total stake: 599999999968518278
+TX Count for event receives on chain baton-8 is 0
+TX Count for event receives on chain baton-2 is 0
+TX Count for event receives on chain baton-5 is 0
+TX Count for event acknowledgments on chain baton-3 is 0
+TX Count for event receives on chain baton-6 is 0
+TX Count for event receives on chain baton-7 is 0
+TX Count for event receives on chain baton-10 is 0
+TX Count for event updates on chain baton-9 is 9
+TX Count for event updates on chain baton-4 is 4
+TX Count for event updates on chain baton-1 is 13
+TX Count for event acknowledgments on chain baton-8 is 0
+TX Count for event acknowledgments on chain baton-5 is 0
+TX Count for event acknowledgments on chain baton-2 is 0
+TX Count for event acknowledgments on chain baton-7 is 0
+TX Count for event acknowledgments on chain baton-6 is 0
+TX Count for event receives on chain baton-9 is 0
+TX Count for event sends on chain baton-3 is 0
+TX Count for event acknowledgments on chain baton-10 is 0
+TX Count for event receives on chain baton-4 is 0
+TX Count for event receives on chain baton-1 is 0
+TX Count for event sends on chain baton-8 is 0
+TX Count for event sends on chain baton-5 is 0
+TX Count for event sends on chain baton-2 is 0
+TX Count for event acknowledgments on chain baton-9 is 0
+TX Count for event sends on chain baton-6 is 0
+TX Count for event sends on chain baton-7 is 0
+TX Count for event acknowledgments on chain baton-4 is 0
+TX Count for event sends on chain baton-10 is 0
+TX Count for event acknowledgments on chain baton-1 is 0
+TX Count for event sends on chain baton-9 is 0
+TX Count for event updates on chain baton-3 is 15
+TX Count for event sends on chain baton-4 is 0
+TX Count for event updates on chain baton-2 is 11
+TX Count for event updates on chain baton-5 is 9
+TX Count for event updates on chain baton-8 is 18
+TX Count for event sends on chain baton-1 is 0
+TX Count for event updates on chain baton-7 is 8
+TX Count for event updates on chain baton-6 is 8
+TX Count for event receives on chain baton-3 is 0
+TX Count for event updates on chain baton-10 is 17
+Total TXs: Recv = 0, Send = 0, Ack = 0, Update = 112, Total = 112
+Searching path baton-8, baton-10
+Searching path baton-10, baton-3
+Searching path baton-3, baton-1
+Searching path baton-1, baton-2
+Searching path baton-2, baton-5
+New Path: baton-9:cl(07-tendermint-1):co(connection-0) -> baton-7:cl(07-tendermint-2):co(connection-1)
+&{1000 85228828FE6728E9B30FB6E50BE34F3FFD77706A8B194CBC5162E5412C08981C  0 12230A212F6261746F6E2E726F757465722E4D736753746F72654C7361526573706F6E7365 [{message map[action:/baton.router.MsgStoreLsa module:router sender:cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h]}]}
+2024-06-17T19:54:49.918073Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-9", "gas_used": 61477, "fees": "83044stake", "fee_payer": "cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h", "height": 1000, "msg_types": ["/baton.router.MsgStoreLsa"], "tx_hash": "85228828FE6728E9B30FB6E50BE34F3FFD77706A8B194CBC5162E5412C08981C"}
+2024-06-17T19:54:51.386892Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-7", "gas_used": 78525, "fees": "113724stake", "fee_payer": "cosmos17fchlmvwqhtuudu2vnp7kten6nt3pa5m2zsqer", "height": 1028, "msg_types": ["/baton.router.MsgStoreLsa"], "tx_hash": "B88500F170687458C9BDC29F1CE4CA54D8C9CC9B0B208E2EEAF0417D78A6B330"}
+&{1028 B88500F170687458C9BDC29F1CE4CA54D8C9CC9B0B208E2EEAF0417D78A6B330  0 12230A212F6261746F6E2E726F757465722E4D736753746F72654C7361526573706F6E7365 [{message map[action:/baton.router.MsgStoreLsa module:router sender:cosmos17fchlmvwqhtuudu2vnp7kten6nt3pa5m2zsqer]}]}
+Forward Hops: {link7 baton-8 07-tendermint-3 connection-0  [] 0}
+Forward Hops: {link7 baton-10 07-tendermint-2 connection-0  [] 0}
+Forward Hops: {link7 baton-3 07-tendermint-3 connection-0  [] 0}
+Forward Hops: {link7 baton-1 07-tendermint-3 connection-1  [] 0}
+Forward Hops: {link7 baton-2 07-tendermint-3 connection-0  [] 0}
+Forward Hops: {link7 baton-5 07-tendermint-3 connection-0  [] 0}
+CHAN PATH: [[{"chain_id": "baton-9", "client_id": "07-tendermint-1", "connection_id": "connection-0", "kv_proof_height": "8-984", "consensus_height": "8-984"}, {"chain_id": "baton-8", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "9-963", "consensus_height": "9-963"}] [{"chain_id": "baton-8", "client_id": "07-tendermint-3", "connection_id": "connection-0", "kv_proof_height": "10-995", "consensus_height": "10-995"}, {"chain_id": "baton-10", "client_id": "07-tendermint-3", "connection_id": "connection-1", "kv_proof_height": "8-962", "consensus_height": "8-962"}] [{"chain_id": "baton-10", "client_id": "07-tendermint-2", "connection_id": "connection-0", "kv_proof_height": "3-1000", "consensus_height": "3-1000"}, {"chain_id": "baton-3", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "10-977", "consensus_height": "10-977"}] [{"chain_id": "baton-3", "client_id": "07-tendermint-3", "connection_id": "connection-0", "kv_proof_height": "1-1021", "consensus_height": "1-1021"}, {"chain_id": "baton-1", "client_id": "07-tendermint-1", "connection_id": "connection-0", "kv_proof_height": "3-986", "consensus_height": "3-986"}] [{"chain_id": "baton-1", "client_id": "07-tendermint-3", "connection_id": "connection-1", "kv_proof_height": "2-1016", "consensus_height": "2-1016"}, {"chain_id": "baton-2", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "1-1011", "consensus_height": "1-1011"}] [{"chain_id": "baton-2", "client_id": "07-tendermint-3", "connection_id": "connection-0", "kv_proof_height": "5-1017", "consensus_height": "5-1017"}, {"chain_id": "baton-5", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "2-1011", "consensus_height": "2-1011"}] [{"chain_id": "baton-5", "client_id": "07-tendermint-3", "connection_id": "connection-0", "kv_proof_height": "7-92", "consensus_height": "7-92"}, {"chain_id": "baton-7", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "5-98", "consensus_height": "5-98"}]]
+2024-06-17T19:54:53.756556Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-8", "gas_used": 98428, "fees": "149549stake", "fee_payer": "cosmos1gekj5rxj0xavxc2ygnr34gtcfdyd33slgve9rv", "height": 998, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "4221C3BF41CB29F41329A9CE0F0982111DBE3D7F4C591B1B6FB79908334DDFE0"}
+Updated client on baton-8 tracking baton-9 to height 9-1001
+2024-06-17T19:54:57.622161Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-10", "gas_used": 98395, "fees": "149430stake", "fee_payer": "cosmos16gdac2ahuxj3g969tvvcqdmjwnh7x3kczaw55c", "height": 1013, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "FEED9BD52DB079CA0396606504C94C44F68DCB8CF6D4C46A7143656D94E3A2DB"}
+Updated client on baton-10 tracking baton-8 to height 8-999
+2024-06-17T19:55:00.702584Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-3", "gas_used": 98705, "fees": "149988stake", "fee_payer": "cosmos1kusx3763wdyz8f42wqehfunjrvjk8558th8lsz", "height": 1023, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "93685A1017710EDE8F5117562C4CE63C6B0D5C50FDB852B8A8609ED530805A2F"}
+Updated client on baton-3 tracking baton-10 to height 10-1014
+2024-06-17T19:55:04.746282Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-1", "gas_used": 98498, "fees": "149675stake", "fee_payer": "cosmos1a2c4qrfz7nfqmpalsj54axpknwq23d3cs30gd3", "height": 1048, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "1C3FC7EB2A62188EBA898B0CFACD5B3C1366A097C541ACAD8BC4DD0363830483"}
+Updated client on baton-1 tracking baton-3 to height 3-1024
+2024-06-17T19:55:08.925774Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-2", "gas_used": 96913, "fees": "146763stake", "fee_payer": "cosmos1sw5pt4rjl9r9v4jcalrt6uz3mw720ner56p57f", "height": 1049, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "BDB112A0C2A22C82A1F7CC25E449DC2A940CBCE8D981F6879035051B85D6B2A6"}
+Updated client on baton-2 tracking baton-1 to height 1-1049
+2024-06-17T19:55:12.326570Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-5", "gas_used": 96873, "fees": "146691stake", "fee_payer": "cosmos1yt5lrwnvztads9ldpae50lf0me5ajzdj27k4h3", "height": 1054, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "6CC886DA0B9BCCFA0170A5FB66109799AA752CBCF46339B30DAADA5322DC82D0"}
+Updated client on baton-5 tracking baton-2 to height 2-1050
+2024-06-17T19:55:15.503960Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-7", "gas_used": 98566, "fees": "149738stake", "fee_payer": "cosmos17fchlmvwqhtuudu2vnp7kten6nt3pa5m2zsqer", "height": 1042, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "1A0E6DF35A49B164F4C9788256BBF9180115AF30A39265B34AFC8CC7483148FA"}
+Updated client on baton-7 tracking baton-5 to height 5-1055
+Generating proof for chain baton-8 and connection connection-1
+Generating proof for chain baton-10 and connection connection-1
+Generating proof for chain baton-3 and connection connection-1
+Generating proof for chain baton-1 and connection connection-0
+Generating proof for chain baton-2 and connection connection-1
+Generating proof for chain baton-5 and connection connection-1
+2024-06-17T19:55:19.179481Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-7", "gas_used": 182106, "fees": "300110stake", "fee_payer": "cosmos17fchlmvwqhtuudu2vnp7kten6nt3pa5m2zsqer", "height": 1044, "msg_types": ["/baton.router.MsgAcceptLsa"], "tx_hash": "B88D57BB10B17C1C31C09BA7E11DC055F68610BF72E0FE250CDF2248A2718160"}
+&{1044 B88D57BB10B17C1C31C09BA7E11DC055F68610BF72E0FE250CDF2248A2718160  0 12240A222F6261746F6E2E726F757465722E4D73674163636570744C7361526573706F6E7365 [{message map[action:/baton.router.MsgAcceptLsa module:router sender:cosmos17fchlmvwqhtuudu2vnp7kten6nt3pa5m2zsqer]}]}
+CHAN PATH: [[{"chain_id": "baton-7", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "5-1055", "consensus_height": "5-1055"}, {"chain_id": "baton-5", "client_id": "07-tendermint-3", "connection_id": "connection-0", "kv_proof_height": "7-92", "consensus_height": "7-92"}] [{"chain_id": "baton-5", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "2-1050", "consensus_height": "2-1050"}, {"chain_id": "baton-2", "client_id": "07-tendermint-3", "connection_id": "connection-0", "kv_proof_height": "5-1017", "consensus_height": "5-1017"}] [{"chain_id": "baton-2", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "1-1049", "consensus_height": "1-1049"}, {"chain_id": "baton-1", "client_id": "07-tendermint-3", "connection_id": "connection-1", "kv_proof_height": "2-1016", "consensus_height": "2-1016"}] [{"chain_id": "baton-1", "client_id": "07-tendermint-1", "connection_id": "connection-0", "kv_proof_height": "3-1024", "consensus_height": "3-1024"}, {"chain_id": "baton-3", "client_id": "07-tendermint-3", "connection_id": "connection-0", "kv_proof_height": "1-1021", "consensus_height": "1-1021"}] [{"chain_id": "baton-3", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "10-1014", "consensus_height": "10-1014"}, {"chain_id": "baton-10", "client_id": "07-tendermint-2", "connection_id": "connection-0", "kv_proof_height": "3-1000", "consensus_height": "3-1000"}] [{"chain_id": "baton-10", "client_id": "07-tendermint-3", "connection_id": "connection-1", "kv_proof_height": "8-999", "consensus_height": "8-999"}, {"chain_id": "baton-8", "client_id": "07-tendermint-3", "connection_id": "connection-0", "kv_proof_height": "10-995", "consensus_height": "10-995"}] [{"chain_id": "baton-8", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "9-1001", "consensus_height": "9-1001"}, {"chain_id": "baton-9", "client_id": "07-tendermint-1", "connection_id": "connection-0", "kv_proof_height": "8-984", "consensus_height": "8-984"}]]
+2024-06-17T19:55:22.481133Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-5", "gas_used": 98566, "fees": "149738stake", "fee_payer": "cosmos1yt5lrwnvztads9ldpae50lf0me5ajzdj27k4h3", "height": 1060, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "72B5ABFD218CA7042FC130FA7832E5F4F5A35593465C39C91323229A36217173"}
+Updated client on baton-5 tracking baton-7 to height 7-1044
+2024-06-17T19:55:25.291895Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-2", "gas_used": 98534, "fees": "149680stake", "fee_payer": "cosmos1sw5pt4rjl9r9v4jcalrt6uz3mw720ner56p57f", "height": 1059, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "EA279EFDC480879E4F27723A9254E22BD072D2A51FB4CDE2AA1AE009993A2C01"}
+Updated client on baton-2 tracking baton-5 to height 5-1061
+2024-06-17T19:55:27.973201Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-1", "gas_used": 96871, "fees": "146746stake", "fee_payer": "cosmos1a2c4qrfz7nfqmpalsj54axpknwq23d3cs30gd3", "height": 1063, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "0D605CDF4A8AF1F62D0D3A36700867133767590C513E950834F669AFDECD7AD4"}
+Updated client on baton-1 tracking baton-2 to height 2-1060
+2024-06-17T19:55:31.141989Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-3", "gas_used": 96873, "fees": "146691stake", "fee_payer": "cosmos1kusx3763wdyz8f42wqehfunjrvjk8558th8lsz", "height": 1042, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "170854FC67C008BFDEDCC301EF2449A56D10010E2EFA55FDD78C9D008E62B7C0"}
+Updated client on baton-3 tracking baton-1 to height 1-1064
+2024-06-17T19:55:34.662285Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-10", "gas_used": 98524, "fees": "149662stake", "fee_payer": "cosmos16gdac2ahuxj3g969tvvcqdmjwnh7x3kczaw55c", "height": 1036, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "7C9ACC07148F5FC5EADA8425BCC96B4D278A4D4E3CE84DCA4C4727CBB67B91DD"}
+Updated client on baton-10 tracking baton-3 to height 3-1043
+2024-06-17T19:55:37.794725Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-8", "gas_used": 98673, "fees": "149990stake", "fee_payer": "cosmos1gekj5rxj0xavxc2ygnr34gtcfdyd33slgve9rv", "height": 1026, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "0E5EB7529072F25060E27EC6EE04F3AC06FAC3496C84DB6B21846DD9672415B6"}
+Updated client on baton-8 tracking baton-10 to height 10-1037
+2024-06-17T19:55:41.415375Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-9", "gas_used": 98491, "fees": "149603stake", "fee_payer": "cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h", "height": 1032, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "D9C6F629569F4FC2B3DC9A15180F312CEE36759C65A4075270EA1AB9E7448D48"}
+Updated client on baton-9 tracking baton-8 to height 8-1027
+Generating proof for chain baton-5 and connection connection-0
+Generating proof for chain baton-2 and connection connection-0
+Generating proof for chain baton-1 and connection connection-1
+Generating proof for chain baton-3 and connection connection-0
+Generating proof for chain baton-10 and connection connection-0
+Generating proof for chain baton-8 and connection connection-0
+2024-06-17T19:55:44.527367Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-9", "gas_used": 185768, "fees": "306702stake", "fee_payer": "cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h", "height": 1034, "msg_types": ["/baton.router.MsgAcceptLsa"], "tx_hash": "D88EF1397CD60A7AFEDEA89958E6380F1FCA0DEA7122CA9EDCB4BC408FF1E4F6"}
+&{1034 D88EF1397CD60A7AFEDEA89958E6380F1FCA0DEA7122CA9EDCB4BC408FF1E4F6  0 12240A222F6261746F6E2E726F757465722E4D73674163636570744C7361526573706F6E7365 [{message map[action:/baton.router.MsgAcceptLsa module:router sender:cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h]}]}
+{cosmos1a2c4qrfz7nfqmpalsj54axpknwq23d3cs30gd3 9999999997463655stake}
+relayer-1 : baton-1 : {"address":"cosmos1a2c4qrfz7nfqmpalsj54axpknwq23d3cs30gd3","balance":"9999999997463655stake"}
+{cosmos13uvzp840x7c322tvah52xqm6k2p32d2ra49l20 9999999998763845stake}
+relayer-2 : baton-1 : {"address":"cosmos13uvzp840x7c322tvah52xqm6k2p32d2ra49l20","balance":"9999999998763845stake"}
+{cosmos178cy6fy32pewz8kxqch7nqrt05ghgsupjhk0l5 10000000000000000stake}
+relayer-4 : baton-1 : {"address":"cosmos178cy6fy32pewz8kxqch7nqrt05ghgsupjhk0l5","balance":"10000000000000000stake"}
+{cosmos14pa042yp59uzdfazf50a3lts8s6x44ptp0kd5m 10000000000000000stake}
+relayer-3 : baton-1 : {"address":"cosmos14pa042yp59uzdfazf50a3lts8s6x44ptp0kd5m","balance":"10000000000000000stake"}
+{cosmos1sw5pt4rjl9r9v4jcalrt6uz3mw720ner56p57f 19999999997694329stake}
+relayer-1 : baton-2 : {"address":"cosmos1sw5pt4rjl9r9v4jcalrt6uz3mw720ner56p57f","balance":"19999999997694329stake"}
+{cosmos19y0jplu0xcrzhfxuejl0dux2qhq99leed3s3g2 10000000000000000stake}
+relayer-2 : baton-2 : {"address":"cosmos19y0jplu0xcrzhfxuejl0dux2qhq99leed3s3g2","balance":"10000000000000000stake"}
+{cosmos132592kd49ghyu4u46cnsvw4fkfxk5hj7nf06vu 9999999998793814stake}
+relayer-4 : baton-2 : {"address":"cosmos132592kd49ghyu4u46cnsvw4fkfxk5hj7nf06vu","balance":"9999999998793814stake"}
+{cosmos1pkryk3l36vr0625h9nfdje93x24q3ye4xm093m 20000000000000000stake}
+relayer-3 : baton-2 : {"address":"cosmos1pkryk3l36vr0625h9nfdje93x24q3ye4xm093m","balance":"20000000000000000stake"}
+{cosmos1kusx3763wdyz8f42wqehfunjrvjk8558th8lsz 19999999998386499stake}
+relayer-1 : baton-3 : {"address":"cosmos1kusx3763wdyz8f42wqehfunjrvjk8558th8lsz","balance":"19999999998386499stake"}
+{cosmos10yn76gxry6gaz9y2h2zwg4yyd0n9gh2pedlcgw 9999999998760670stake}
+relayer-4 : baton-3 : {"address":"cosmos10yn76gxry6gaz9y2h2zwg4yyd0n9gh2pedlcgw","balance":"9999999998760670stake"}
+{cosmos1wmre2zpmgexfmez90904rphafhpfrss4g8vhmx 9999999998799278stake}
+relayer-2 : baton-3 : {"address":"cosmos1wmre2zpmgexfmez90904rphafhpfrss4g8vhmx","balance":"9999999998799278stake"}
+{cosmos1lg7xqj0e9886re2jlv78pl9l86h58y8xlzjj06 20000000000000000stake}
+relayer-3 : baton-3 : {"address":"cosmos1lg7xqj0e9886re2jlv78pl9l86h58y8xlzjj06","balance":"20000000000000000stake"}
+{cosmos1eg05ctg5alawzw8y3gveaexw6eek3cjx8v04yy 19999999998762668stake}
+relayer-1 : baton-4 : {"address":"cosmos1eg05ctg5alawzw8y3gveaexw6eek3cjx8v04yy","balance":"19999999998762668stake"}
+{cosmos1x8hp8rl64j3ffvn42ychwxaexttd6ecj6rp3qg 20000000000000000stake}
+relayer-2 : baton-4 : {"address":"cosmos1x8hp8rl64j3ffvn42ychwxaexttd6ecj6rp3qg","balance":"20000000000000000stake"}
+{cosmos1trdjtep3dx098caznmm5x3ujtmh5sgup86c48w 10000000000000000stake}
+relayer-4 : baton-4 : {"address":"cosmos1trdjtep3dx098caznmm5x3ujtmh5sgup86c48w","balance":"10000000000000000stake"}
+{cosmos1q7lfwlm0z0yan65f304pzlnyd5xtllh3d0ygl2 20000000000000000stake}
+relayer-3 : baton-4 : {"address":"cosmos1q7lfwlm0z0yan65f304pzlnyd5xtllh3d0ygl2","balance":"20000000000000000stake"}
+{cosmos1yt5lrwnvztads9ldpae50lf0me5ajzdj27k4h3 19999999999174504stake}
+relayer-1 : baton-5 : {"address":"cosmos1yt5lrwnvztads9ldpae50lf0me5ajzdj27k4h3","balance":"19999999999174504stake"}
+{cosmos1y7le8xpjza3qtvv48vu8pvfljpsmqdwzn3frtc 19999999998761294stake}
+relayer-4 : baton-5 : {"address":"cosmos1y7le8xpjza3qtvv48vu8pvfljpsmqdwzn3frtc","balance":"19999999998761294stake"}
+{cosmos10t2dd7nave58nd3z2p4amvypywcxmurfh6vv6c 10000000000000000stake}
+relayer-2 : baton-5 : {"address":"cosmos10t2dd7nave58nd3z2p4amvypywcxmurfh6vv6c","balance":"10000000000000000stake"}
+{cosmos1hyl70rml0yhjph56k002eymvn3xakmpd62m6gc 9999999998795030stake}
+relayer-3 : baton-5 : {"address":"cosmos1hyl70rml0yhjph56k002eymvn3xakmpd62m6gc","balance":"9999999998795030stake"}
+{cosmos1a63mpu5y8dp2ve46hkg2uqg5vglg7f07arqtgt 19999999998796381stake}
+relayer-1 : baton-6 : {"address":"cosmos1a63mpu5y8dp2ve46hkg2uqg5vglg7f07arqtgt","balance":"19999999998796381stake"}
+{cosmos1jn48wftfmhsrfhn6340gfzk5u8ye9xvj00va74 9999999998763410stake}
+relayer-2 : baton-6 : {"address":"cosmos1jn48wftfmhsrfhn6340gfzk5u8ye9xvj00va74","balance":"9999999998763410stake"}
+{cosmos1p0h0qwazy40th7h8rkues3l39syzq0x0e5fqcu 10000000000000000stake}
+relayer-4 : baton-6 : {"address":"cosmos1p0h0qwazy40th7h8rkues3l39syzq0x0e5fqcu","balance":"10000000000000000stake"}
+{cosmos1ee79ctssx55lslcps6vw6wevnwqxrdu2ref9dk 20000000000000000stake}
+relayer-3 : baton-6 : {"address":"cosmos1ee79ctssx55lslcps6vw6wevnwqxrdu2ref9dk","balance":"20000000000000000stake"}
+{cosmos17fchlmvwqhtuudu2vnp7kten6nt3pa5m2zsqer 19999999999436428stake}
+relayer-1 : baton-7 : {"address":"cosmos17fchlmvwqhtuudu2vnp7kten6nt3pa5m2zsqer","balance":"19999999999436428stake"}
+{cosmos1yv42k4qjqgdgvd6rdmnygvxeturzsa00jpa6se 10000000000000000stake}
+relayer-4 : baton-7 : {"address":"cosmos1yv42k4qjqgdgvd6rdmnygvxeturzsa00jpa6se","balance":"10000000000000000stake"}
+{cosmos10e55gk4gxcm35s8x45rmyln8h2zxsu36q7r8vw 19999999998799549stake}
+relayer-2 : baton-7 : {"address":"cosmos10e55gk4gxcm35s8x45rmyln8h2zxsu36q7r8vw","balance":"19999999998799549stake"}
+{cosmos197sm46f2g6m7xaex7ma3hdq8c2rnphc7nsddgl 19999999998761879stake}
+relayer-3 : baton-7 : {"address":"cosmos197sm46f2g6m7xaex7ma3hdq8c2rnphc7nsddgl","balance":"19999999998761879stake"}
+{cosmos1gekj5rxj0xavxc2ygnr34gtcfdyd33slgve9rv 9999999996611571stake}
+relayer-1 : baton-8 : {"address":"cosmos1gekj5rxj0xavxc2ygnr34gtcfdyd33slgve9rv","balance":"9999999996611571stake"}
+{cosmos18u4xfu2aegf60q4w4tgdhus9clqlud9903jmuv 10000000000000000stake}
+relayer-2 : baton-8 : {"address":"cosmos18u4xfu2aegf60q4w4tgdhus9clqlud9903jmuv","balance":"10000000000000000stake"}
+{cosmos1th64323689v0pjnmcg6q8pcpu5h75cw779escw 10000000000000000stake}
+relayer-4 : baton-8 : {"address":"cosmos1th64323689v0pjnmcg6q8pcpu5h75cw779escw","balance":"10000000000000000stake"}
+{cosmos1lcnre6cjkg87crt9c5csz5npvktgewr8t7y3l6 9999999998793515stake}
+relayer-3 : baton-8 : {"address":"cosmos1lcnre6cjkg87crt9c5csz5npvktgewr8t7y3l6","balance":"9999999998793515stake"}
+{cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h 19999999995840657stake}
+relayer-1 : baton-9 : {"address":"cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h","balance":"19999999995840657stake"}
+{cosmos14juvhtdfnhl39zzvafudp6qlzsva4e0c5ea0hx 10000000000000000stake}
+relayer-4 : baton-9 : {"address":"cosmos14juvhtdfnhl39zzvafudp6qlzsva4e0c5ea0hx","balance":"10000000000000000stake"}
+{cosmos1jzg4rtkwjrz38t3ncuerczgrt6uzut5a2dl8kc 20000000000000000stake}
+relayer-2 : baton-9 : {"address":"cosmos1jzg4rtkwjrz38t3ncuerczgrt6uzut5a2dl8kc","balance":"20000000000000000stake"}
+{cosmos1tsprzqxrqur8c35yd6ckf4v5zj2adjrfp2v98p 20000000000000000stake}
+relayer-3 : baton-9 : {"address":"cosmos1tsprzqxrqur8c35yd6ckf4v5zj2adjrfp2v98p","balance":"20000000000000000stake"}
+{cosmos16gdac2ahuxj3g969tvvcqdmjwnh7x3kczaw55c 19999999998114293stake}
+relayer-1 : baton-10 : {"address":"cosmos16gdac2ahuxj3g969tvvcqdmjwnh7x3kczaw55c","balance":"19999999998114293stake"}
+{cosmos1nvxhymgqnc4pvahq75d0f3364tpnwmwj0ljegd 20000000000000000stake}
+relayer-2 : baton-10 : {"address":"cosmos1nvxhymgqnc4pvahq75d0f3364tpnwmwj0ljegd","balance":"20000000000000000stake"}
+{cosmos1huvrrjfr68t580lf2vpayaxpq7n6kgz23k2jgg 19999999998795230stake}
+relayer-4 : baton-10 : {"address":"cosmos1huvrrjfr68t580lf2vpayaxpq7n6kgz23k2jgg","balance":"19999999998795230stake"}
+{cosmos1shug8856yu6rf7sdeegxje5c5f29ay79ze3sxk 9999999998762255stake}
+relayer-3 : baton-10 : {"address":"cosmos1shug8856yu6rf7sdeegxje5c5f29ay79ze3sxk","balance":"9999999998762255stake"}
+Total stake: 599999999965630754
+TX Count for event receives on chain baton-9 is 0
+TX Count for event sends on chain baton-8 is 0
+TX Count for event receives on chain baton-10 is 0
+TX Count for event receives on chain baton-3 is 0
+TX Count for event receives on chain baton-5 is 0
+TX Count for event receives on chain baton-2 is 0
+TX Count for event receives on chain baton-6 is 0
+TX Count for event receives on chain baton-7 is 0
+TX Count for event updates on chain baton-4 is 4
+TX Count for event updates on chain baton-1 is 15
+TX Count for event acknowledgments on chain baton-9 is 0
+TX Count for event acknowledgments on chain baton-6 is 0
+TX Count for event acknowledgments on chain baton-5 is 0
+TX Count for event acknowledgments on chain baton-2 is 0
+TX Count for event acknowledgments on chain baton-7 is 0
+TX Count for event acknowledgments on chain baton-3 is 0
+TX Count for event acknowledgments on chain baton-10 is 0
+TX Count for event receives on chain baton-4 is 0
+TX Count for event updates on chain baton-8 is 20
+TX Count for event sends on chain baton-9 is 0
+TX Count for event receives on chain baton-1 is 0
+TX Count for event sends on chain baton-2 is 0
+TX Count for event sends on chain baton-5 is 0
+TX Count for event sends on chain baton-7 is 0
+TX Count for event sends on chain baton-3 is 0
+TX Count for event sends on chain baton-6 is 0
+TX Count for event sends on chain baton-10 is 0
+TX Count for event acknowledgments on chain baton-4 is 0
+TX Count for event receives on chain baton-8 is 0
+TX Count for event acknowledgments on chain baton-1 is 0
+TX Count for event updates on chain baton-9 is 10
+TX Count for event sends on chain baton-4 is 0
+TX Count for event acknowledgments on chain baton-8 is 0
+TX Count for event updates on chain baton-6 is 8
+TX Count for event updates on chain baton-7 is 9
+TX Count for event updates on chain baton-2 is 13
+TX Count for event updates on chain baton-5 is 11
+TX Count for event sends on chain baton-1 is 0
+TX Count for event updates on chain baton-3 is 17
+TX Count for event updates on chain baton-10 is 19
+Total TXs: Recv = 0, Send = 0, Ack = 0, Update = 126, Total = 126
+Searching path baton-8, baton-10
+Searching path baton-10, baton-3
+Searching path baton-3, baton-1
+Searching path baton-1, baton-2
+Searching path baton-2, baton-5
+Searching path baton-5, baton-7
+New Path: baton-9:cl(07-tendermint-1):co(connection-0) -> baton-6:cl(07-tendermint-1):co(connection-0)
+2024-06-17T19:55:55.648611Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-9", "gas_used": 61504, "fees": "83098stake", "fee_payer": "cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h", "height": 1041, "msg_types": ["/baton.router.MsgStoreLsa"], "tx_hash": "1394295EE9DD0361C6E8C767E1F1CE21D34A845574730103FD3B0012C3B9446A"}
+&{1041 1394295EE9DD0361C6E8C767E1F1CE21D34A845574730103FD3B0012C3B9446A  0 12230A212F6261746F6E2E726F757465722E4D736753746F72654C7361526573706F6E7365 [{message map[action:/baton.router.MsgStoreLsa module:router sender:cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h]}]}
+2024-06-17T19:55:58.040030Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-6", "gas_used": 68649, "fees": "95959stake", "fee_payer": "cosmos1a63mpu5y8dp2ve46hkg2uqg5vglg7f07arqtgt", "height": 1069, "msg_types": ["/baton.router.MsgStoreLsa"], "tx_hash": "8B44C330A62DA2E9E98361852AA594E6D9B342903BAE3CA7CC36E59FA73E8FE9"}
+&{1069 8B44C330A62DA2E9E98361852AA594E6D9B342903BAE3CA7CC36E59FA73E8FE9  0 12230A212F6261746F6E2E726F757465722E4D736753746F72654C7361526573706F6E7365 [{message map[action:/baton.router.MsgStoreLsa module:router sender:cosmos1a63mpu5y8dp2ve46hkg2uqg5vglg7f07arqtgt]}]}
+Forward Hops: {link8 baton-8 07-tendermint-3 connection-0  [] 0}
+Forward Hops: {link8 baton-10 07-tendermint-2 connection-0  [] 0}
+Forward Hops: {link8 baton-3 07-tendermint-3 connection-0  [] 0}
+Forward Hops: {link8 baton-1 07-tendermint-3 connection-1  [] 0}
+Forward Hops: {link8 baton-2 07-tendermint-3 connection-0  [] 0}
+Forward Hops: {link8 baton-5 07-tendermint-3 connection-0  [] 0}
+Forward Hops: {link8 baton-7 07-tendermint-3 connection-0  [] 0}
+CHAN PATH: [[{"chain_id": "baton-9", "client_id": "07-tendermint-1", "connection_id": "connection-0", "kv_proof_height": "8-1027", "consensus_height": "8-1027"}, {"chain_id": "baton-8", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "9-1001", "consensus_height": "9-1001"}] [{"chain_id": "baton-8", "client_id": "07-tendermint-3", "connection_id": "connection-0", "kv_proof_height": "10-1037", "consensus_height": "10-1037"}, {"chain_id": "baton-10", "client_id": "07-tendermint-3", "connection_id": "connection-1", "kv_proof_height": "8-999", "consensus_height": "8-999"}] [{"chain_id": "baton-10", "client_id": "07-tendermint-2", "connection_id": "connection-0", "kv_proof_height": "3-1043", "consensus_height": "3-1043"}, {"chain_id": "baton-3", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "10-1014", "consensus_height": "10-1014"}] [{"chain_id": "baton-3", "client_id": "07-tendermint-3", "connection_id": "connection-0", "kv_proof_height": "1-1064", "consensus_height": "1-1064"}, {"chain_id": "baton-1", "client_id": "07-tendermint-1", "connection_id": "connection-0", "kv_proof_height": "3-1024", "consensus_height": "3-1024"}] [{"chain_id": "baton-1", "client_id": "07-tendermint-3", "connection_id": "connection-1", "kv_proof_height": "2-1060", "consensus_height": "2-1060"}, {"chain_id": "baton-2", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "1-1049", "consensus_height": "1-1049"}] [{"chain_id": "baton-2", "client_id": "07-tendermint-3", "connection_id": "connection-0", "kv_proof_height": "5-1061", "consensus_height": "5-1061"}, {"chain_id": "baton-5", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "2-1050", "consensus_height": "2-1050"}] [{"chain_id": "baton-5", "client_id": "07-tendermint-3", "connection_id": "connection-0", "kv_proof_height": "7-1044", "consensus_height": "7-1044"}, {"chain_id": "baton-7", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "5-1055", "consensus_height": "5-1055"}] [{"chain_id": "baton-7", "client_id": "07-tendermint-3", "connection_id": "connection-0", "kv_proof_height": "6-93", "consensus_height": "6-93"}, {"chain_id": "baton-6", "client_id": "07-tendermint-1", "connection_id": "connection-0", "kv_proof_height": "7-94", "consensus_height": "7-94"}]]
+2024-06-17T19:56:00.793247Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-8", "gas_used": 98501, "fees": "149680stake", "fee_payer": "cosmos1gekj5rxj0xavxc2ygnr34gtcfdyd33slgve9rv", "height": 1041, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "B2BC5EE47AE2AB334D15B0C04B9960ABB53DAE0DB308330D16AF034315D28C41"}
+Updated client on baton-8 tracking baton-9 to height 9-1043
+2024-06-17T19:56:04.969260Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-10", "gas_used": 98552, "fees": "149713stake", "fee_payer": "cosmos16gdac2ahuxj3g969tvvcqdmjwnh7x3kczaw55c", "height": 1055, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "0310A335880531473EFE4CEDB22F2FABFCCAEBE3D9C375C54F3D5071C0D62F99"}
+Updated client on baton-10 tracking baton-8 to height 8-1042
+2024-06-17T19:56:08.071567Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-3", "gas_used": 98727, "fees": "150028stake", "fee_payer": "cosmos1kusx3763wdyz8f42wqehfunjrvjk8558th8lsz", "height": 1065, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "E451D98095702556D70CC314263C43D13A9DC77A409E3EB5780AC96DC8B510A9"}
+Updated client on baton-3 tracking baton-10 to height 10-1056
+2024-06-17T19:56:11.268800Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-1", "gas_used": 98470, "fees": "149625stake", "fee_payer": "cosmos1a2c4qrfz7nfqmpalsj54axpknwq23d3cs30gd3", "height": 1091, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "6D7DC95F439F68ACC0D497BA2BDA5812F50054E06F82842C2079CDDA576BB8C4"}
+Updated client on baton-1 tracking baton-3 to height 3-1066
+2024-06-17T19:56:14.494405Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-2", "gas_used": 96903, "fees": "146745stake", "fee_payer": "cosmos1sw5pt4rjl9r9v4jcalrt6uz3mw720ner56p57f", "height": 1090, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "8DD2CB5F84E99F9623871DF00AEF7C6A22DBE588CEAEC6EAAB2794BEE924F202"}
+Updated client on baton-2 tracking baton-1 to height 1-1092
+2024-06-17T19:56:17.741990Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-5", "gas_used": 96904, "fees": "146746stake", "fee_payer": "cosmos1yt5lrwnvztads9ldpae50lf0me5ajzdj27k4h3", "height": 1096, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "2B5C8E9CF200EA215B836C90161DE3983225C4D8AC613534EA8251E7C77B2391"}
+Updated client on baton-5 tracking baton-2 to height 2-1091
+2024-06-17T19:56:21.245701Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-7", "gas_used": 98503, "fees": "149625stake", "fee_payer": "cosmos17fchlmvwqhtuudu2vnp7kten6nt3pa5m2zsqer", "height": 1084, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "F909AFD490744B76011ED8A7F281C26169408300C80F5889331C85E54FE5B113"}
+Updated client on baton-7 tracking baton-5 to height 5-1097
+2024-06-17T19:56:24.453689Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-6", "gas_used": 98557, "fees": "149722stake", "fee_payer": "cosmos1a63mpu5y8dp2ve46hkg2uqg5vglg7f07arqtgt", "height": 1086, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "7B8AF5BD240982F80182ABB1062BD1A4E6B208D48E10DC83B90CCFE2601B6662"}
+Updated client on baton-6 tracking baton-7 to height 7-1085
+Generating proof for chain baton-8 and connection connection-1
+Generating proof for chain baton-10 and connection connection-1
+Generating proof for chain baton-3 and connection connection-1
+Generating proof for chain baton-1 and connection connection-0
+Generating proof for chain baton-2 and connection connection-1
+Generating proof for chain baton-5 and connection connection-1
+Generating proof for chain baton-7 and connection connection-1
+2024-06-17T19:56:27.505037Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-6", "gas_used": 201626, "fees": "335246stake", "fee_payer": "cosmos1a63mpu5y8dp2ve46hkg2uqg5vglg7f07arqtgt", "height": 1088, "msg_types": ["/baton.router.MsgAcceptLsa"], "tx_hash": "2E02B77D2FB31584466178625F831BB3E015714AEDEC0CBF961ADAFA6F01D14C"}
+&{1088 2E02B77D2FB31584466178625F831BB3E015714AEDEC0CBF961ADAFA6F01D14C  0 12240A222F6261746F6E2E726F757465722E4D73674163636570744C7361526573706F6E7365 [{message map[action:/baton.router.MsgAcceptLsa module:router sender:cosmos1a63mpu5y8dp2ve46hkg2uqg5vglg7f07arqtgt]}]}
+CHAN PATH: [[{"chain_id": "baton-6", "client_id": "07-tendermint-1", "connection_id": "connection-0", "kv_proof_height": "7-1085", "consensus_height": "7-1085"}, {"chain_id": "baton-7", "client_id": "07-tendermint-3", "connection_id": "connection-0", "kv_proof_height": "6-93", "consensus_height": "6-93"}] [{"chain_id": "baton-7", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "5-1097", "consensus_height": "5-1097"}, {"chain_id": "baton-5", "client_id": "07-tendermint-3", "connection_id": "connection-0", "kv_proof_height": "7-1044", "consensus_height": "7-1044"}] [{"chain_id": "baton-5", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "2-1091", "consensus_height": "2-1091"}, {"chain_id": "baton-2", "client_id": "07-tendermint-3", "connection_id": "connection-0", "kv_proof_height": "5-1061", "consensus_height": "5-1061"}] [{"chain_id": "baton-2", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "1-1092", "consensus_height": "1-1092"}, {"chain_id": "baton-1", "client_id": "07-tendermint-3", "connection_id": "connection-1", "kv_proof_height": "2-1060", "consensus_height": "2-1060"}] [{"chain_id": "baton-1", "client_id": "07-tendermint-1", "connection_id": "connection-0", "kv_proof_height": "3-1066", "consensus_height": "3-1066"}, {"chain_id": "baton-3", "client_id": "07-tendermint-3", "connection_id": "connection-0", "kv_proof_height": "1-1064", "consensus_height": "1-1064"}] [{"chain_id": "baton-3", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "10-1056", "consensus_height": "10-1056"}, {"chain_id": "baton-10", "client_id": "07-tendermint-2", "connection_id": "connection-0", "kv_proof_height": "3-1043", "consensus_height": "3-1043"}] [{"chain_id": "baton-10", "client_id": "07-tendermint-3", "connection_id": "connection-1", "kv_proof_height": "8-1042", "consensus_height": "8-1042"}, {"chain_id": "baton-8", "client_id": "07-tendermint-3", "connection_id": "connection-0", "kv_proof_height": "10-1037", "consensus_height": "10-1037"}] [{"chain_id": "baton-8", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "9-1043", "consensus_height": "9-1043"}, {"chain_id": "baton-9", "client_id": "07-tendermint-1", "connection_id": "connection-0", "kv_proof_height": "8-1027", "consensus_height": "8-1027"}]]
+2024-06-17T19:56:30.365193Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-7", "gas_used": 98586, "fees": "149774stake", "fee_payer": "cosmos17fchlmvwqhtuudu2vnp7kten6nt3pa5m2zsqer", "height": 1090, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "D16D9B282EE4E3E8561B4B23FFB69695A7713F4EAA38D0CC64B6D2AACE713DF6"}
+Updated client on baton-7 tracking baton-6 to height 6-1088
+2024-06-17T19:56:33.537132Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-5", "gas_used": 98533, "fees": "149679stake", "fee_payer": "cosmos1yt5lrwnvztads9ldpae50lf0me5ajzdj27k4h3", "height": 1106, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "C603F56CAA2A2FA2CE230C42E9C9284325486F71B50E97FC0A6FEC752684A78D"}
+Updated client on baton-5 tracking baton-7 to height 7-1091
+2024-06-17T19:56:36.255892Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-2", "gas_used": 98533, "fees": "149679stake", "fee_payer": "cosmos1sw5pt4rjl9r9v4jcalrt6uz3mw720ner56p57f", "height": 1104, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "58B5A970D3A46B71BF84E4C16536D81F7B5DE3537E28142073FAA065D750CEAC"}
+Updated client on baton-2 tracking baton-5 to height 5-1107
+2024-06-17T19:56:39.015309Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-1", "gas_used": 96870, "fees": "146745stake", "fee_payer": "cosmos1a2c4qrfz7nfqmpalsj54axpknwq23d3cs30gd3", "height": 1109, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "17B7F275E6932935864A77AE1D9A9F3CECEC792ABFB9B5C84F9EBD6CC95B86F2"}
+Updated client on baton-1 tracking baton-2 to height 2-1105
+2024-06-17T19:56:42.798426Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-3", "gas_used": 96904, "fees": "146746stake", "fee_payer": "cosmos1kusx3763wdyz8f42wqehfunjrvjk8558th8lsz", "height": 1087, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "F5D37E23093B17D691542C0C01F70CDB2B9CD00D581EF64D96BC51BC4AEC348A"}
+Updated client on baton-3 tracking baton-1 to height 1-1110
+2024-06-17T19:56:46.897772Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-10", "gas_used": 98524, "fees": "149662stake", "fee_payer": "cosmos16gdac2ahuxj3g969tvvcqdmjwnh7x3kczaw55c", "height": 1081, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "9735A9A7190C15A76AA8360D863B29DE601BADD12F53A9E583BBF8BCD658016D"}
+Updated client on baton-10 tracking baton-3 to height 3-1088
+2024-06-17T19:56:50.621564Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-8", "gas_used": 98654, "fees": "149956stake", "fee_payer": "cosmos1gekj5rxj0xavxc2ygnr34gtcfdyd33slgve9rv", "height": 1072, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "CA2BDC415F357EC0EBD235695358D3DF95BB10F4F052641C7C8C3D28F036DD0E"}
+Updated client on baton-8 tracking baton-10 to height 10-1082
+2024-06-17T19:56:53.895867Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-9", "gas_used": 98534, "fees": "149680stake", "fee_payer": "cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h", "height": 1077, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "CFAC33F239FF39E37C1ED7B6D8D3F6F290E558794A2CA5C30729FD6DA081C5F8"}
+Updated client on baton-9 tracking baton-8 to height 8-1073
+Generating proof for chain baton-7 and connection connection-0
+Generating proof for chain baton-5 and connection connection-0
+Generating proof for chain baton-2 and connection connection-0
+Generating proof for chain baton-1 and connection connection-1
+Generating proof for chain baton-3 and connection connection-0
+Generating proof for chain baton-10 and connection connection-0
+Generating proof for chain baton-8 and connection connection-0
+&{1079 42E208519666AA48E80D5BB988ABF74BB049D1EBEB08FEA9577204ABD01AABAE  0 12240A222F6261746F6E2E726F757465722E4D73674163636570744C7361526573706F6E7365 [{message map[action:/baton.router.MsgAcceptLsa module:router sender:cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h]}]}
+2024-06-17T19:56:57.027196Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-9", "gas_used": 206468, "fees": "343962stake", "fee_payer": "cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h", "height": 1079, "msg_types": ["/baton.router.MsgAcceptLsa"], "tx_hash": "42E208519666AA48E80D5BB988ABF74BB049D1EBEB08FEA9577204ABD01AABAE"}
+{cosmos1a2c4qrfz7nfqmpalsj54axpknwq23d3cs30gd3 9999999997167285stake}
+relayer-1 : baton-1 : {"address":"cosmos1a2c4qrfz7nfqmpalsj54axpknwq23d3cs30gd3","balance":"9999999997167285stake"}
+{cosmos178cy6fy32pewz8kxqch7nqrt05ghgsupjhk0l5 10000000000000000stake}
+relayer-4 : baton-1 : {"address":"cosmos178cy6fy32pewz8kxqch7nqrt05ghgsupjhk0l5","balance":"10000000000000000stake"}
+{cosmos13uvzp840x7c322tvah52xqm6k2p32d2ra49l20 9999999998763845stake}
+relayer-2 : baton-1 : {"address":"cosmos13uvzp840x7c322tvah52xqm6k2p32d2ra49l20","balance":"9999999998763845stake"}
+{cosmos14pa042yp59uzdfazf50a3lts8s6x44ptp0kd5m 10000000000000000stake}
+relayer-3 : baton-1 : {"address":"cosmos14pa042yp59uzdfazf50a3lts8s6x44ptp0kd5m","balance":"10000000000000000stake"}
+{cosmos1sw5pt4rjl9r9v4jcalrt6uz3mw720ner56p57f 19999999997397905stake}
+relayer-1 : baton-2 : {"address":"cosmos1sw5pt4rjl9r9v4jcalrt6uz3mw720ner56p57f","balance":"19999999997397905stake"}
+{cosmos132592kd49ghyu4u46cnsvw4fkfxk5hj7nf06vu 9999999998793814stake}
+relayer-4 : baton-2 : {"address":"cosmos132592kd49ghyu4u46cnsvw4fkfxk5hj7nf06vu","balance":"9999999998793814stake"}
+{cosmos19y0jplu0xcrzhfxuejl0dux2qhq99leed3s3g2 10000000000000000stake}
+relayer-2 : baton-2 : {"address":"cosmos19y0jplu0xcrzhfxuejl0dux2qhq99leed3s3g2","balance":"10000000000000000stake"}
+{cosmos1pkryk3l36vr0625h9nfdje93x24q3ye4xm093m 20000000000000000stake}
+relayer-3 : baton-2 : {"address":"cosmos1pkryk3l36vr0625h9nfdje93x24q3ye4xm093m","balance":"20000000000000000stake"}
+{cosmos1kusx3763wdyz8f42wqehfunjrvjk8558th8lsz 19999999998089725stake}
+relayer-1 : baton-3 : {"address":"cosmos1kusx3763wdyz8f42wqehfunjrvjk8558th8lsz","balance":"19999999998089725stake"}
+{cosmos10yn76gxry6gaz9y2h2zwg4yyd0n9gh2pedlcgw 9999999998760670stake}
+relayer-4 : baton-3 : {"address":"cosmos10yn76gxry6gaz9y2h2zwg4yyd0n9gh2pedlcgw","balance":"9999999998760670stake"}
+{cosmos1wmre2zpmgexfmez90904rphafhpfrss4g8vhmx 9999999998799278stake}
+relayer-2 : baton-3 : {"address":"cosmos1wmre2zpmgexfmez90904rphafhpfrss4g8vhmx","balance":"9999999998799278stake"}
+{cosmos1lg7xqj0e9886re2jlv78pl9l86h58y8xlzjj06 20000000000000000stake}
+relayer-3 : baton-3 : {"address":"cosmos1lg7xqj0e9886re2jlv78pl9l86h58y8xlzjj06","balance":"20000000000000000stake"}
+{cosmos1eg05ctg5alawzw8y3gveaexw6eek3cjx8v04yy 19999999998762668stake}
+relayer-1 : baton-4 : {"address":"cosmos1eg05ctg5alawzw8y3gveaexw6eek3cjx8v04yy","balance":"19999999998762668stake"}
+{cosmos1trdjtep3dx098caznmm5x3ujtmh5sgup86c48w 10000000000000000stake}
+relayer-4 : baton-4 : {"address":"cosmos1trdjtep3dx098caznmm5x3ujtmh5sgup86c48w","balance":"10000000000000000stake"}
+{cosmos1x8hp8rl64j3ffvn42ychwxaexttd6ecj6rp3qg 20000000000000000stake}
+relayer-2 : baton-4 : {"address":"cosmos1x8hp8rl64j3ffvn42ychwxaexttd6ecj6rp3qg","balance":"20000000000000000stake"}
+{cosmos1q7lfwlm0z0yan65f304pzlnyd5xtllh3d0ygl2 20000000000000000stake}
+relayer-3 : baton-4 : {"address":"cosmos1q7lfwlm0z0yan65f304pzlnyd5xtllh3d0ygl2","balance":"20000000000000000stake"}
+{cosmos1yt5lrwnvztads9ldpae50lf0me5ajzdj27k4h3 19999999998878079stake}
+relayer-1 : baton-5 : {"address":"cosmos1yt5lrwnvztads9ldpae50lf0me5ajzdj27k4h3","balance":"19999999998878079stake"}
+{cosmos10t2dd7nave58nd3z2p4amvypywcxmurfh6vv6c 10000000000000000stake}
+relayer-2 : baton-5 : {"address":"cosmos10t2dd7nave58nd3z2p4amvypywcxmurfh6vv6c","balance":"10000000000000000stake"}
+{cosmos1y7le8xpjza3qtvv48vu8pvfljpsmqdwzn3frtc 19999999998761294stake}
+relayer-4 : baton-5 : {"address":"cosmos1y7le8xpjza3qtvv48vu8pvfljpsmqdwzn3frtc","balance":"19999999998761294stake"}
+{cosmos1hyl70rml0yhjph56k002eymvn3xakmpd62m6gc 9999999998795030stake}
+relayer-3 : baton-5 : {"address":"cosmos1hyl70rml0yhjph56k002eymvn3xakmpd62m6gc","balance":"9999999998795030stake"}
+{cosmos1a63mpu5y8dp2ve46hkg2uqg5vglg7f07arqtgt 19999999998215454stake}
+relayer-1 : baton-6 : {"address":"cosmos1a63mpu5y8dp2ve46hkg2uqg5vglg7f07arqtgt","balance":"19999999998215454stake"}
+{cosmos1p0h0qwazy40th7h8rkues3l39syzq0x0e5fqcu 10000000000000000stake}
+relayer-4 : baton-6 : {"address":"cosmos1p0h0qwazy40th7h8rkues3l39syzq0x0e5fqcu","balance":"10000000000000000stake"}
+{cosmos1jn48wftfmhsrfhn6340gfzk5u8ye9xvj00va74 9999999998763410stake}
+relayer-2 : baton-6 : {"address":"cosmos1jn48wftfmhsrfhn6340gfzk5u8ye9xvj00va74","balance":"9999999998763410stake"}
+{cosmos1ee79ctssx55lslcps6vw6wevnwqxrdu2ref9dk 20000000000000000stake}
+relayer-3 : baton-6 : {"address":"cosmos1ee79ctssx55lslcps6vw6wevnwqxrdu2ref9dk","balance":"20000000000000000stake"}
+{cosmos17fchlmvwqhtuudu2vnp7kten6nt3pa5m2zsqer 19999999999137029stake}
+relayer-1 : baton-7 : {"address":"cosmos17fchlmvwqhtuudu2vnp7kten6nt3pa5m2zsqer","balance":"19999999999137029stake"}
+{cosmos1yv42k4qjqgdgvd6rdmnygvxeturzsa00jpa6se 10000000000000000stake}
+relayer-4 : baton-7 : {"address":"cosmos1yv42k4qjqgdgvd6rdmnygvxeturzsa00jpa6se","balance":"10000000000000000stake"}
+{cosmos10e55gk4gxcm35s8x45rmyln8h2zxsu36q7r8vw 19999999998799549stake}
+relayer-2 : baton-7 : {"address":"cosmos10e55gk4gxcm35s8x45rmyln8h2zxsu36q7r8vw","balance":"19999999998799549stake"}
+{cosmos197sm46f2g6m7xaex7ma3hdq8c2rnphc7nsddgl 19999999998761879stake}
+relayer-3 : baton-7 : {"address":"cosmos197sm46f2g6m7xaex7ma3hdq8c2rnphc7nsddgl","balance":"19999999998761879stake"}
+{cosmos1gekj5rxj0xavxc2ygnr34gtcfdyd33slgve9rv 9999999996311935stake}
+relayer-1 : baton-8 : {"address":"cosmos1gekj5rxj0xavxc2ygnr34gtcfdyd33slgve9rv","balance":"9999999996311935stake"}
+{cosmos1th64323689v0pjnmcg6q8pcpu5h75cw779escw 10000000000000000stake}
+relayer-4 : baton-8 : {"address":"cosmos1th64323689v0pjnmcg6q8pcpu5h75cw779escw","balance":"10000000000000000stake"}
+{cosmos18u4xfu2aegf60q4w4tgdhus9clqlud9903jmuv 10000000000000000stake}
+relayer-2 : baton-8 : {"address":"cosmos18u4xfu2aegf60q4w4tgdhus9clqlud9903jmuv","balance":"10000000000000000stake"}
+{cosmos1lcnre6cjkg87crt9c5csz5npvktgewr8t7y3l6 9999999998793515stake}
+relayer-3 : baton-8 : {"address":"cosmos1lcnre6cjkg87crt9c5csz5npvktgewr8t7y3l6","balance":"9999999998793515stake"}
+{cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h 19999999995263917stake}
+relayer-1 : baton-9 : {"address":"cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h","balance":"19999999995263917stake"}
+{cosmos14juvhtdfnhl39zzvafudp6qlzsva4e0c5ea0hx 10000000000000000stake}
+relayer-4 : baton-9 : {"address":"cosmos14juvhtdfnhl39zzvafudp6qlzsva4e0c5ea0hx","balance":"10000000000000000stake"}
+{cosmos1jzg4rtkwjrz38t3ncuerczgrt6uzut5a2dl8kc 20000000000000000stake}
+relayer-2 : baton-9 : {"address":"cosmos1jzg4rtkwjrz38t3ncuerczgrt6uzut5a2dl8kc","balance":"20000000000000000stake"}
+{cosmos1tsprzqxrqur8c35yd6ckf4v5zj2adjrfp2v98p 20000000000000000stake}
+relayer-3 : baton-9 : {"address":"cosmos1tsprzqxrqur8c35yd6ckf4v5zj2adjrfp2v98p","balance":"20000000000000000stake"}
+{cosmos16gdac2ahuxj3g969tvvcqdmjwnh7x3kczaw55c 19999999997814918stake}
+relayer-1 : baton-10 : {"address":"cosmos16gdac2ahuxj3g969tvvcqdmjwnh7x3kczaw55c","balance":"19999999997814918stake"}
+{cosmos1nvxhymgqnc4pvahq75d0f3364tpnwmwj0ljegd 20000000000000000stake}
+relayer-2 : baton-10 : {"address":"cosmos1nvxhymgqnc4pvahq75d0f3364tpnwmwj0ljegd","balance":"20000000000000000stake"}
+{cosmos1huvrrjfr68t580lf2vpayaxpq7n6kgz23k2jgg 19999999998795230stake}
+relayer-4 : baton-10 : {"address":"cosmos1huvrrjfr68t580lf2vpayaxpq7n6kgz23k2jgg","balance":"19999999998795230stake"}
+{cosmos1shug8856yu6rf7sdeegxje5c5f29ay79ze3sxk 9999999998762255stake}
+relayer-3 : baton-10 : {"address":"cosmos1shug8856yu6rf7sdeegxje5c5f29ay79ze3sxk","balance":"9999999998762255stake"}
+Total stake: 599999999962388684
+TX Count for event receives on chain baton-8 is 0
+TX Count for event acknowledgments on chain baton-5 is 0
+TX Count for event receives on chain baton-6 is 0
+TX Count for event sends on chain baton-7 is 0
+TX Count for event receives on chain baton-2 is 0
+TX Count for event sends on chain baton-4 is 0
+TX Count for event receives on chain baton-1 is 0
+TX Count for event receives on chain baton-3 is 0
+TX Count for event receives on chain baton-10 is 0
+TX Count for event updates on chain baton-9 is 11
+TX Count for event acknowledgments on chain baton-8 is 0
+TX Count for event acknowledgments on chain baton-6 is 0
+TX Count for event acknowledgments on chain baton-2 is 0
+TX Count for event sends on chain baton-5 is 0
+TX Count for event acknowledgments on chain baton-1 is 0
+TX Count for event receives on chain baton-9 is 0
+TX Count for event acknowledgments on chain baton-10 is 0
+TX Count for event acknowledgments on chain baton-3 is 0
+TX Count for event updates on chain baton-4 is 4
+TX Count for event updates on chain baton-7 is 11
+TX Count for event sends on chain baton-8 is 0
+TX Count for event acknowledgments on chain baton-9 is 0
+TX Count for event sends on chain baton-2 is 0
+TX Count for event sends on chain baton-6 is 0
+TX Count for event sends on chain baton-1 is 0
+TX Count for event receives on chain baton-4 is 0
+TX Count for event sends on chain baton-3 is 0
+TX Count for event sends on chain baton-10 is 0
+TX Count for event receives on chain baton-7 is 0
+TX Count for event updates on chain baton-5 is 13
+TX Count for event sends on chain baton-9 is 0
+TX Count for event acknowledgments on chain baton-4 is 0
+TX Count for event updates on chain baton-8 is 22
+TX Count for event acknowledgments on chain baton-7 is 0
+TX Count for event updates on chain baton-6 is 9
+TX Count for event receives on chain baton-5 is 0
+TX Count for event updates on chain baton-2 is 15
+TX Count for event updates on chain baton-1 is 17
+TX Count for event updates on chain baton-3 is 19
+TX Count for event updates on chain baton-10 is 21
+Total TXs: Recv = 0, Send = 0, Ack = 0, Update = 142, Total = 142
+Searching path baton-8, baton-10
+Searching path baton-10, baton-3
+Searching path baton-3, baton-1
+Searching path baton-1, baton-2
+Searching path baton-2, baton-5
+Searching path baton-5, baton-7
+Searching path baton-7, baton-6
+New Path: baton-9:cl(07-tendermint-1):co(connection-0) -> baton-4:cl(07-tendermint-1):co(connection-0)
+2024-06-17T19:57:09.453777Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-9", "gas_used": 61531, "fees": "83147stake", "fee_payer": "cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h", "height": 1087, "msg_types": ["/baton.router.MsgStoreLsa"], "tx_hash": "D1185E35A7A2822D4F0277F31D29AA9D999D21A9C02BBDF89CC9B80D33F68A78"}
+&{1087 D1185E35A7A2822D4F0277F31D29AA9D999D21A9C02BBDF89CC9B80D33F68A78  0 12230A212F6261746F6E2E726F757465722E4D736753746F72654C7361526573706F6E7365 [{message map[action:/baton.router.MsgStoreLsa module:router sender:cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h]}]}
+2024-06-17T19:57:11.949447Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-4", "gas_used": 63993, "fees": "87579stake", "fee_payer": "cosmos1eg05ctg5alawzw8y3gveaexw6eek3cjx8v04yy", "height": 1122, "msg_types": ["/baton.router.MsgStoreLsa"], "tx_hash": "0E0D03B8DD22A8EFC082D9A9A67AB3B227CFC8844F928C152B7625913E1AB3A4"}
+&{1122 0E0D03B8DD22A8EFC082D9A9A67AB3B227CFC8844F928C152B7625913E1AB3A4  0 12230A212F6261746F6E2E726F757465722E4D736753746F72654C7361526573706F6E7365 [{message map[action:/baton.router.MsgStoreLsa module:router sender:cosmos1eg05ctg5alawzw8y3gveaexw6eek3cjx8v04yy]}]}
+Forward Hops: {link9 baton-8 07-tendermint-3 connection-0  [] 0}
+Forward Hops: {link9 baton-10 07-tendermint-2 connection-0  [] 0}
+Forward Hops: {link9 baton-3 07-tendermint-3 connection-0  [] 0}
+Forward Hops: {link9 baton-1 07-tendermint-3 connection-1  [] 0}
+Forward Hops: {link9 baton-2 07-tendermint-3 connection-0  [] 0}
+Forward Hops: {link9 baton-5 07-tendermint-3 connection-0  [] 0}
+Forward Hops: {link9 baton-7 07-tendermint-3 connection-0  [] 0}
+Forward Hops: {link9 baton-6 07-tendermint-3 connection-1  [] 0}
+CHAN PATH: [[{"chain_id": "baton-9", "client_id": "07-tendermint-1", "connection_id": "connection-0", "kv_proof_height": "8-1073", "consensus_height": "8-1073"}, {"chain_id": "baton-8", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "9-1043", "consensus_height": "9-1043"}] [{"chain_id": "baton-8", "client_id": "07-tendermint-3", "connection_id": "connection-0", "kv_proof_height": "10-1082", "consensus_height": "10-1082"}, {"chain_id": "baton-10", "client_id": "07-tendermint-3", "connection_id": "connection-1", "kv_proof_height": "8-1042", "consensus_height": "8-1042"}] [{"chain_id": "baton-10", "client_id": "07-tendermint-2", "connection_id": "connection-0", "kv_proof_height": "3-1088", "consensus_height": "3-1088"}, {"chain_id": "baton-3", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "10-1056", "consensus_height": "10-1056"}] [{"chain_id": "baton-3", "client_id": "07-tendermint-3", "connection_id": "connection-0", "kv_proof_height": "1-1110", "consensus_height": "1-1110"}, {"chain_id": "baton-1", "client_id": "07-tendermint-1", "connection_id": "connection-0", "kv_proof_height": "3-1066", "consensus_height": "3-1066"}] [{"chain_id": "baton-1", "client_id": "07-tendermint-3", "connection_id": "connection-1", "kv_proof_height": "2-1105", "consensus_height": "2-1105"}, {"chain_id": "baton-2", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "1-1092", "consensus_height": "1-1092"}] [{"chain_id": "baton-2", "client_id": "07-tendermint-3", "connection_id": "connection-0", "kv_proof_height": "5-1107", "consensus_height": "5-1107"}, {"chain_id": "baton-5", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "2-1091", "consensus_height": "2-1091"}] [{"chain_id": "baton-5", "client_id": "07-tendermint-3", "connection_id": "connection-0", "kv_proof_height": "7-1091", "consensus_height": "7-1091"}, {"chain_id": "baton-7", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "5-1097", "consensus_height": "5-1097"}] [{"chain_id": "baton-7", "client_id": "07-tendermint-3", "connection_id": "connection-0", "kv_proof_height": "6-1088", "consensus_height": "6-1088"}, {"chain_id": "baton-6", "client_id": "07-tendermint-1", "connection_id": "connection-0", "kv_proof_height": "7-1085", "consensus_height": "7-1085"}] [{"chain_id": "baton-6", "client_id": "07-tendermint-3", "connection_id": "connection-1", "kv_proof_height": "4-115", "consensus_height": "4-115"}, {"chain_id": "baton-4", "client_id": "07-tendermint-1", "connection_id": "connection-0", "kv_proof_height": "6-118", "consensus_height": "6-118"}]]
+2024-06-17T19:57:14.985588Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-8", "gas_used": 98470, "fees": "149625stake", "fee_payer": "cosmos1gekj5rxj0xavxc2ygnr34gtcfdyd33slgve9rv", "height": 1087, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "00C1B7A7C71066BC77DCA858AF8A617895155538E3033976218FFAA92A389179"}
+Updated client on baton-8 tracking baton-9 to height 9-1089
+2024-06-17T19:57:18.567662Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-10", "gas_used": 98573, "fees": "149751stake", "fee_payer": "cosmos16gdac2ahuxj3g969tvvcqdmjwnh7x3kczaw55c", "height": 1101, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "CD8026E725A9EE9B7DD559C75EA4E9D6007BAC2A10652521BFC16B02CC51FEDA"}
+Updated client on baton-10 tracking baton-8 to height 8-1088
+2024-06-17T19:57:21.931637Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-3", "gas_used": 98727, "fees": "150028stake", "fee_payer": "cosmos1kusx3763wdyz8f42wqehfunjrvjk8558th8lsz", "height": 1111, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "4F3CF2BC70B90569183AE5BDDCFB600934A5B3F6061A61AB196D3CF31C4ACD2B"}
+Updated client on baton-3 tracking baton-10 to height 10-1102
+2024-06-17T19:57:24.747349Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-1", "gas_used": 98431, "fees": "149554stake", "fee_payer": "cosmos1a2c4qrfz7nfqmpalsj54axpknwq23d3cs30gd3", "height": 1138, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "28B8C55B56B8D55EC6F753BCFD2E384E0810D44CD40FFE910E85DA635970B346"}
+Updated client on baton-1 tracking baton-3 to height 3-1112
+2024-06-17T19:57:28.555988Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-2", "gas_used": 96873, "fees": "146691stake", "fee_payer": "cosmos1sw5pt4rjl9r9v4jcalrt6uz3mw720ner56p57f", "height": 1137, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "819AE54FC1A5CAC1936A12683D72B7B1F2A8AD98767958D5EA836EA8896593F6"}
+Updated client on baton-2 tracking baton-1 to height 1-1139
+2024-06-17T19:57:31.522815Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-5", "gas_used": 96913, "fees": "146763stake", "fee_payer": "cosmos1yt5lrwnvztads9ldpae50lf0me5ajzdj27k4h3", "height": 1143, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "C168CF23D9C8989F2E3B60D5825328A7927459E0FE957317D7FA8DC9C731FC54"}
+Updated client on baton-5 tracking baton-2 to height 2-1138
+2024-06-17T19:57:35.209080Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-7", "gas_used": 98514, "fees": "149644stake", "fee_payer": "cosmos17fchlmvwqhtuudu2vnp7kten6nt3pa5m2zsqer", "height": 1130, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "A37877283949A0A99E221CDC3D30FE3FA980A8BB5A5348C67B06BDBD36CBC893"}
+Updated client on baton-7 tracking baton-5 to height 5-1144
+2024-06-17T19:57:38.253576Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-6", "gas_used": 98523, "fees": "149661stake", "fee_payer": "cosmos1a63mpu5y8dp2ve46hkg2uqg5vglg7f07arqtgt", "height": 1132, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "E1FCA16E1264C42DA6B343B757257A2D3F03CE2CCDE6118ED3D06D683B71EE8B"}
+Updated client on baton-6 tracking baton-7 to height 7-1131
+2024-06-17T19:57:40.914540Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-4", "gas_used": 98608, "fees": "149814stake", "fee_payer": "cosmos1eg05ctg5alawzw8y3gveaexw6eek3cjx8v04yy", "height": 1140, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "D386D51DD4E42E658B686C85AFBDC882A2A4D820EB63172EC456CC33FFA16982"}
+Updated client on baton-4 tracking baton-6 to height 6-1133
+Generating proof for chain baton-8 and connection connection-1
+Generating proof for chain baton-10 and connection connection-1
+Generating proof for chain baton-3 and connection connection-1
+Generating proof for chain baton-1 and connection connection-0
+Generating proof for chain baton-2 and connection connection-1
+Generating proof for chain baton-5 and connection connection-1
+Generating proof for chain baton-7 and connection connection-1
+Generating proof for chain baton-6 and connection connection-0
+&{1142 1BDBB01E911E5C84DEBF51A75F675DEE20DF09C70DF288223A06120BBD0F80EF  0 12240A222F6261746F6E2E726F757465722E4D73674163636570744C7361526573706F6E7365 [{message map[action:/baton.router.MsgAcceptLsa module:router sender:cosmos1eg05ctg5alawzw8y3gveaexw6eek3cjx8v04yy]}]}
+2024-06-17T19:57:44.300110Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-4", "gas_used": 221966, "fees": "371858stake", "fee_payer": "cosmos1eg05ctg5alawzw8y3gveaexw6eek3cjx8v04yy", "height": 1142, "msg_types": ["/baton.router.MsgAcceptLsa"], "tx_hash": "1BDBB01E911E5C84DEBF51A75F675DEE20DF09C70DF288223A06120BBD0F80EF"}
+CHAN PATH: [[{"chain_id": "baton-4", "client_id": "07-tendermint-1", "connection_id": "connection-0", "kv_proof_height": "6-1133", "consensus_height": "6-1133"}, {"chain_id": "baton-6", "client_id": "07-tendermint-3", "connection_id": "connection-1", "kv_proof_height": "4-115", "consensus_height": "4-115"}] [{"chain_id": "baton-6", "client_id": "07-tendermint-1", "connection_id": "connection-0", "kv_proof_height": "7-1131", "consensus_height": "7-1131"}, {"chain_id": "baton-7", "client_id": "07-tendermint-3", "connection_id": "connection-0", "kv_proof_height": "6-1088", "consensus_height": "6-1088"}] [{"chain_id": "baton-7", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "5-1144", "consensus_height": "5-1144"}, {"chain_id": "baton-5", "client_id": "07-tendermint-3", "connection_id": "connection-0", "kv_proof_height": "7-1091", "consensus_height": "7-1091"}] [{"chain_id": "baton-5", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "2-1138", "consensus_height": "2-1138"}, {"chain_id": "baton-2", "client_id": "07-tendermint-3", "connection_id": "connection-0", "kv_proof_height": "5-1107", "consensus_height": "5-1107"}] [{"chain_id": "baton-2", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "1-1139", "consensus_height": "1-1139"}, {"chain_id": "baton-1", "client_id": "07-tendermint-3", "connection_id": "connection-1", "kv_proof_height": "2-1105", "consensus_height": "2-1105"}] [{"chain_id": "baton-1", "client_id": "07-tendermint-1", "connection_id": "connection-0", "kv_proof_height": "3-1112", "consensus_height": "3-1112"}, {"chain_id": "baton-3", "client_id": "07-tendermint-3", "connection_id": "connection-0", "kv_proof_height": "1-1110", "consensus_height": "1-1110"}] [{"chain_id": "baton-3", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "10-1102", "consensus_height": "10-1102"}, {"chain_id": "baton-10", "client_id": "07-tendermint-2", "connection_id": "connection-0", "kv_proof_height": "3-1088", "consensus_height": "3-1088"}] [{"chain_id": "baton-10", "client_id": "07-tendermint-3", "connection_id": "connection-1", "kv_proof_height": "8-1088", "consensus_height": "8-1088"}, {"chain_id": "baton-8", "client_id": "07-tendermint-3", "connection_id": "connection-0", "kv_proof_height": "10-1082", "consensus_height": "10-1082"}] [{"chain_id": "baton-8", "client_id": "07-tendermint-2", "connection_id": "connection-1", "kv_proof_height": "9-1089", "consensus_height": "9-1089"}, {"chain_id": "baton-9", "client_id": "07-tendermint-1", "connection_id": "connection-0", "kv_proof_height": "8-1073", "consensus_height": "8-1073"}]]
+2024-06-17T19:57:46.132201Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-6", "gas_used": 98528, "fees": "149670stake", "fee_payer": "cosmos1a63mpu5y8dp2ve46hkg2uqg5vglg7f07arqtgt", "height": 1137, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "199F16451A98783FFDEFC1A2AA103F9C523C5676F1D25DF96ED948CA53E2A356"}
+Updated client on baton-6 tracking baton-4 to height 4-1142
+2024-06-17T19:57:49.301588Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-7", "gas_used": 98654, "fees": "149896stake", "fee_payer": "cosmos17fchlmvwqhtuudu2vnp7kten6nt3pa5m2zsqer", "height": 1139, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "EDC0F71E166E6AC5B935281AADD884EEFF66B18356744A9DDD36F99573CBC303"}
+Updated client on baton-7 tracking baton-6 to height 6-1138
+2024-06-17T19:57:53.678874Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-5", "gas_used": 98513, "fees": "149643stake", "fee_payer": "cosmos1yt5lrwnvztads9ldpae50lf0me5ajzdj27k4h3", "height": 1157, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "30525D1D92D2E729E5263BBAE47141F36905C4F4D56D00ECFFED2937432C6376"}
+Updated client on baton-5 tracking baton-7 to height 7-1140
+2024-06-17T19:57:56.570114Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-2", "gas_used": 98523, "fees": "149661stake", "fee_payer": "cosmos1sw5pt4rjl9r9v4jcalrt6uz3mw720ner56p57f", "height": 1155, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "0C0B35562C1E78DCE771380802E2A6AF167879DCA456CB48A679E909C657FE98"}
+Updated client on baton-2 tracking baton-5 to height 5-1158
+2024-06-17T19:58:00.382910Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-1", "gas_used": 96880, "fees": "146763stake", "fee_payer": "cosmos1a2c4qrfz7nfqmpalsj54axpknwq23d3cs30gd3", "height": 1161, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "B14ACC7CD0B8CC02E696CF1698B8E182E6658599738064897FA190A5E0E9C96D"}
+Updated client on baton-1 tracking baton-2 to height 2-1156
+2024-06-17T19:58:03.805255Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-3", "gas_used": 96903, "fees": "146745stake", "fee_payer": "cosmos1kusx3763wdyz8f42wqehfunjrvjk8558th8lsz", "height": 1137, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "C9AEFD76260A5779F56F50CFDD6352928B88912181E46DB59ADD3AD3BFEC7BA0"}
+Updated client on baton-3 tracking baton-1 to height 1-1162
+2024-06-17T19:58:07.467406Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-10", "gas_used": 98544, "fees": "149698stake", "fee_payer": "cosmos16gdac2ahuxj3g969tvvcqdmjwnh7x3kczaw55c", "height": 1131, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "E877CA08F99232E8A73B708CEE80CB2816D34F713CB8BC2C3E940431D268F340"}
+Updated client on baton-10 tracking baton-3 to height 3-1138
+2024-06-17T19:58:10.699497Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-8", "gas_used": 98625, "fees": "149904stake", "fee_payer": "cosmos1gekj5rxj0xavxc2ygnr34gtcfdyd33slgve9rv", "height": 1121, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "A3653A1EB31120A41C67C54BA1F41687C961E9E4286A6123FA6070FDB7DCA3B5"}
+Updated client on baton-8 tracking baton-10 to height 10-1132
+2024-06-17T19:58:14.650528Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-9", "gas_used": 98523, "fees": "149661stake", "fee_payer": "cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h", "height": 1128, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "DE6E5558C592D6F5FAA96BB851DD524D41908126F2935EBF8E46E2856749C045"}
+Updated client on baton-9 tracking baton-8 to height 8-1122
+Generating proof for chain baton-6 and connection connection-1
+Generating proof for chain baton-7 and connection connection-0
+Generating proof for chain baton-5 and connection connection-0
+Generating proof for chain baton-2 and connection connection-0
+Generating proof for chain baton-1 and connection connection-1
+Generating proof for chain baton-3 and connection connection-0
+Generating proof for chain baton-10 and connection connection-0
+Generating proof for chain baton-8 and connection connection-0
+2024-06-17T19:58:17.642019Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-9", "gas_used": 226565, "fees": "380136stake", "fee_payer": "cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h", "height": 1130, "msg_types": ["/baton.router.MsgAcceptLsa"], "tx_hash": "95C247866A7B37F07EB33A85F34E8FD8BD4C349D998AB901DF8F2D9A8E684AE7"}
+&{1130 95C247866A7B37F07EB33A85F34E8FD8BD4C349D998AB901DF8F2D9A8E684AE7  0 12240A222F6261746F6E2E726F757465722E4D73674163636570744C7361526573706F6E7365 [{message map[action:/baton.router.MsgAcceptLsa module:router sender:cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h]}]}
+{cosmos1a2c4qrfz7nfqmpalsj54axpknwq23d3cs30gd3 9999999996870968stake}
+relayer-1 : baton-1 : {"address":"cosmos1a2c4qrfz7nfqmpalsj54axpknwq23d3cs30gd3","balance":"9999999996870968stake"}
+{cosmos178cy6fy32pewz8kxqch7nqrt05ghgsupjhk0l5 10000000000000000stake}
+relayer-4 : baton-1 : {"address":"cosmos178cy6fy32pewz8kxqch7nqrt05ghgsupjhk0l5","balance":"10000000000000000stake"}
+{cosmos13uvzp840x7c322tvah52xqm6k2p32d2ra49l20 9999999998763845stake}
+relayer-2 : baton-1 : {"address":"cosmos13uvzp840x7c322tvah52xqm6k2p32d2ra49l20","balance":"9999999998763845stake"}
+{cosmos14pa042yp59uzdfazf50a3lts8s6x44ptp0kd5m 10000000000000000stake}
+relayer-3 : baton-1 : {"address":"cosmos14pa042yp59uzdfazf50a3lts8s6x44ptp0kd5m","balance":"10000000000000000stake"}
+{cosmos1sw5pt4rjl9r9v4jcalrt6uz3mw720ner56p57f 19999999997101553stake}
+relayer-1 : baton-2 : {"address":"cosmos1sw5pt4rjl9r9v4jcalrt6uz3mw720ner56p57f","balance":"19999999997101553stake"}
+{cosmos132592kd49ghyu4u46cnsvw4fkfxk5hj7nf06vu 9999999998793814stake}
+relayer-4 : baton-2 : {"address":"cosmos132592kd49ghyu4u46cnsvw4fkfxk5hj7nf06vu","balance":"9999999998793814stake"}
+{cosmos19y0jplu0xcrzhfxuejl0dux2qhq99leed3s3g2 10000000000000000stake}
+relayer-2 : baton-2 : {"address":"cosmos19y0jplu0xcrzhfxuejl0dux2qhq99leed3s3g2","balance":"10000000000000000stake"}
+{cosmos1pkryk3l36vr0625h9nfdje93x24q3ye4xm093m 20000000000000000stake}
+relayer-3 : baton-2 : {"address":"cosmos1pkryk3l36vr0625h9nfdje93x24q3ye4xm093m","balance":"20000000000000000stake"}
+{cosmos1kusx3763wdyz8f42wqehfunjrvjk8558th8lsz 19999999997792952stake}
+relayer-1 : baton-3 : {"address":"cosmos1kusx3763wdyz8f42wqehfunjrvjk8558th8lsz","balance":"19999999997792952stake"}
+{cosmos10yn76gxry6gaz9y2h2zwg4yyd0n9gh2pedlcgw 9999999998760670stake}
+relayer-4 : baton-3 : {"address":"cosmos10yn76gxry6gaz9y2h2zwg4yyd0n9gh2pedlcgw","balance":"9999999998760670stake"}
+{cosmos1wmre2zpmgexfmez90904rphafhpfrss4g8vhmx 9999999998799278stake}
+relayer-2 : baton-3 : {"address":"cosmos1wmre2zpmgexfmez90904rphafhpfrss4g8vhmx","balance":"9999999998799278stake"}
+{cosmos1lg7xqj0e9886re2jlv78pl9l86h58y8xlzjj06 20000000000000000stake}
+relayer-3 : baton-3 : {"address":"cosmos1lg7xqj0e9886re2jlv78pl9l86h58y8xlzjj06","balance":"20000000000000000stake"}
+{cosmos1eg05ctg5alawzw8y3gveaexw6eek3cjx8v04yy 19999999998153417stake}
+relayer-1 : baton-4 : {"address":"cosmos1eg05ctg5alawzw8y3gveaexw6eek3cjx8v04yy","balance":"19999999998153417stake"}
+{cosmos1trdjtep3dx098caznmm5x3ujtmh5sgup86c48w 10000000000000000stake}
+relayer-4 : baton-4 : {"address":"cosmos1trdjtep3dx098caznmm5x3ujtmh5sgup86c48w","balance":"10000000000000000stake"}
+{cosmos1x8hp8rl64j3ffvn42ychwxaexttd6ecj6rp3qg 20000000000000000stake}
+relayer-2 : baton-4 : {"address":"cosmos1x8hp8rl64j3ffvn42ychwxaexttd6ecj6rp3qg","balance":"20000000000000000stake"}
+{cosmos1q7lfwlm0z0yan65f304pzlnyd5xtllh3d0ygl2 20000000000000000stake}
+relayer-3 : baton-4 : {"address":"cosmos1q7lfwlm0z0yan65f304pzlnyd5xtllh3d0ygl2","balance":"20000000000000000stake"}
+{cosmos1yt5lrwnvztads9ldpae50lf0me5ajzdj27k4h3 19999999998581673stake}
+relayer-1 : baton-5 : {"address":"cosmos1yt5lrwnvztads9ldpae50lf0me5ajzdj27k4h3","balance":"19999999998581673stake"}
+{cosmos1y7le8xpjza3qtvv48vu8pvfljpsmqdwzn3frtc 19999999998761294stake}
+relayer-4 : baton-5 : {"address":"cosmos1y7le8xpjza3qtvv48vu8pvfljpsmqdwzn3frtc","balance":"19999999998761294stake"}
+{cosmos10t2dd7nave58nd3z2p4amvypywcxmurfh6vv6c 10000000000000000stake}
+relayer-2 : baton-5 : {"address":"cosmos10t2dd7nave58nd3z2p4amvypywcxmurfh6vv6c","balance":"10000000000000000stake"}
+{cosmos1hyl70rml0yhjph56k002eymvn3xakmpd62m6gc 9999999998795030stake}
+relayer-3 : baton-5 : {"address":"cosmos1hyl70rml0yhjph56k002eymvn3xakmpd62m6gc","balance":"9999999998795030stake"}
+{cosmos1a63mpu5y8dp2ve46hkg2uqg5vglg7f07arqtgt 19999999997916123stake}
+relayer-1 : baton-6 : {"address":"cosmos1a63mpu5y8dp2ve46hkg2uqg5vglg7f07arqtgt","balance":"19999999997916123stake"}
+{cosmos17fchlmvwqhtuudu2vnp7kten6nt3pa5m2zsqer 19999999998837489stake}
+relayer-1 : baton-7 : {"address":"cosmos17fchlmvwqhtuudu2vnp7kten6nt3pa5m2zsqer","balance":"19999999998837489stake"}
+{cosmos1jn48wftfmhsrfhn6340gfzk5u8ye9xvj00va74 9999999998763410stake}
+relayer-2 : baton-6 : {"address":"cosmos1jn48wftfmhsrfhn6340gfzk5u8ye9xvj00va74","balance":"9999999998763410stake"}
+{cosmos1p0h0qwazy40th7h8rkues3l39syzq0x0e5fqcu 10000000000000000stake}
+relayer-4 : baton-6 : {"address":"cosmos1p0h0qwazy40th7h8rkues3l39syzq0x0e5fqcu","balance":"10000000000000000stake"}
+{cosmos1ee79ctssx55lslcps6vw6wevnwqxrdu2ref9dk 20000000000000000stake}
+relayer-3 : baton-6 : {"address":"cosmos1ee79ctssx55lslcps6vw6wevnwqxrdu2ref9dk","balance":"20000000000000000stake"}
+{cosmos1gekj5rxj0xavxc2ygnr34gtcfdyd33slgve9rv 9999999996012406stake}
+relayer-1 : baton-8 : {"address":"cosmos1gekj5rxj0xavxc2ygnr34gtcfdyd33slgve9rv","balance":"9999999996012406stake"}
+{cosmos10e55gk4gxcm35s8x45rmyln8h2zxsu36q7r8vw 19999999998799549stake}
+relayer-2 : baton-7 : {"address":"cosmos10e55gk4gxcm35s8x45rmyln8h2zxsu36q7r8vw","balance":"19999999998799549stake"}
+{cosmos1yv42k4qjqgdgvd6rdmnygvxeturzsa00jpa6se 10000000000000000stake}
+relayer-4 : baton-7 : {"address":"cosmos1yv42k4qjqgdgvd6rdmnygvxeturzsa00jpa6se","balance":"10000000000000000stake"}
+{cosmos197sm46f2g6m7xaex7ma3hdq8c2rnphc7nsddgl 19999999998761879stake}
+relayer-3 : baton-7 : {"address":"cosmos197sm46f2g6m7xaex7ma3hdq8c2rnphc7nsddgl","balance":"19999999998761879stake"}
+{cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h 19999999994650973stake}
+relayer-1 : baton-9 : {"address":"cosmos1gjkrxcy33y3mz2rzphj6eq876tjmharkjcc77h","balance":"19999999994650973stake"}
+{cosmos18u4xfu2aegf60q4w4tgdhus9clqlud9903jmuv 10000000000000000stake}
+relayer-2 : baton-8 : {"address":"cosmos18u4xfu2aegf60q4w4tgdhus9clqlud9903jmuv","balance":"10000000000000000stake"}
+{cosmos1th64323689v0pjnmcg6q8pcpu5h75cw779escw 10000000000000000stake}
+relayer-4 : baton-8 : {"address":"cosmos1th64323689v0pjnmcg6q8pcpu5h75cw779escw","balance":"10000000000000000stake"}
+{cosmos1lcnre6cjkg87crt9c5csz5npvktgewr8t7y3l6 9999999998793515stake}
+relayer-3 : baton-8 : {"address":"cosmos1lcnre6cjkg87crt9c5csz5npvktgewr8t7y3l6","balance":"9999999998793515stake"}
+{cosmos16gdac2ahuxj3g969tvvcqdmjwnh7x3kczaw55c 19999999997515469stake}
+relayer-1 : baton-10 : {"address":"cosmos16gdac2ahuxj3g969tvvcqdmjwnh7x3kczaw55c","balance":"19999999997515469stake"}
+{cosmos1jzg4rtkwjrz38t3ncuerczgrt6uzut5a2dl8kc 20000000000000000stake}
+relayer-2 : baton-9 : {"address":"cosmos1jzg4rtkwjrz38t3ncuerczgrt6uzut5a2dl8kc","balance":"20000000000000000stake"}
+{cosmos14juvhtdfnhl39zzvafudp6qlzsva4e0c5ea0hx 10000000000000000stake}
+relayer-4 : baton-9 : {"address":"cosmos14juvhtdfnhl39zzvafudp6qlzsva4e0c5ea0hx","balance":"10000000000000000stake"}
+{cosmos1tsprzqxrqur8c35yd6ckf4v5zj2adjrfp2v98p 20000000000000000stake}
+relayer-3 : baton-9 : {"address":"cosmos1tsprzqxrqur8c35yd6ckf4v5zj2adjrfp2v98p","balance":"20000000000000000stake"}
+{cosmos1nvxhymgqnc4pvahq75d0f3364tpnwmwj0ljegd 20000000000000000stake}
+relayer-2 : baton-10 : {"address":"cosmos1nvxhymgqnc4pvahq75d0f3364tpnwmwj0ljegd","balance":"20000000000000000stake"}
+{cosmos1huvrrjfr68t580lf2vpayaxpq7n6kgz23k2jgg 19999999998795230stake}
+relayer-4 : baton-10 : {"address":"cosmos1huvrrjfr68t580lf2vpayaxpq7n6kgz23k2jgg","balance":"19999999998795230stake"}
+{cosmos1shug8856yu6rf7sdeegxje5c5f29ay79ze3sxk 9999999998762255stake}
+relayer-3 : baton-10 : {"address":"cosmos1shug8856yu6rf7sdeegxje5c5f29ay79ze3sxk","balance":"9999999998762255stake"}
+Total stake: 599999999958782792
+TX Count for event receives on chain baton-9 is 0
+TX Count for event receives on chain baton-8 is 0
+TX Count for event receives on chain baton-2 is 0
+TX Count for event receives on chain baton-5 is 0
+TX Count for event sends on chain baton-4 is 0
+TX Count for event receives on chain baton-7 is 0
+TX Count for event acknowledgments on chain baton-6 is 0
+TX Count for event receives on chain baton-10 is 0
+TX Count for event receives on chain baton-3 is 0
+TX Count for event acknowledgments on chain baton-9 is 0
+TX Count for event acknowledgments on chain baton-8 is 0
+TX Count for event updates on chain baton-1 is 19
+TX Count for event acknowledgments on chain baton-7 is 0
+TX Count for event sends on chain baton-6 is 0
+TX Count for event acknowledgments on chain baton-5 is 0
+TX Count for event acknowledgments on chain baton-2 is 0
+TX Count for event acknowledgments on chain baton-3 is 0
+TX Count for event acknowledgments on chain baton-10 is 0
+TX Count for event updates on chain baton-4 is 5
+TX Count for event sends on chain baton-9 is 0
+TX Count for event sends on chain baton-8 is 0
+TX Count for event receives on chain baton-1 is 0
+TX Count for event sends on chain baton-2 is 0
+TX Count for event sends on chain baton-7 is 0
+TX Count for event sends on chain baton-5 is 0
+TX Count for event receives on chain baton-4 is 0
+TX Count for event sends on chain baton-3 is 0
+TX Count for event sends on chain baton-10 is 0
+TX Count for event updates on chain baton-6 is 11
+TX Count for event updates on chain baton-9 is 12
+TX Count for event acknowledgments on chain baton-1 is 0
+TX Count for event acknowledgments on chain baton-4 is 0
+TX Count for event receives on chain baton-6 is 0
+TX Count for event updates on chain baton-8 is 24
+TX Count for event updates on chain baton-7 is 13
+TX Count for event updates on chain baton-5 is 15
+TX Count for event updates on chain baton-2 is 17
+TX Count for event sends on chain baton-1 is 0
+TX Count for event updates on chain baton-3 is 21
+TX Count for event updates on chain baton-10 is 23
+Total TXs: Recv = 0, Send = 0, Ack = 0, Update = 160, Total = 160

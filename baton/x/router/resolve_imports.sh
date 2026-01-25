@@ -1,0 +1,1 @@
+sed -i 's-"baton/-"github.com/sdavidson1177/baton/-g' $(find | egrep '\.go')

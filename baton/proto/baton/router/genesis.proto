@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package baton.router;
+
+import "gogoproto/gogo.proto";
+import "baton/router/params.proto";
+
+option go_package = "baton/x/router/types";
+
+// GenesisState defines the router module's genesis state.
+message GenesisState {
+  Params params  = 1 [(gogoproto.nullable) = false];
+  string port_id = 2;
+}
+

@@ -1,0 +1,6 @@
+FROM golang:1.19.1
+
+RUN curl https://get.ignite.com/cli@v0.27.1! | bash
+WORKDIR /baton
+
+CMD ["ignite", "chain", "build"]

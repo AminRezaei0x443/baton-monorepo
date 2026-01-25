@@ -1,0 +1,91 @@
+syntax = "proto3";
+
+package baton.baton;
+
+option go_package = "baton/x/baton/types";
+
+import "ibc/core/client/v1/client.proto";
+import "gogoproto/gogo.proto";
+
+// Msg defines the Msg service.
+service Msg {
+  rpc ChannelRequest (MsgChannelRequest) returns (MsgChannelRequestResponse);
+  rpc SubmitMapping  (MsgSubmitMapping ) returns (MsgSubmitMappingResponse );
+  rpc Reconcile      (MsgReconcile     ) returns (MsgReconcileResponse     );
+  rpc GiveId         (MsgGiveId        ) returns (MsgGiveIdResponse        );
+}
+message MsgChannelRequest {
+  uint64 timestamp     = 8;
+  string creator       = 1;
+  string dst           = 2;
+  string policy        = 3;
+  string creationTip   = 4;
+  string validationTip = 5;
+  string channelID     = 7;
+  string memo          = 6;
+}
+
+message MsgChannelRequestResponse {
+  uint64 sequence = 1;
+}
+
+// Additional messages
+message ChainMapping {
+  repeated string chainIDs = 1;
+           string policy   = 2;
+           string ID       = 3;
+}
+
+message ChainList {
+  repeated string chainIDs = 1;
+}
+
+message MsgSubmitMapping {
+           string creator  = 1;
+           string channel  = 2;
+  repeated string chainIds = 3;
+           string port     = 4;
+}
+
+message MsgSubmitMappingResponse {}
+
+message ChainVerification {
+  uint64 index1   = 1;
+  uint64 index2   = 2;
+  string channel1 = 3;
+  string channel2 = 4;
+  string port     = 5;
+}
+
+message MsgChainVerification {
+  option           (gogoproto.equal) = false;
+  option (gogoproto.goproto_getters) = false;
+  ChainVerification         packet            = 1 [(gogoproto.nullable) = false                      ] ;
+  bytes                     proof_commitment1 = 2 [(gogoproto.moretags) = "yaml:\"proof_commitment1\""] ;
+  ibc.core.client.v1.Height proof_height1     = 3 [(gogoproto.moretags) = "yaml:\"proof_height1\""    , (gogoproto.nullable) = false];
+  bytes                     proof_commitment2 = 4 [(gogoproto.moretags) = "yaml:\"proof_commitment2\""] ;
+  ibc.core.client.v1.Height proof_height2     = 5 [(gogoproto.moretags) = "yaml:\"proof_height2\""    , (gogoproto.nullable) = false];
+  string                    signer            = 6;
+}
+
+message MsgReconcile {
+  string               creator  = 1;
+  string               channel1 = 2;
+  string               channel2 = 3;
+  string               port     = 4;
+  repeated string connection_hops1 = 5;
+  repeated string connection_hops2 = 6;
+  bytes                     proof_commitment1 = 7 [(gogoproto.moretags) = "yaml:\"proof_commitment1\""] ;
+  bytes                     proof_commitment2 = 8 [(gogoproto.moretags) = "yaml:\"proof_commitment2\""] ;
+  int64 comparison_height = 9;
+}
+
+message MsgReconcileResponse {}
+
+message MsgGiveId {
+  string creator = 1;
+  string id      = 2;
+}
+
+message MsgGiveIdResponse {}
+

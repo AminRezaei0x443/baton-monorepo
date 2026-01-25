@@ -1,0 +1,79 @@
+version: '3'
+
+services:
+  batonbuild:
+    container_name: baton-build
+    build: .
+    volumes:
+      - ./build:/go/baton/build:rw
+
+  chain0:
+    container_name: chain0
+    # storage_opt:
+    #   size: '5G'
+    build: .
+    volumes:
+        - ./logs:/go/logs:rw
+    networks:
+      baton-chain-net:
+        ipv4_address: 192.167.10.2
+
+  chain1:
+    container_name: chain1
+    # storage_opt:
+    #   size: '5G'
+    build: .
+    volumes:
+        - ./logs:/go/logs:rw
+    networks:
+      baton-chain-net:
+        ipv4_address: 192.167.10.3
+
+  chain2:
+    container_name: chain2
+    # storage_opt:
+    #   size: '5G'
+    build: .
+    volumes:
+        - ./logs:/go/logs:rw
+    networks:
+      baton-chain-net:
+        ipv4_address: 192.167.10.4
+  chain3:
+    container_name: chain3
+    # storage_opt:
+    #   size: '5G'
+    build: .
+    volumes:
+        - ./logs:/go/logs:rw
+    networks:
+      baton-chain-net:
+        ipv4_address: 192.167.10.7
+  relayer1:
+    container_name: relayer1
+    build:
+      dockerfile: ./DockerfileRelayer1
+    volumes:
+      - ./external/relayer:/go/baton/external/relayer:rw
+      - ./x/ibcx-go/modules/core/multihop:/go/baton/x/ibcx-go/modules/core/multihop:rw
+      - ./x/ibcx-go/modules/core/24-host:/go/baton/x/ibcx-go/modules/core/24-host:rw
+      - relayer1pkg:/go/pkg:rw
+    cap_add: 
+      - SYS_PTRACE
+    ports:
+      - 2345:2345
+    networks:
+      baton-chain-net:
+        ipv4_address: 192.167.10.5
+
+networks:
+  baton-chain-net:
+    driver: bridge
+    ipam:
+      driver: default
+      config:
+        - subnet: 192.167.0.0/16
+
+volumes:
+  relayer1pkg:
+  relayer2pkg:

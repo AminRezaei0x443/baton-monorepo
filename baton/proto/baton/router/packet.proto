@@ -1,0 +1,26 @@
+syntax = "proto3";
+
+package baton.router;
+
+option go_package = "baton/x/router/types";
+
+import "baton/router/table.proto";
+import "baton/router/link.proto";
+
+message RouterPacketData {
+  oneof packet {
+    NoData          no_data      = 1;
+    baton.router.FloodMsg flood_packet = 2;
+    baton.router.ConfigureMsg configure_msg = 3;
+    baton.router.UpdateChannelStatus update_channel_msg = 4;
+  }
+}
+
+message NoData {}
+
+// FloodPacketData defines a struct for the packet payload
+message FloodPacketData {}
+
+// FloodPacketAck defines a struct for the packet acknowledgment
+message FloodPacketAck {}
+

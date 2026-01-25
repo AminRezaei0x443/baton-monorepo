@@ -1,0 +1,113 @@
+syntax = "proto3";
+
+package baton.baton;
+
+import "gogoproto/gogo.proto";
+import "google/api/annotations.proto";
+import "cosmos/base/query/v1beta1/pagination.proto";
+import "baton/baton/params.proto";
+import "baton/baton/tx.proto";
+
+option go_package = "baton/x/baton/types";
+
+// Query defines the gRPC querier service.
+service Query {
+  
+  // Parameters queries the parameters of the module.
+  rpc Params (QueryParamsRequest) returns (QueryParamsResponse) {
+    option (google.api.http).get = "/baton/baton/params";
+  
+  }
+  
+  // Queries a list of ChannelRequestSeq items.
+  rpc ChannelRequestSeq (QueryChannelRequestSeqRequest) returns (QueryChannelRequestSeqResponse) {
+    option (google.api.http).get = "/baton/baton/channel_request_seq";
+  
+  }
+  
+  // Queries a list of ChannelRequest items.
+  rpc ChannelRequest (QueryChannelRequestRequest) returns (QueryChannelRequestResponse) {
+    option (google.api.http).get = "/baton/baton/channel_request/{sequence}";
+  
+  }
+  
+  // Queries a list of Chains items.
+  rpc Chains (QueryChainsRequest) returns (QueryChainsResponse) {
+    option (google.api.http).get = "/baton/baton/chains";
+  
+  }
+  
+  // Queries a list of ChannelsForChain items.
+  rpc ChannelsForChain (QueryChannelsForChainRequest) returns (QueryChannelsForChainResponse) {
+    option (google.api.http).get = "/baton/baton/channels_for_chain/{chainId}";
+  
+  }
+  
+  // Queries a list of Id items.
+  rpc Id (QueryIdRequest) returns (QueryIdResponse) {
+    option (google.api.http).get = "/baton/baton/id";
+  
+  }
+  
+  // Queries a list of GetMapping items.
+  rpc GetMapping (QueryGetMappingRequest) returns (QueryGetMappingResponse) {
+    option (google.api.http).get = "/baton/baton/get_mapping/{channel}/{port}";
+  
+  }
+}
+// QueryParamsRequest is request type for the Query/Params RPC method.
+message QueryParamsRequest {}
+
+// QueryParamsResponse is response type for the Query/Params RPC method.
+message QueryParamsResponse {
+  
+  // params holds all the parameters of this module.
+  Params params = 1 [(gogoproto.nullable) = false];
+}
+
+message QueryChannelRequestSeqRequest {}
+
+message QueryChannelRequestSeqResponse {
+  uint64 sequence = 1;
+}
+
+message QueryChannelRequestRequest {
+  uint64 sequence = 1;
+}
+
+message QueryChannelRequestResponse {
+  .baton.baton.MsgChannelRequest request = 1;
+}
+
+message QueryChainsRequest {}
+
+message QueryChainsResponse {
+  repeated string chain_ids = 1;
+}
+
+message QueryChannelsForChainRequest {
+  string chainId = 1;
+  string port    = 2;
+}
+
+message QueryChannelsForChainResponse {
+  repeated string channels = 1;
+}
+
+message QueryIdRequest {}
+
+message QueryIdResponse {
+  string id = 1;
+}
+
+message QueryGetMappingRequest {
+  string channel = 1;
+  string port    = 2;
+}
+
+message QueryGetMappingResponse {
+  repeated string chain_ids = 1;
+  string id = 2;
+  string policy = 3;
+}
+

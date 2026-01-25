@@ -1,0 +1,48 @@
+version: '3'
+
+services:
+  chain-a:
+    container_name: chain-a
+    build:
+      context: .
+      dockerfile: Dockerfile.release
+      args:
+        CHAIN_ID: chain-a
+    volumes:
+        - ./logs:/go/logs:rw
+    ports:
+        - 10266:26657 # tendermint rpc
+        - 10137:1317 # cosmossdk api
+        - 10090:9090 # tendermint grpc
+        - 10091:9091 # tendermint grpc web
+        - 10660:26660 # prometheus metrics exporter
+  chain-b:
+    container_name: chain-b
+    build:
+      context: .
+      dockerfile: Dockerfile.release
+      args:
+        CHAIN_ID: chain-b
+    volumes:
+        - ./logs:/go/logs:rw
+    ports:
+        - 11266:26657 # tendermint rpc
+        - 11137:1317 # cosmossdk api
+        - 11090:9090 # tendermint grpc
+        - 11091:9091 # tendermint grpc web
+        - 11660:26660 # prometheus metrics exporter
+  chain-c:
+    container_name: chain-c
+    build:
+      context: .
+      dockerfile: Dockerfile.release
+      args:
+        CHAIN_ID: chain-c
+    volumes:
+        - ./logs:/go/logs:rw
+    ports:
+        - 12266:26657 # tendermint rpc
+        - 12137:1317 # cosmossdk api
+        - 12090:9090 # tendermint grpc
+        - 12091:9091 # tendermint grpc web
+        - 12660:26660 # prometheus metrics exporter

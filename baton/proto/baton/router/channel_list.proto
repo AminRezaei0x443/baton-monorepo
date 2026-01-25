@@ -1,0 +1,14 @@
+syntax = "proto3";
+package baton.router;
+
+option go_package = "baton/x/router/types";
+
+message ChannelEntry {
+    string port = 1;
+    string channel_id = 2;
+    bool active = 3;
+}
+
+message ChannelList {
+    repeated ChannelEntry channels = 1;
+}

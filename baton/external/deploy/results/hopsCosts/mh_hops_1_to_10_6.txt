@@ -1,0 +1,626 @@
+{cosmos1n4c4zcqdhafn8npw59pnr43dnrzpv76vuh97z2 19999999985001446stake}
+relayer-4 : baton-1 : {"address":"cosmos1n4c4zcqdhafn8npw59pnr43dnrzpv76vuh97z2","balance":"19999999985001446stake"}
+{cosmos1hguvlpyy27f6u6m7d6frmukanq28e0sw7q2gpf 19999999985796296stake}
+relayer-1 : baton-1 : {"address":"cosmos1hguvlpyy27f6u6m7d6frmukanq28e0sw7q2gpf","balance":"19999999985796296stake"}
+{cosmos1x47rwnrnda5nzdsa2syec4lee0caj8rz596pxf 10000000000000000stake}
+relayer-3 : baton-1 : {"address":"cosmos1x47rwnrnda5nzdsa2syec4lee0caj8rz596pxf","balance":"10000000000000000stake"}
+{cosmos1uwk8nvn6qswek7xavgf8h2krz0qxdgztzg3q8x 19999999998633527stake}
+relayer-2 : baton-1 : {"address":"cosmos1uwk8nvn6qswek7xavgf8h2krz0qxdgztzg3q8x","balance":"19999999998633527stake"}
+{cosmos1jsfgcgn9ysc8ajayfmmkax6estd24gxadjfnnt 19999999985388673stake}
+relayer-4 : baton-2 : {"address":"cosmos1jsfgcgn9ysc8ajayfmmkax6estd24gxadjfnnt","balance":"19999999985388673stake"}
+{cosmos142aw0mjx2v0rya2pqj2hfqrnpsuavd4kafyrkr 9999999997080067stake}
+relayer-2 : baton-2 : {"address":"cosmos142aw0mjx2v0rya2pqj2hfqrnpsuavd4kafyrkr","balance":"9999999997080067stake"}
+{cosmos1atwmkmadwxh96ya0wsepm7yyj6mvfpjtw9at2s 20000000000000000stake}
+relayer-1 : baton-2 : {"address":"cosmos1atwmkmadwxh96ya0wsepm7yyj6mvfpjtw9at2s","balance":"20000000000000000stake"}
+{cosmos16x5p9utmncgtqdyezljsy0ukujtzgjp7esmu54 20000000000000000stake}
+relayer-3 : baton-2 : {"address":"cosmos16x5p9utmncgtqdyezljsy0ukujtzgjp7esmu54","balance":"20000000000000000stake"}
+{cosmos1le9x37vzvfyjprzq850uydvugrsta9mmt5p9sc 9999999997698789stake}
+relayer-4 : baton-3 : {"address":"cosmos1le9x37vzvfyjprzq850uydvugrsta9mmt5p9sc","balance":"9999999997698789stake"}
+{cosmos1y6me8gpwl4pagvd4k8la8pnwswrs3ul8r3rvm0 9999999998633801stake}
+relayer-2 : baton-3 : {"address":"cosmos1y6me8gpwl4pagvd4k8la8pnwswrs3ul8r3rvm0","balance":"9999999998633801stake"}
+{cosmos1lksg79u5cgrvctvmyprjmzrwatanefn358vuyw 9999999986137422stake}
+relayer-3 : baton-3 : {"address":"cosmos1lksg79u5cgrvctvmyprjmzrwatanefn358vuyw","balance":"9999999986137422stake"}
+{cosmos1kkpsr95gly9xn6rgepsghm8juj56mhad26nphf 9999999987204550stake}
+relayer-1 : baton-3 : {"address":"cosmos1kkpsr95gly9xn6rgepsghm8juj56mhad26nphf","balance":"9999999987204550stake"}
+{cosmos1tan25fyqtnha7fsatt37gaugcd4d5xtle4gher 9999999985323325stake}
+relayer-4 : baton-4 : {"address":"cosmos1tan25fyqtnha7fsatt37gaugcd4d5xtle4gher","balance":"9999999985323325stake"}
+{cosmos1kltrcezp9qrwsw0u3ph6m4jkuhgnvtzgl5dpxh 10000000000000000stake}
+relayer-2 : baton-4 : {"address":"cosmos1kltrcezp9qrwsw0u3ph6m4jkuhgnvtzgl5dpxh","balance":"10000000000000000stake"}
+{cosmos15nsxtsrluv9mxvsshz66zv74kquqeel25m7c09 20000000000000000stake}
+relayer-1 : baton-4 : {"address":"cosmos15nsxtsrluv9mxvsshz66zv74kquqeel25m7c09","balance":"20000000000000000stake"}
+{cosmos1x9c62ptyp7ukapvme6a4axgsnf0j44ug9j4jg8 19999999996937151stake}
+relayer-3 : baton-4 : {"address":"cosmos1x9c62ptyp7ukapvme6a4axgsnf0j44ug9j4jg8","balance":"19999999996937151stake"}
+{cosmos1yhdjq4j9vxj2m8j62atpzdetyh98nhn7c4fgru 9999999987338384stake}
+relayer-4 : baton-5 : {"address":"cosmos1yhdjq4j9vxj2m8j62atpzdetyh98nhn7c4fgru","balance":"9999999987338384stake"}
+{cosmos145v5zk3lpl9c4p08f353j5dns3jqjqr9lpryfl 19999999985020118stake}
+relayer-2 : baton-5 : {"address":"cosmos145v5zk3lpl9c4p08f353j5dns3jqjqr9lpryfl","balance":"19999999985020118stake"}
+{cosmos1nyqutpdv9tepnz0x6jwtf20w36nt2rjjs9ach6 19999999997885803stake}
+relayer-3 : baton-5 : {"address":"cosmos1nyqutpdv9tepnz0x6jwtf20w36nt2rjjs9ach6","balance":"19999999997885803stake"}
+{cosmos1unx6pshd5c93zxhp03vs6nz5tk8n8ppe0l55td 19999999997914364stake}
+relayer-1 : baton-5 : {"address":"cosmos1unx6pshd5c93zxhp03vs6nz5tk8n8ppe0l55td","balance":"19999999997914364stake"}
+{cosmos1gaym6cc88jxrf37t6xlhhu8jx42etq29hqdflq 19999999986919812stake}
+relayer-4 : baton-6 : {"address":"cosmos1gaym6cc88jxrf37t6xlhhu8jx42etq29hqdflq","balance":"19999999986919812stake"}
+{cosmos1kz67tc46ne2j0m4hnp48t4xpl2jw5rl3us050t 19999999998932140stake}
+relayer-3 : baton-6 : {"address":"cosmos1kz67tc46ne2j0m4hnp48t4xpl2jw5rl3us050t","balance":"19999999998932140stake"}
+{cosmos1nuf82djfwl5zz0eczh89fnwlv9xqrar37s2myl 9999999985748831stake}
+relayer-1 : baton-6 : {"address":"cosmos1nuf82djfwl5zz0eczh89fnwlv9xqrar37s2myl","balance":"9999999985748831stake"}
+{cosmos1s90h2f44u7jzd3n8q6lutmflvulv7t3tchsj6f 19999999997172357stake}
+relayer-2 : baton-6 : {"address":"cosmos1s90h2f44u7jzd3n8q6lutmflvulv7t3tchsj6f","balance":"19999999997172357stake"}
+{cosmos1q5ph94wl8x9vuhvxcl2kyhq6hjxgesar2v5t6m 9999999987283565stake}
+relayer-4 : baton-7 : {"address":"cosmos1q5ph94wl8x9vuhvxcl2kyhq6hjxgesar2v5t6m","balance":"9999999987283565stake"}
+{cosmos1l3fnla4erwp9su7xv6gja2mszr7ss9y9ar9k7w 9999999997888917stake}
+relayer-3 : baton-7 : {"address":"cosmos1l3fnla4erwp9su7xv6gja2mszr7ss9y9ar9k7w","balance":"9999999997888917stake"}
+{cosmos17shda2zpap8v09trtfmyxy22fv05mkn2j40s3l 9999999998934000stake}
+relayer-1 : baton-7 : {"address":"cosmos17shda2zpap8v09trtfmyxy22fv05mkn2j40s3l","balance":"9999999998934000stake"}
+{cosmos1c3mpqxshgslu68waplakc5er7u8fe85254exs6 19999999983174048stake}
+relayer-2 : baton-7 : {"address":"cosmos1c3mpqxshgslu68waplakc5er7u8fe85254exs6","balance":"19999999983174048stake"}
+{cosmos1qsr48p3xy22p0r80elf6dn46252f0jd9y3nx6p 19999999997104474stake}
+relayer-4 : baton-8 : {"address":"cosmos1qsr48p3xy22p0r80elf6dn46252f0jd9y3nx6p","balance":"19999999997104474stake"}
+{cosmos1sh2faywrhmzdwq9k3anyk6747smzlgy8wdyme9 19999999983229444stake}
+relayer-3 : baton-8 : {"address":"cosmos1sh2faywrhmzdwq9k3anyk6747smzlgy8wdyme9","balance":"19999999983229444stake"}
+{cosmos1n37vfklcs009d9d5t8tnga85fk65rdzxs4yln0 9999999977478296stake}
+relayer-2 : baton-8 : {"address":"cosmos1n37vfklcs009d9d5t8tnga85fk65rdzxs4yln0","balance":"9999999977478296stake"}
+{cosmos1ua0y2vk5xa8ff7zl2y5vlgg6cjah7a3amzz82x 9999999998416012stake}
+relayer-1 : baton-8 : {"address":"cosmos1ua0y2vk5xa8ff7zl2y5vlgg6cjah7a3amzz82x","balance":"9999999998416012stake"}
+{cosmos1xpnt66lpt7l0hfea7njlnywd5fv5y5nrytv5z3 10000000000000000stake}
+relayer-4 : baton-9 : {"address":"cosmos1xpnt66lpt7l0hfea7njlnywd5fv5y5nrytv5z3","balance":"10000000000000000stake"}
+{cosmos1z36qh3gv2lvq6g08vc8cvz8u3dwhkpmxwast8m 19999999984027214stake}
+relayer-3 : baton-9 : {"address":"cosmos1z36qh3gv2lvq6g08vc8cvz8u3dwhkpmxwast8m","balance":"19999999984027214stake"}
+{cosmos1gupsrwd4gsnl0cr37z9vh0235z4dqmeq3ntmdg 19999999984557570stake}
+relayer-2 : baton-9 : {"address":"cosmos1gupsrwd4gsnl0cr37z9vh0235z4dqmeq3ntmdg","balance":"19999999984557570stake"}
+{cosmos1ehy90kcp4x7sx59nga7j5f0edl6gdcgjtkxpg5 20000000000000000stake}
+relayer-4 : baton-10 : {"address":"cosmos1ehy90kcp4x7sx59nga7j5f0edl6gdcgjtkxpg5","balance":"20000000000000000stake"}
+{cosmos1mym9n5yw8765x0qvhm0g7aferp20preerzx88p 10000000000000000stake}
+relayer-1 : baton-9 : {"address":"cosmos1mym9n5yw8765x0qvhm0g7aferp20preerzx88p","balance":"10000000000000000stake"}
+{cosmos147l5v03dqqwzn3ynwpxy6yey0hgqz4x9dyff9d 19999999985384470stake}
+relayer-3 : baton-10 : {"address":"cosmos147l5v03dqqwzn3ynwpxy6yey0hgqz4x9dyff9d","balance":"19999999985384470stake"}
+{cosmos1w8f992epqdqevn4afms65lpq7hu7vct6ckrjvz 19999999996062214stake}
+relayer-2 : baton-10 : {"address":"cosmos1w8f992epqdqevn4afms65lpq7hu7vct6ckrjvz","balance":"19999999996062214stake"}
+{cosmos1unj048ge5t2awtd0nhms6xp5v9u3cj5m6pjgz3 19999999987211101stake}
+relayer-1 : baton-10 : {"address":"cosmos1unj048ge5t2awtd0nhms6xp5v9u3cj5m6pjgz3","balance":"19999999987211101stake"}
+Total stake: 629999999701518181
+TX Count for event acknowledgments on chain baton-10 is 0
+TX Count for event receives on chain baton-4 is 2
+TX Count for event receives on chain baton-7 is 2
+TX Count for event receives on chain baton-3 is 2
+TX Count for event receives on chain baton-1 is 2
+TX Count for event receives on chain baton-9 is 2
+TX Count for event receives on chain baton-2 is 3
+TX Count for event acknowledgments on chain baton-4 is 0
+TX Count for event sends on chain baton-10 is 0
+TX Count for event acknowledgments on chain baton-3 is 0
+TX Count for event acknowledgments on chain baton-1 is 0
+TX Count for event acknowledgments on chain baton-2 is 0
+TX Count for event acknowledgments on chain baton-7 is 0
+TX Count for event acknowledgments on chain baton-9 is 0
+TX Count for event sends on chain baton-4 is 0
+TX Count for event sends on chain baton-2 is 0
+TX Count for event sends on chain baton-3 is 0
+TX Count for event sends on chain baton-1 is 0
+TX Count for event sends on chain baton-7 is 0
+TX Count for event sends on chain baton-9 is 0
+TX Count for event updates on chain baton-2 is 51
+TX Count for event updates on chain baton-8 is 145
+TX Count for event updates on chain baton-4 is 49
+TX Count for event receives on chain baton-8 is 0
+TX Count for event updates on chain baton-5 is 111
+TX Count for event updates on chain baton-7 is 116
+TX Count for event receives on chain baton-5 is 2
+TX Count for event acknowledgments on chain baton-8 is 19
+TX Count for event acknowledgments on chain baton-5 is 0
+TX Count for event updates on chain baton-3 is 95
+TX Count for event updates on chain baton-1 is 90
+TX Count for event updates on chain baton-6 is 88
+TX Count for event sends on chain baton-5 is 0
+TX Count for event sends on chain baton-8 is 19
+TX Count for event updates on chain baton-10 is 97
+TX Count for event updates on chain baton-9 is 104
+TX Count for event receives on chain baton-6 is 2
+TX Count for event receives on chain baton-10 is 2
+TX Count for event acknowledgments on chain baton-6 is 0
+TX Count for event sends on chain baton-6 is 0
+Total TXs: Recv = 19, Send = 19, Ack = 19, Update = 946, Total = 1003
+Path 1: [baton-8 baton-3 baton-1 baton-2]
+Checking relayer /relayer.3.up2ues68nwhes4hafkjw9awxs chain baton-8
+Checking relayer /relayer.3.up2ues68nwhes4hafkjw9awxs chain baton-2
+Sending on channel channel-2
+Path 2: [baton-2 baton-1 baton-3 baton-8]
+Checking relayer /relayer.3.up2ues68nwhes4hafkjw9awxs chain baton-2
+Checking relayer /relayer.3.up2ues68nwhes4hafkjw9awxs chain baton-8
+Sending on channel channel-1
+Sending from baton-8 to baton-2...
+[batond tx ibc-transfer transfer transfer channel-2 cosmos10xmxewk0cch2lwdxjza8g39j8uek82ydete20x 1000stake --from alice --gas auto --packet-timeout-height 0-0 -y]
+Container ID: leader-8
+gas estimate: 62843
+code: 0
+codespace: ""
+data: ""
+events: []
+gas_used: "0"
+gas_wanted: "0"
+height: "0"
+info: ""
+logs: []
+raw_log: '[]'
+timestamp: ""
+tx: null
+txhash: 5411BA621084E683585B6FBD46913DD6E7286FE4B31EDA0CAC17EB5B0CFC5D0E
+
+Waiting for account details to update...
+Start Height: 3716, End Height 3740, RTT: 24
+{cosmos1n4c4zcqdhafn8npw59pnr43dnrzpv76vuh97z2 19999999985001446stake}
+relayer-4 : baton-1 : {"address":"cosmos1n4c4zcqdhafn8npw59pnr43dnrzpv76vuh97z2","balance":"19999999985001446stake"}
+{cosmos1x47rwnrnda5nzdsa2syec4lee0caj8rz596pxf 10000000000000000stake}
+relayer-3 : baton-1 : {"address":"cosmos1x47rwnrnda5nzdsa2syec4lee0caj8rz596pxf","balance":"10000000000000000stake"}
+{cosmos1uwk8nvn6qswek7xavgf8h2krz0qxdgztzg3q8x 19999999998338675stake}
+relayer-2 : baton-1 : {"address":"cosmos1uwk8nvn6qswek7xavgf8h2krz0qxdgztzg3q8x","balance":"19999999998338675stake"}
+{cosmos1hguvlpyy27f6u6m7d6frmukanq28e0sw7q2gpf 19999999985796296stake}
+relayer-1 : baton-1 : {"address":"cosmos1hguvlpyy27f6u6m7d6frmukanq28e0sw7q2gpf","balance":"19999999985796296stake"}
+{cosmos1jsfgcgn9ysc8ajayfmmkax6estd24gxadjfnnt 19999999985388673stake}
+relayer-4 : baton-2 : {"address":"cosmos1jsfgcgn9ysc8ajayfmmkax6estd24gxadjfnnt","balance":"19999999985388673stake"}
+{cosmos142aw0mjx2v0rya2pqj2hfqrnpsuavd4kafyrkr 9999999996501271stake}
+relayer-2 : baton-2 : {"address":"cosmos142aw0mjx2v0rya2pqj2hfqrnpsuavd4kafyrkr","balance":"9999999996501271stake"}
+{cosmos16x5p9utmncgtqdyezljsy0ukujtzgjp7esmu54 20000000000000000stake}
+relayer-3 : baton-2 : {"address":"cosmos16x5p9utmncgtqdyezljsy0ukujtzgjp7esmu54","balance":"20000000000000000stake"}
+{cosmos1atwmkmadwxh96ya0wsepm7yyj6mvfpjtw9at2s 20000000000000000stake}
+relayer-1 : baton-2 : {"address":"cosmos1atwmkmadwxh96ya0wsepm7yyj6mvfpjtw9at2s","balance":"20000000000000000stake"}
+{cosmos1lksg79u5cgrvctvmyprjmzrwatanefn358vuyw 9999999986137422stake}
+relayer-3 : baton-3 : {"address":"cosmos1lksg79u5cgrvctvmyprjmzrwatanefn358vuyw","balance":"9999999986137422stake"}
+{cosmos1le9x37vzvfyjprzq850uydvugrsta9mmt5p9sc 9999999997698789stake}
+relayer-4 : baton-3 : {"address":"cosmos1le9x37vzvfyjprzq850uydvugrsta9mmt5p9sc","balance":"9999999997698789stake"}
+{cosmos1y6me8gpwl4pagvd4k8la8pnwswrs3ul8r3rvm0 9999999998340185stake}
+relayer-2 : baton-3 : {"address":"cosmos1y6me8gpwl4pagvd4k8la8pnwswrs3ul8r3rvm0","balance":"9999999998340185stake"}
+{cosmos1kkpsr95gly9xn6rgepsghm8juj56mhad26nphf 9999999987204550stake}
+relayer-1 : baton-3 : {"address":"cosmos1kkpsr95gly9xn6rgepsghm8juj56mhad26nphf","balance":"9999999987204550stake"}
+{cosmos1kltrcezp9qrwsw0u3ph6m4jkuhgnvtzgl5dpxh 10000000000000000stake}
+relayer-2 : baton-4 : {"address":"cosmos1kltrcezp9qrwsw0u3ph6m4jkuhgnvtzgl5dpxh","balance":"10000000000000000stake"}
+{cosmos1x9c62ptyp7ukapvme6a4axgsnf0j44ug9j4jg8 19999999996937151stake}
+relayer-3 : baton-4 : {"address":"cosmos1x9c62ptyp7ukapvme6a4axgsnf0j44ug9j4jg8","balance":"19999999996937151stake"}
+{cosmos1tan25fyqtnha7fsatt37gaugcd4d5xtle4gher 9999999985323325stake}
+relayer-4 : baton-4 : {"address":"cosmos1tan25fyqtnha7fsatt37gaugcd4d5xtle4gher","balance":"9999999985323325stake"}
+{cosmos15nsxtsrluv9mxvsshz66zv74kquqeel25m7c09 20000000000000000stake}
+relayer-1 : baton-4 : {"address":"cosmos15nsxtsrluv9mxvsshz66zv74kquqeel25m7c09","balance":"20000000000000000stake"}
+{cosmos1yhdjq4j9vxj2m8j62atpzdetyh98nhn7c4fgru 9999999987338384stake}
+relayer-4 : baton-5 : {"address":"cosmos1yhdjq4j9vxj2m8j62atpzdetyh98nhn7c4fgru","balance":"9999999987338384stake"}
+{cosmos145v5zk3lpl9c4p08f353j5dns3jqjqr9lpryfl 19999999985020118stake}
+relayer-2 : baton-5 : {"address":"cosmos145v5zk3lpl9c4p08f353j5dns3jqjqr9lpryfl","balance":"19999999985020118stake"}
+{cosmos1nyqutpdv9tepnz0x6jwtf20w36nt2rjjs9ach6 19999999997885803stake}
+relayer-3 : baton-5 : {"address":"cosmos1nyqutpdv9tepnz0x6jwtf20w36nt2rjjs9ach6","balance":"19999999997885803stake"}
+{cosmos1unx6pshd5c93zxhp03vs6nz5tk8n8ppe0l55td 19999999997914364stake}
+relayer-1 : baton-5 : {"address":"cosmos1unx6pshd5c93zxhp03vs6nz5tk8n8ppe0l55td","balance":"19999999997914364stake"}
+{cosmos1gaym6cc88jxrf37t6xlhhu8jx42etq29hqdflq 19999999986919812stake}
+relayer-4 : baton-6 : {"address":"cosmos1gaym6cc88jxrf37t6xlhhu8jx42etq29hqdflq","balance":"19999999986919812stake"}
+{cosmos1s90h2f44u7jzd3n8q6lutmflvulv7t3tchsj6f 19999999997172357stake}
+relayer-2 : baton-6 : {"address":"cosmos1s90h2f44u7jzd3n8q6lutmflvulv7t3tchsj6f","balance":"19999999997172357stake"}
+{cosmos1kz67tc46ne2j0m4hnp48t4xpl2jw5rl3us050t 19999999998932140stake}
+relayer-3 : baton-6 : {"address":"cosmos1kz67tc46ne2j0m4hnp48t4xpl2jw5rl3us050t","balance":"19999999998932140stake"}
+{cosmos1nuf82djfwl5zz0eczh89fnwlv9xqrar37s2myl 9999999985748831stake}
+relayer-1 : baton-6 : {"address":"cosmos1nuf82djfwl5zz0eczh89fnwlv9xqrar37s2myl","balance":"9999999985748831stake"}
+{cosmos1q5ph94wl8x9vuhvxcl2kyhq6hjxgesar2v5t6m 9999999987283565stake}
+relayer-4 : baton-7 : {"address":"cosmos1q5ph94wl8x9vuhvxcl2kyhq6hjxgesar2v5t6m","balance":"9999999987283565stake"}
+{cosmos1l3fnla4erwp9su7xv6gja2mszr7ss9y9ar9k7w 9999999997888917stake}
+relayer-3 : baton-7 : {"address":"cosmos1l3fnla4erwp9su7xv6gja2mszr7ss9y9ar9k7w","balance":"9999999997888917stake"}
+{cosmos1c3mpqxshgslu68waplakc5er7u8fe85254exs6 19999999983174048stake}
+relayer-2 : baton-7 : {"address":"cosmos1c3mpqxshgslu68waplakc5er7u8fe85254exs6","balance":"19999999983174048stake"}
+{cosmos17shda2zpap8v09trtfmyxy22fv05mkn2j40s3l 9999999998934000stake}
+relayer-1 : baton-7 : {"address":"cosmos17shda2zpap8v09trtfmyxy22fv05mkn2j40s3l","balance":"9999999998934000stake"}
+{cosmos1qsr48p3xy22p0r80elf6dn46252f0jd9y3nx6p 19999999997104474stake}
+relayer-4 : baton-8 : {"address":"cosmos1qsr48p3xy22p0r80elf6dn46252f0jd9y3nx6p","balance":"19999999997104474stake"}
+{cosmos1n37vfklcs009d9d5t8tnga85fk65rdzxs4yln0 9999999977004225stake}
+relayer-2 : baton-8 : {"address":"cosmos1n37vfklcs009d9d5t8tnga85fk65rdzxs4yln0","balance":"9999999977004225stake"}
+{cosmos1sh2faywrhmzdwq9k3anyk6747smzlgy8wdyme9 19999999983229444stake}
+relayer-3 : baton-8 : {"address":"cosmos1sh2faywrhmzdwq9k3anyk6747smzlgy8wdyme9","balance":"19999999983229444stake"}
+{cosmos1ua0y2vk5xa8ff7zl2y5vlgg6cjah7a3amzz82x 9999999998416012stake}
+relayer-1 : baton-8 : {"address":"cosmos1ua0y2vk5xa8ff7zl2y5vlgg6cjah7a3amzz82x","balance":"9999999998416012stake"}
+{cosmos1xpnt66lpt7l0hfea7njlnywd5fv5y5nrytv5z3 10000000000000000stake}
+relayer-4 : baton-9 : {"address":"cosmos1xpnt66lpt7l0hfea7njlnywd5fv5y5nrytv5z3","balance":"10000000000000000stake"}
+{cosmos1gupsrwd4gsnl0cr37z9vh0235z4dqmeq3ntmdg 19999999984557570stake}
+relayer-2 : baton-9 : {"address":"cosmos1gupsrwd4gsnl0cr37z9vh0235z4dqmeq3ntmdg","balance":"19999999984557570stake"}
+{cosmos1z36qh3gv2lvq6g08vc8cvz8u3dwhkpmxwast8m 19999999984027214stake}
+relayer-3 : baton-9 : {"address":"cosmos1z36qh3gv2lvq6g08vc8cvz8u3dwhkpmxwast8m","balance":"19999999984027214stake"}
+{cosmos1mym9n5yw8765x0qvhm0g7aferp20preerzx88p 10000000000000000stake}
+relayer-1 : baton-9 : {"address":"cosmos1mym9n5yw8765x0qvhm0g7aferp20preerzx88p","balance":"10000000000000000stake"}
+{cosmos1ehy90kcp4x7sx59nga7j5f0edl6gdcgjtkxpg5 20000000000000000stake}
+relayer-4 : baton-10 : {"address":"cosmos1ehy90kcp4x7sx59nga7j5f0edl6gdcgjtkxpg5","balance":"20000000000000000stake"}
+{cosmos1w8f992epqdqevn4afms65lpq7hu7vct6ckrjvz 19999999996062214stake}
+relayer-2 : baton-10 : {"address":"cosmos1w8f992epqdqevn4afms65lpq7hu7vct6ckrjvz","balance":"19999999996062214stake"}
+{cosmos147l5v03dqqwzn3ynwpxy6yey0hgqz4x9dyff9d 19999999985384470stake}
+relayer-3 : baton-10 : {"address":"cosmos147l5v03dqqwzn3ynwpxy6yey0hgqz4x9dyff9d","balance":"19999999985384470stake"}
+{cosmos1unj048ge5t2awtd0nhms6xp5v9u3cj5m6pjgz3 19999999987211101stake}
+relayer-1 : baton-10 : {"address":"cosmos1unj048ge5t2awtd0nhms6xp5v9u3cj5m6pjgz3","balance":"19999999987211101stake"}
+Total stake: 629999999699876846
+TX Count for event acknowledgments on chain baton-6 is 0
+TX Count for event receives on chain baton-4 is 2
+TX Count for event acknowledgments on chain baton-7 is 0
+TX Count for event receives on chain baton-8 is 0
+TX Count for event receives on chain baton-5 is 2
+TX Count for event receives on chain baton-9 is 2
+TX Count for event receives on chain baton-10 is 2
+TX Count for event receives on chain baton-2 is 4
+TX Count for event receives on chain baton-3 is 2
+TX Count for event sends on chain baton-6 is 0
+TX Count for event acknowledgments on chain baton-4 is 0
+TX Count for event sends on chain baton-7 is 0
+TX Count for event acknowledgments on chain baton-3 is 0
+TX Count for event acknowledgments on chain baton-5 is 0
+TX Count for event acknowledgments on chain baton-10 is 0
+TX Count for event acknowledgments on chain baton-9 is 0
+TX Count for event acknowledgments on chain baton-2 is 0
+TX Count for event sends on chain baton-4 is 0
+TX Count for event sends on chain baton-3 is 0
+TX Count for event sends on chain baton-2 is 0
+TX Count for event sends on chain baton-9 is 0
+TX Count for event sends on chain baton-10 is 0
+TX Count for event sends on chain baton-5 is 0
+TX Count for event acknowledgments on chain baton-8 is 20
+TX Count for event sends on chain baton-8 is 20
+TX Count for event updates on chain baton-2 is 53
+TX Count for event updates on chain baton-4 is 49
+TX Count for event updates on chain baton-1 is 92
+TX Count for event updates on chain baton-7 is 116
+TX Count for event receives on chain baton-1 is 2
+TX Count for event receives on chain baton-7 is 2
+TX Count for event acknowledgments on chain baton-1 is 0
+TX Count for event updates on chain baton-3 is 97
+TX Count for event sends on chain baton-1 is 0
+TX Count for event updates on chain baton-8 is 147
+TX Count for event updates on chain baton-5 is 111
+TX Count for event updates on chain baton-9 is 104
+TX Count for event updates on chain baton-6 is 88
+TX Count for event updates on chain baton-10 is 97
+TX Count for event receives on chain baton-6 is 2
+Total TXs: Recv = 20, Send = 20, Ack = 20, Update = 954, Total = 1014
+Path 1: [baton-8 baton-3]
+Checking relayer /relayer.2.2voxi4qg2k0df8w2rbxnuzwht chain baton-8
+Checking relayer /relayer.2.2voxi4qg2k0df8w2rbxnuzwht chain baton-3
+Sending on channel channel-3
+Path 2: [baton-3 baton-8]
+Checking relayer /relayer.2.2voxi4qg2k0df8w2rbxnuzwht chain baton-3
+Checking relayer /relayer.2.2voxi4qg2k0df8w2rbxnuzwht chain baton-8
+Sending on channel channel-2
+Sending from baton-8 to baton-3...
+[batond tx ibc-transfer transfer transfer channel-3 cosmos10xmxewk0cch2lwdxjza8g39j8uek82ydete20x 1000stake --from alice --gas auto --packet-timeout-height 0-0 -y]
+Container ID: leader-8
+gas estimate: 71822
+code: 0
+codespace: ""
+data: ""
+events: []
+gas_used: "0"
+gas_wanted: "0"
+height: "0"
+info: ""
+logs: []
+raw_log: '[]'
+timestamp: ""
+tx: null
+txhash: 6EF5B8DD85B8A7F5C7C2C31B5901168AAC1E2CC5A7A898E58A047EA0D76F1AEF
+
+Waiting for account details to update...
+Start Height: 3750, End Height 3758, RTT: 8
+{cosmos1n4c4zcqdhafn8npw59pnr43dnrzpv76vuh97z2 19999999985001446stake}
+relayer-4 : baton-1 : {"address":"cosmos1n4c4zcqdhafn8npw59pnr43dnrzpv76vuh97z2","balance":"19999999985001446stake"}
+{cosmos1x47rwnrnda5nzdsa2syec4lee0caj8rz596pxf 10000000000000000stake}
+relayer-3 : baton-1 : {"address":"cosmos1x47rwnrnda5nzdsa2syec4lee0caj8rz596pxf","balance":"10000000000000000stake"}
+{cosmos1uwk8nvn6qswek7xavgf8h2krz0qxdgztzg3q8x 19999999998338675stake}
+relayer-2 : baton-1 : {"address":"cosmos1uwk8nvn6qswek7xavgf8h2krz0qxdgztzg3q8x","balance":"19999999998338675stake"}
+{cosmos1hguvlpyy27f6u6m7d6frmukanq28e0sw7q2gpf 19999999985796296stake}
+relayer-1 : baton-1 : {"address":"cosmos1hguvlpyy27f6u6m7d6frmukanq28e0sw7q2gpf","balance":"19999999985796296stake"}
+{cosmos1jsfgcgn9ysc8ajayfmmkax6estd24gxadjfnnt 19999999985388673stake}
+relayer-4 : baton-2 : {"address":"cosmos1jsfgcgn9ysc8ajayfmmkax6estd24gxadjfnnt","balance":"19999999985388673stake"}
+{cosmos16x5p9utmncgtqdyezljsy0ukujtzgjp7esmu54 20000000000000000stake}
+relayer-3 : baton-2 : {"address":"cosmos16x5p9utmncgtqdyezljsy0ukujtzgjp7esmu54","balance":"20000000000000000stake"}
+{cosmos142aw0mjx2v0rya2pqj2hfqrnpsuavd4kafyrkr 9999999996501271stake}
+relayer-2 : baton-2 : {"address":"cosmos142aw0mjx2v0rya2pqj2hfqrnpsuavd4kafyrkr","balance":"9999999996501271stake"}
+{cosmos1atwmkmadwxh96ya0wsepm7yyj6mvfpjtw9at2s 20000000000000000stake}
+relayer-1 : baton-2 : {"address":"cosmos1atwmkmadwxh96ya0wsepm7yyj6mvfpjtw9at2s","balance":"20000000000000000stake"}
+{cosmos1le9x37vzvfyjprzq850uydvugrsta9mmt5p9sc 9999999997379907stake}
+relayer-4 : baton-3 : {"address":"cosmos1le9x37vzvfyjprzq850uydvugrsta9mmt5p9sc","balance":"9999999997379907stake"}
+{cosmos1y6me8gpwl4pagvd4k8la8pnwswrs3ul8r3rvm0 9999999998340185stake}
+relayer-2 : baton-3 : {"address":"cosmos1y6me8gpwl4pagvd4k8la8pnwswrs3ul8r3rvm0","balance":"9999999998340185stake"}
+{cosmos1lksg79u5cgrvctvmyprjmzrwatanefn358vuyw 9999999985818540stake}
+relayer-3 : baton-3 : {"address":"cosmos1lksg79u5cgrvctvmyprjmzrwatanefn358vuyw","balance":"9999999985818540stake"}
+{cosmos1kkpsr95gly9xn6rgepsghm8juj56mhad26nphf 9999999987204550stake}
+relayer-1 : baton-3 : {"address":"cosmos1kkpsr95gly9xn6rgepsghm8juj56mhad26nphf","balance":"9999999987204550stake"}
+{cosmos1tan25fyqtnha7fsatt37gaugcd4d5xtle4gher 9999999985323325stake}
+relayer-4 : baton-4 : {"address":"cosmos1tan25fyqtnha7fsatt37gaugcd4d5xtle4gher","balance":"9999999985323325stake"}
+{cosmos1kltrcezp9qrwsw0u3ph6m4jkuhgnvtzgl5dpxh 10000000000000000stake}
+relayer-2 : baton-4 : {"address":"cosmos1kltrcezp9qrwsw0u3ph6m4jkuhgnvtzgl5dpxh","balance":"10000000000000000stake"}
+{cosmos1x9c62ptyp7ukapvme6a4axgsnf0j44ug9j4jg8 19999999996937151stake}
+relayer-3 : baton-4 : {"address":"cosmos1x9c62ptyp7ukapvme6a4axgsnf0j44ug9j4jg8","balance":"19999999996937151stake"}
+{cosmos15nsxtsrluv9mxvsshz66zv74kquqeel25m7c09 20000000000000000stake}
+relayer-1 : baton-4 : {"address":"cosmos15nsxtsrluv9mxvsshz66zv74kquqeel25m7c09","balance":"20000000000000000stake"}
+{cosmos1yhdjq4j9vxj2m8j62atpzdetyh98nhn7c4fgru 9999999987338384stake}
+relayer-4 : baton-5 : {"address":"cosmos1yhdjq4j9vxj2m8j62atpzdetyh98nhn7c4fgru","balance":"9999999987338384stake"}
+{cosmos145v5zk3lpl9c4p08f353j5dns3jqjqr9lpryfl 19999999985020118stake}
+relayer-2 : baton-5 : {"address":"cosmos145v5zk3lpl9c4p08f353j5dns3jqjqr9lpryfl","balance":"19999999985020118stake"}
+{cosmos1nyqutpdv9tepnz0x6jwtf20w36nt2rjjs9ach6 19999999997885803stake}
+relayer-3 : baton-5 : {"address":"cosmos1nyqutpdv9tepnz0x6jwtf20w36nt2rjjs9ach6","balance":"19999999997885803stake"}
+{cosmos1unx6pshd5c93zxhp03vs6nz5tk8n8ppe0l55td 19999999997914364stake}
+relayer-1 : baton-5 : {"address":"cosmos1unx6pshd5c93zxhp03vs6nz5tk8n8ppe0l55td","balance":"19999999997914364stake"}
+{cosmos1gaym6cc88jxrf37t6xlhhu8jx42etq29hqdflq 19999999986919812stake}
+relayer-4 : baton-6 : {"address":"cosmos1gaym6cc88jxrf37t6xlhhu8jx42etq29hqdflq","balance":"19999999986919812stake"}
+{cosmos1s90h2f44u7jzd3n8q6lutmflvulv7t3tchsj6f 19999999997172357stake}
+relayer-2 : baton-6 : {"address":"cosmos1s90h2f44u7jzd3n8q6lutmflvulv7t3tchsj6f","balance":"19999999997172357stake"}
+{cosmos1kz67tc46ne2j0m4hnp48t4xpl2jw5rl3us050t 19999999998932140stake}
+relayer-3 : baton-6 : {"address":"cosmos1kz67tc46ne2j0m4hnp48t4xpl2jw5rl3us050t","balance":"19999999998932140stake"}
+{cosmos1nuf82djfwl5zz0eczh89fnwlv9xqrar37s2myl 9999999985748831stake}
+relayer-1 : baton-6 : {"address":"cosmos1nuf82djfwl5zz0eczh89fnwlv9xqrar37s2myl","balance":"9999999985748831stake"}
+{cosmos1q5ph94wl8x9vuhvxcl2kyhq6hjxgesar2v5t6m 9999999987283565stake}
+relayer-4 : baton-7 : {"address":"cosmos1q5ph94wl8x9vuhvxcl2kyhq6hjxgesar2v5t6m","balance":"9999999987283565stake"}
+{cosmos1c3mpqxshgslu68waplakc5er7u8fe85254exs6 19999999983174048stake}
+relayer-2 : baton-7 : {"address":"cosmos1c3mpqxshgslu68waplakc5er7u8fe85254exs6","balance":"19999999983174048stake"}
+{cosmos1l3fnla4erwp9su7xv6gja2mszr7ss9y9ar9k7w 9999999997888917stake}
+relayer-3 : baton-7 : {"address":"cosmos1l3fnla4erwp9su7xv6gja2mszr7ss9y9ar9k7w","balance":"9999999997888917stake"}
+{cosmos17shda2zpap8v09trtfmyxy22fv05mkn2j40s3l 9999999998934000stake}
+relayer-1 : baton-7 : {"address":"cosmos17shda2zpap8v09trtfmyxy22fv05mkn2j40s3l","balance":"9999999998934000stake"}
+{cosmos1qsr48p3xy22p0r80elf6dn46252f0jd9y3nx6p 19999999996899049stake}
+relayer-4 : baton-8 : {"address":"cosmos1qsr48p3xy22p0r80elf6dn46252f0jd9y3nx6p","balance":"19999999996899049stake"}
+{cosmos1n37vfklcs009d9d5t8tnga85fk65rdzxs4yln0 9999999977004225stake}
+relayer-2 : baton-8 : {"address":"cosmos1n37vfklcs009d9d5t8tnga85fk65rdzxs4yln0","balance":"9999999977004225stake"}
+{cosmos1sh2faywrhmzdwq9k3anyk6747smzlgy8wdyme9 19999999983024019stake}
+relayer-3 : baton-8 : {"address":"cosmos1sh2faywrhmzdwq9k3anyk6747smzlgy8wdyme9","balance":"19999999983024019stake"}
+{cosmos1ua0y2vk5xa8ff7zl2y5vlgg6cjah7a3amzz82x 9999999998416012stake}
+relayer-1 : baton-8 : {"address":"cosmos1ua0y2vk5xa8ff7zl2y5vlgg6cjah7a3amzz82x","balance":"9999999998416012stake"}
+{cosmos1xpnt66lpt7l0hfea7njlnywd5fv5y5nrytv5z3 10000000000000000stake}
+relayer-4 : baton-9 : {"address":"cosmos1xpnt66lpt7l0hfea7njlnywd5fv5y5nrytv5z3","balance":"10000000000000000stake"}
+{cosmos1gupsrwd4gsnl0cr37z9vh0235z4dqmeq3ntmdg 19999999984557570stake}
+relayer-2 : baton-9 : {"address":"cosmos1gupsrwd4gsnl0cr37z9vh0235z4dqmeq3ntmdg","balance":"19999999984557570stake"}
+{cosmos1z36qh3gv2lvq6g08vc8cvz8u3dwhkpmxwast8m 19999999984027214stake}
+relayer-3 : baton-9 : {"address":"cosmos1z36qh3gv2lvq6g08vc8cvz8u3dwhkpmxwast8m","balance":"19999999984027214stake"}
+{cosmos1mym9n5yw8765x0qvhm0g7aferp20preerzx88p 10000000000000000stake}
+relayer-1 : baton-9 : {"address":"cosmos1mym9n5yw8765x0qvhm0g7aferp20preerzx88p","balance":"10000000000000000stake"}
+{cosmos1ehy90kcp4x7sx59nga7j5f0edl6gdcgjtkxpg5 20000000000000000stake}
+relayer-4 : baton-10 : {"address":"cosmos1ehy90kcp4x7sx59nga7j5f0edl6gdcgjtkxpg5","balance":"20000000000000000stake"}
+{cosmos147l5v03dqqwzn3ynwpxy6yey0hgqz4x9dyff9d 19999999985384470stake}
+relayer-3 : baton-10 : {"address":"cosmos147l5v03dqqwzn3ynwpxy6yey0hgqz4x9dyff9d","balance":"19999999985384470stake"}
+{cosmos1w8f992epqdqevn4afms65lpq7hu7vct6ckrjvz 19999999996062214stake}
+relayer-2 : baton-10 : {"address":"cosmos1w8f992epqdqevn4afms65lpq7hu7vct6ckrjvz","balance":"19999999996062214stake"}
+{cosmos1unj048ge5t2awtd0nhms6xp5v9u3cj5m6pjgz3 19999999987211101stake}
+relayer-1 : baton-10 : {"address":"cosmos1unj048ge5t2awtd0nhms6xp5v9u3cj5m6pjgz3","balance":"19999999987211101stake"}
+Total stake: 629999999698828232
+TX Count for event sends on chain baton-6 is 0
+TX Count for event sends on chain baton-4 is 0
+TX Count for event acknowledgments on chain baton-3 is 0
+TX Count for event sends on chain baton-10 is 0
+TX Count for event receives on chain baton-8 is 0
+TX Count for event receives on chain baton-5 is 2
+TX Count for event receives on chain baton-2 is 4
+TX Count for event receives on chain baton-9 is 2
+TX Count for event sends on chain baton-3 is 0
+TX Count for event acknowledgments on chain baton-2 is 0
+TX Count for event acknowledgments on chain baton-5 is 0
+TX Count for event acknowledgments on chain baton-9 is 0
+TX Count for event sends on chain baton-9 is 0
+TX Count for event sends on chain baton-2 is 0
+TX Count for event acknowledgments on chain baton-8 is 21
+TX Count for event sends on chain baton-5 is 0
+TX Count for event sends on chain baton-8 is 21
+TX Count for event updates on chain baton-4 is 49
+TX Count for event updates on chain baton-2 is 53
+TX Count for event updates on chain baton-7 is 116
+TX Count for event receives on chain baton-4 is 2
+TX Count for event acknowledgments on chain baton-4 is 0
+TX Count for event receives on chain baton-7 is 2
+TX Count for event updates on chain baton-1 is 92
+TX Count for event acknowledgments on chain baton-7 is 0
+TX Count for event receives on chain baton-1 is 2
+TX Count for event updates on chain baton-3 is 99
+TX Count for event sends on chain baton-7 is 0
+TX Count for event acknowledgments on chain baton-1 is 0
+TX Count for event receives on chain baton-3 is 3
+TX Count for event updates on chain baton-10 is 97
+TX Count for event sends on chain baton-1 is 0
+TX Count for event updates on chain baton-5 is 111
+TX Count for event updates on chain baton-8 is 149
+TX Count for event updates on chain baton-6 is 88
+TX Count for event updates on chain baton-9 is 104
+TX Count for event receives on chain baton-10 is 2
+TX Count for event receives on chain baton-6 is 2
+TX Count for event acknowledgments on chain baton-10 is 0
+TX Count for event acknowledgments on chain baton-6 is 0
+Total TXs: Recv = 21, Send = 21, Ack = 21, Update = 958, Total = 1021
+Path 1: [baton-8 baton-7 baton-5 baton-9 baton-10 baton-6 baton-4]
+Checking relayer /relayer.3.up2ues68nwhes4hafkjw9awxs chain baton-8
+Checking relayer /relayer.3.up2ues68nwhes4hafkjw9awxs chain baton-4
+Sending on channel channel-4
+Path 2: [baton-4 baton-6 baton-10 baton-9 baton-5 baton-7 baton-8]
+Checking relayer /relayer.3.up2ues68nwhes4hafkjw9awxs chain baton-4
+Checking relayer /relayer.3.up2ues68nwhes4hafkjw9awxs chain baton-8
+Sending on channel channel-1
+Sending from baton-8 to baton-4...
+[batond tx ibc-transfer transfer transfer channel-4 cosmos10xmxewk0cch2lwdxjza8g39j8uek82ydete20x 1000stake --from alice --gas auto --packet-timeout-height 0-0 -y]
+Container ID: leader-8
+gas estimate: 63095
+code: 0
+codespace: ""
+data: ""
+events: []
+gas_used: "0"
+gas_wanted: "0"
+height: "0"
+info: ""
+logs: []
+raw_log: '[]'
+timestamp: ""
+tx: null
+txhash: 6685CA1D89F2705AF964B59CE233C4D6DEFA0D0E72A6DA073BF25E7FC3CB3A8B
+
+Waiting for account details to update...
+Start Height: 3768, End Height 3804, RTT: 36
+{cosmos1n4c4zcqdhafn8npw59pnr43dnrzpv76vuh97z2 19999999985001446stake}
+relayer-4 : baton-1 : {"address":"cosmos1n4c4zcqdhafn8npw59pnr43dnrzpv76vuh97z2","balance":"19999999985001446stake"}
+{cosmos1uwk8nvn6qswek7xavgf8h2krz0qxdgztzg3q8x 19999999998338675stake}
+relayer-2 : baton-1 : {"address":"cosmos1uwk8nvn6qswek7xavgf8h2krz0qxdgztzg3q8x","balance":"19999999998338675stake"}
+{cosmos1x47rwnrnda5nzdsa2syec4lee0caj8rz596pxf 10000000000000000stake}
+relayer-3 : baton-1 : {"address":"cosmos1x47rwnrnda5nzdsa2syec4lee0caj8rz596pxf","balance":"10000000000000000stake"}
+{cosmos1hguvlpyy27f6u6m7d6frmukanq28e0sw7q2gpf 19999999985796296stake}
+relayer-1 : baton-1 : {"address":"cosmos1hguvlpyy27f6u6m7d6frmukanq28e0sw7q2gpf","balance":"19999999985796296stake"}
+{cosmos1jsfgcgn9ysc8ajayfmmkax6estd24gxadjfnnt 19999999985388673stake}
+relayer-4 : baton-2 : {"address":"cosmos1jsfgcgn9ysc8ajayfmmkax6estd24gxadjfnnt","balance":"19999999985388673stake"}
+{cosmos142aw0mjx2v0rya2pqj2hfqrnpsuavd4kafyrkr 9999999996501271stake}
+relayer-2 : baton-2 : {"address":"cosmos142aw0mjx2v0rya2pqj2hfqrnpsuavd4kafyrkr","balance":"9999999996501271stake"}
+{cosmos16x5p9utmncgtqdyezljsy0ukujtzgjp7esmu54 20000000000000000stake}
+relayer-3 : baton-2 : {"address":"cosmos16x5p9utmncgtqdyezljsy0ukujtzgjp7esmu54","balance":"20000000000000000stake"}
+{cosmos1atwmkmadwxh96ya0wsepm7yyj6mvfpjtw9at2s 20000000000000000stake}
+relayer-1 : baton-2 : {"address":"cosmos1atwmkmadwxh96ya0wsepm7yyj6mvfpjtw9at2s","balance":"20000000000000000stake"}
+{cosmos1le9x37vzvfyjprzq850uydvugrsta9mmt5p9sc 9999999997379907stake}
+relayer-4 : baton-3 : {"address":"cosmos1le9x37vzvfyjprzq850uydvugrsta9mmt5p9sc","balance":"9999999997379907stake"}
+{cosmos1y6me8gpwl4pagvd4k8la8pnwswrs3ul8r3rvm0 9999999998340185stake}
+relayer-2 : baton-3 : {"address":"cosmos1y6me8gpwl4pagvd4k8la8pnwswrs3ul8r3rvm0","balance":"9999999998340185stake"}
+{cosmos1lksg79u5cgrvctvmyprjmzrwatanefn358vuyw 9999999985818540stake}
+relayer-3 : baton-3 : {"address":"cosmos1lksg79u5cgrvctvmyprjmzrwatanefn358vuyw","balance":"9999999985818540stake"}
+{cosmos1kkpsr95gly9xn6rgepsghm8juj56mhad26nphf 9999999987204550stake}
+relayer-1 : baton-3 : {"address":"cosmos1kkpsr95gly9xn6rgepsghm8juj56mhad26nphf","balance":"9999999987204550stake"}
+{cosmos1tan25fyqtnha7fsatt37gaugcd4d5xtle4gher 9999999985323325stake}
+relayer-4 : baton-4 : {"address":"cosmos1tan25fyqtnha7fsatt37gaugcd4d5xtle4gher","balance":"9999999985323325stake"}
+{cosmos1x9c62ptyp7ukapvme6a4axgsnf0j44ug9j4jg8 19999999996161838stake}
+relayer-3 : baton-4 : {"address":"cosmos1x9c62ptyp7ukapvme6a4axgsnf0j44ug9j4jg8","balance":"19999999996161838stake"}
+{cosmos15nsxtsrluv9mxvsshz66zv74kquqeel25m7c09 20000000000000000stake}
+relayer-1 : baton-4 : {"address":"cosmos15nsxtsrluv9mxvsshz66zv74kquqeel25m7c09","balance":"20000000000000000stake"}
+{cosmos1kltrcezp9qrwsw0u3ph6m4jkuhgnvtzgl5dpxh 10000000000000000stake}
+relayer-2 : baton-4 : {"address":"cosmos1kltrcezp9qrwsw0u3ph6m4jkuhgnvtzgl5dpxh","balance":"10000000000000000stake"}
+{cosmos1yhdjq4j9vxj2m8j62atpzdetyh98nhn7c4fgru 9999999987338384stake}
+relayer-4 : baton-5 : {"address":"cosmos1yhdjq4j9vxj2m8j62atpzdetyh98nhn7c4fgru","balance":"9999999987338384stake"}
+{cosmos1unx6pshd5c93zxhp03vs6nz5tk8n8ppe0l55td 19999999997914364stake}
+relayer-1 : baton-5 : {"address":"cosmos1unx6pshd5c93zxhp03vs6nz5tk8n8ppe0l55td","balance":"19999999997914364stake"}
+{cosmos1nyqutpdv9tepnz0x6jwtf20w36nt2rjjs9ach6 19999999997586211stake}
+relayer-3 : baton-5 : {"address":"cosmos1nyqutpdv9tepnz0x6jwtf20w36nt2rjjs9ach6","balance":"19999999997586211stake"}
+{cosmos145v5zk3lpl9c4p08f353j5dns3jqjqr9lpryfl 19999999985020118stake}
+relayer-2 : baton-5 : {"address":"cosmos145v5zk3lpl9c4p08f353j5dns3jqjqr9lpryfl","balance":"19999999985020118stake"}
+{cosmos1gaym6cc88jxrf37t6xlhhu8jx42etq29hqdflq 19999999986919812stake}
+relayer-4 : baton-6 : {"address":"cosmos1gaym6cc88jxrf37t6xlhhu8jx42etq29hqdflq","balance":"19999999986919812stake"}
+{cosmos1kz67tc46ne2j0m4hnp48t4xpl2jw5rl3us050t 19999999998632320stake}
+relayer-3 : baton-6 : {"address":"cosmos1kz67tc46ne2j0m4hnp48t4xpl2jw5rl3us050t","balance":"19999999998632320stake"}
+{cosmos1nuf82djfwl5zz0eczh89fnwlv9xqrar37s2myl 9999999985748831stake}
+relayer-1 : baton-6 : {"address":"cosmos1nuf82djfwl5zz0eczh89fnwlv9xqrar37s2myl","balance":"9999999985748831stake"}
+{cosmos1s90h2f44u7jzd3n8q6lutmflvulv7t3tchsj6f 19999999997172357stake}
+relayer-2 : baton-6 : {"address":"cosmos1s90h2f44u7jzd3n8q6lutmflvulv7t3tchsj6f","balance":"19999999997172357stake"}
+{cosmos1q5ph94wl8x9vuhvxcl2kyhq6hjxgesar2v5t6m 9999999987283565stake}
+relayer-4 : baton-7 : {"address":"cosmos1q5ph94wl8x9vuhvxcl2kyhq6hjxgesar2v5t6m","balance":"9999999987283565stake"}
+{cosmos1l3fnla4erwp9su7xv6gja2mszr7ss9y9ar9k7w 9999999997595318stake}
+relayer-3 : baton-7 : {"address":"cosmos1l3fnla4erwp9su7xv6gja2mszr7ss9y9ar9k7w","balance":"9999999997595318stake"}
+{cosmos17shda2zpap8v09trtfmyxy22fv05mkn2j40s3l 9999999998934000stake}
+relayer-1 : baton-7 : {"address":"cosmos17shda2zpap8v09trtfmyxy22fv05mkn2j40s3l","balance":"9999999998934000stake"}
+{cosmos1c3mpqxshgslu68waplakc5er7u8fe85254exs6 19999999983174048stake}
+relayer-2 : baton-7 : {"address":"cosmos1c3mpqxshgslu68waplakc5er7u8fe85254exs6","balance":"19999999983174048stake"}
+{cosmos1qsr48p3xy22p0r80elf6dn46252f0jd9y3nx6p 19999999996899049stake}
+relayer-4 : baton-8 : {"address":"cosmos1qsr48p3xy22p0r80elf6dn46252f0jd9y3nx6p","balance":"19999999996899049stake"}
+{cosmos1sh2faywrhmzdwq9k3anyk6747smzlgy8wdyme9 19999999982358175stake}
+relayer-3 : baton-8 : {"address":"cosmos1sh2faywrhmzdwq9k3anyk6747smzlgy8wdyme9","balance":"19999999982358175stake"}
+{cosmos1ua0y2vk5xa8ff7zl2y5vlgg6cjah7a3amzz82x 9999999998416012stake}
+relayer-1 : baton-8 : {"address":"cosmos1ua0y2vk5xa8ff7zl2y5vlgg6cjah7a3amzz82x","balance":"9999999998416012stake"}
+{cosmos1n37vfklcs009d9d5t8tnga85fk65rdzxs4yln0 9999999977004225stake}
+relayer-2 : baton-8 : {"address":"cosmos1n37vfklcs009d9d5t8tnga85fk65rdzxs4yln0","balance":"9999999977004225stake"}
+{cosmos1xpnt66lpt7l0hfea7njlnywd5fv5y5nrytv5z3 10000000000000000stake}
+relayer-4 : baton-9 : {"address":"cosmos1xpnt66lpt7l0hfea7njlnywd5fv5y5nrytv5z3","balance":"10000000000000000stake"}
+{cosmos1z36qh3gv2lvq6g08vc8cvz8u3dwhkpmxwast8m 19999999983727355stake}
+relayer-3 : baton-9 : {"address":"cosmos1z36qh3gv2lvq6g08vc8cvz8u3dwhkpmxwast8m","balance":"19999999983727355stake"}
+{cosmos1mym9n5yw8765x0qvhm0g7aferp20preerzx88p 10000000000000000stake}
+relayer-1 : baton-9 : {"address":"cosmos1mym9n5yw8765x0qvhm0g7aferp20preerzx88p","balance":"10000000000000000stake"}
+{cosmos1gupsrwd4gsnl0cr37z9vh0235z4dqmeq3ntmdg 19999999984557570stake}
+relayer-2 : baton-9 : {"address":"cosmos1gupsrwd4gsnl0cr37z9vh0235z4dqmeq3ntmdg","balance":"19999999984557570stake"}
+{cosmos1ehy90kcp4x7sx59nga7j5f0edl6gdcgjtkxpg5 20000000000000000stake}
+relayer-4 : baton-10 : {"address":"cosmos1ehy90kcp4x7sx59nga7j5f0edl6gdcgjtkxpg5","balance":"20000000000000000stake"}
+{cosmos147l5v03dqqwzn3ynwpxy6yey0hgqz4x9dyff9d 19999999985084794stake}
+relayer-3 : baton-10 : {"address":"cosmos147l5v03dqqwzn3ynwpxy6yey0hgqz4x9dyff9d","balance":"19999999985084794stake"}
+{cosmos1w8f992epqdqevn4afms65lpq7hu7vct6ckrjvz 19999999996062214stake}
+relayer-2 : baton-10 : {"address":"cosmos1w8f992epqdqevn4afms65lpq7hu7vct6ckrjvz","balance":"19999999996062214stake"}
+{cosmos1unj048ge5t2awtd0nhms6xp5v9u3cj5m6pjgz3 19999999987211101stake}
+relayer-1 : baton-10 : {"address":"cosmos1unj048ge5t2awtd0nhms6xp5v9u3cj5m6pjgz3","balance":"19999999987211101stake"}
+Total stake: 629999999695894529
+TX Count for event receives on chain baton-6 is 2
+TX Count for event receives on chain baton-8 is 0
+TX Count for event acknowledgments on chain baton-1 is 0
+TX Count for event sends on chain baton-10 is 0
+TX Count for event receives on chain baton-7 is 2
+TX Count for event receives on chain baton-4 is 3
+TX Count for event receives on chain baton-5 is 2
+TX Count for event receives on chain baton-9 is 2
+TX Count for event receives on chain baton-3 is 3
+TX Count for event acknowledgments on chain baton-6 is 0
+TX Count for event sends on chain baton-1 is 0
+TX Count for event acknowledgments on chain baton-4 is 0
+TX Count for event acknowledgments on chain baton-3 is 0
+TX Count for event acknowledgments on chain baton-7 is 0
+TX Count for event acknowledgments on chain baton-5 is 0
+TX Count for event acknowledgments on chain baton-9 is 0
+TX Count for event sends on chain baton-6 is 0
+TX Count for event sends on chain baton-4 is 0
+TX Count for event sends on chain baton-7 is 0
+TX Count for event sends on chain baton-3 is 0
+TX Count for event acknowledgments on chain baton-8 is 22
+TX Count for event sends on chain baton-5 is 0
+TX Count for event sends on chain baton-9 is 0
+TX Count for event sends on chain baton-8 is 22
+TX Count for event updates on chain baton-2 is 53
+TX Count for event receives on chain baton-2 is 4
+TX Count for event acknowledgments on chain baton-2 is 0
+TX Count for event sends on chain baton-2 is 0
+TX Count for event updates on chain baton-4 is 51
+TX Count for event updates on chain baton-7 is 118
+TX Count for event updates on chain baton-1 is 92
+TX Count for event updates on chain baton-3 is 99
+TX Count for event updates on chain baton-10 is 99
+TX Count for event receives on chain baton-1 is 2
+TX Count for event updates on chain baton-8 is 151
+TX Count for event updates on chain baton-5 is 113
+TX Count for event updates on chain baton-9 is 106
+TX Count for event receives on chain baton-10 is 2
+TX Count for event acknowledgments on chain baton-10 is 0
+TX Count for event updates on chain baton-6 is 90
+Total TXs: Recv = 22, Send = 22, Ack = 22, Update = 972, Total = 1038
+Path 1: [baton-8 baton-7 baton-5]
+Checking relayer /relayer.2.2voxi4qg2k0df8w2rbxnuzwht chain baton-8
+Checking relayer /relayer.2.2voxi4qg2k0df8w2rbxnuzwht chain baton-5
+Sending on channel channel-5
+Path 2: [baton-5 baton-7 baton-8]
+Checking relayer /relayer.2.2voxi4qg2k0df8w2rbxnuzwht chain baton-5
+Checking relayer /relayer.2.2voxi4qg2k0df8w2rbxnuzwht chain baton-8
+Sending on channel channel-2
+Sending from baton-8 to baton-5...
+[batond tx ibc-transfer transfer transfer channel-5 cosmos10xmxewk0cch2lwdxjza8g39j8uek82ydete20x 1000stake --from alice --gas auto --packet-timeout-height 0-0 -y]
+Container ID: leader-8
+gas estimate: 62759
+code: 0
+codespace: ""
+data: ""
+events: []
+gas_used: "0"
+gas_wanted: "0"
+height: "0"
+info: ""
+logs: []
+raw_log: '[]'
+timestamp: ""
+tx: null
+txhash: F197C9EA2A7ADA08358335FEE6155BB030917A0A53B0313E8C1A84E2FE0187C1
+
+Waiting for account details to update...
+Start Height: 3815, End Height 3833, RTT: 18
+{cosmos1n4c4zcqdhafn8npw59pnr43dnrzpv76vuh97z2 19999999985001446stake}
+relayer-4 : baton-1 : {"address":"cosmos1n4c4zcqdhafn8npw59pnr43dnrzpv76vuh97z2","balance":"19999999985001446stake"}
+{cosmos1x47rwnrnda5nzdsa2syec4lee0caj8rz596pxf 10000000000000000stake}
+relayer-3 : baton-1 : {"address":"cosmos1x47rwnrnda5nzdsa2syec4lee0caj8rz596pxf","balance":"10000000000000000stake"}
+{cosmos1uwk8nvn6qswek7xavgf8h2krz0qxdgztzg3q8x 19999999998338675stake}
+relayer-2 : baton-1 : {"address":"cosmos1uwk8nvn6qswek7xavgf8h2krz0qxdgztzg3q8x","balance":"19999999998338675stake"}
+{cosmos1hguvlpyy27f6u6m7d6frmukanq28e0sw7q2gpf 19999999985796296stake}
+relayer-1 : baton-1 : {"address":"cosmos1hguvlpyy27f6u6m7d6frmukanq28e0sw7q2gpf","balance":"19999999985796296stake"}
+{cosmos1jsfgcgn9ysc8ajayfmmkax6estd24gxadjfnnt 19999999985388673stake}
+relayer-4 : baton-2 : {"address":"cosmos1jsfgcgn9ysc8ajayfmmkax6estd24gxadjfnnt","balance":"19999999985388673stake"}
+{cosmos16x5p9utmncgtqdyezljsy0ukujtzgjp7esmu54 20000000000000000stake}
+relayer-3 : baton-2 : {"address":"cosmos16x5p9utmncgtqdyezljsy0ukujtzgjp7esmu54","balance":"20000000000000000stake"}
+{cosmos142aw0mjx2v0rya2pqj2hfqrnpsuavd4kafyrkr 9999999996501271stake}
+relayer-2 : baton-2 : {"address":"cosmos142aw0mjx2v0rya2pqj2hfqrnpsuavd4kafyrkr","balance":"9999999996501271stake"}
+{cosmos1atwmkmadwxh96ya0wsepm7yyj6mvfpjtw9at2s 20000000000000000stake}
+relayer-1 : baton-2 : {"address":"cosmos1atwmkmadwxh96ya0wsepm7yyj6mvfpjtw9at2s","balance":"20000000000000000stake"}
+{cosmos1le9x37vzvfyjprzq850uydvugrsta9mmt5p9sc 9999999997379907stake}
+relayer-4 : baton-3 : {"address":"cosmos1le9x37vzvfyjprzq850uydvugrsta9mmt5p9sc","balance":"9999999997379907stake"}
+{cosmos1lksg79u5cgrvctvmyprjmzrwatanefn358vuyw 9999999985818540stake}
+relayer-3 : baton-3 : {"address":"cosmos1lksg79u5cgrvctvmyprjmzrwatanefn358vuyw","balance":"9999999985818540stake"}
+{cosmos1y6me8gpwl4pagvd4k8la8pnwswrs3ul8r3rvm0 9999999998340185stake}
+relayer-2 : baton-3 : {"address":"cosmos1y6me8gpwl4pagvd4k8la8pnwswrs3ul8r3rvm0","balance":"9999999998340185stake"}
+{cosmos1kkpsr95gly9xn6rgepsghm8juj56mhad26nphf 9999999987204550stake}
+relayer-1 : baton-3 : {"address":"cosmos1kkpsr95gly9xn6rgepsghm8juj56mhad26nphf","balance":"9999999987204550stake"}
+{cosmos1tan25fyqtnha7fsatt37gaugcd4d5xtle4gher 9999999985323325stake}
+relayer-4 : baton-4 : {"address":"cosmos1tan25fyqtnha7fsatt37gaugcd4d5xtle4gher","balance":"9999999985323325stake"}

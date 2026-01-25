@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package baton.mail;
+
+import "gogoproto/gogo.proto";
+import "baton/mail/params.proto";
+
+option go_package = "baton/x/mail/types";
+
+// GenesisState defines the mail module's genesis state.
+message GenesisState {
+  Params params  = 1 [(gogoproto.nullable) = false];
+  string port_id = 2;
+}
+

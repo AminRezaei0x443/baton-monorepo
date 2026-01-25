@@ -1,0 +1,98 @@
+syntax = "proto3";
+
+package baton.router;
+
+option go_package = "baton/x/router/types";
+
+import "gogoproto/gogo.proto";
+import "baton/router/table.proto";
+import "ibc/core/client/v1/client.proto";
+
+// Msg defines the Msg service.
+service Msg {
+  rpc Flood              (MsgFlood             ) returns (MsgFloodResponse             );
+  rpc UpdateRoutingTable (MsgUpdateRoutingTable) returns (MsgUpdateRoutingTableResponse);
+  rpc Configure          (MsgConfigure         ) returns (MsgConfigureResponse         );
+  rpc DeactivateChannel  (MsgDeactivateChannel ) returns (MsgDeactivateChannelResponse );
+  rpc ActivateChannel    (MsgActivateChannel   ) returns (MsgActivateChannelResponse   );
+  rpc FlipChannelStatus  (MsgFlipChannelStatus ) returns (MsgFlipChannelStatusResponse );
+  rpc Clear              (MsgClear             ) returns (MsgClearResponse             );
+  rpc SubmitPath         (MsgSubmitPath        ) returns (MsgSubmitPathResponse        );
+  rpc StoreLsa           (MsgStoreLsa          ) returns (MsgStoreLsaResponse          );
+  rpc AcceptLsa          (MsgAcceptLsa         ) returns (MsgAcceptLsaResponse         );
+}
+message MsgFlood {
+  string creator = 1;
+}
+
+message MsgFloodResponse {}
+
+message MsgUpdateRoutingTable {
+  string creator = 1;
+}
+
+message MsgUpdateRoutingTableResponse {
+  string table = 1;
+}
+
+message MsgConfigure {
+  string creator = 1;
+}
+
+message MsgConfigureResponse {}
+
+message MsgDeactivateChannel {
+  string creator   = 1;
+  string channelId = 2;
+}
+
+message MsgDeactivateChannelResponse {}
+
+message MsgActivateChannel {
+  string creator   = 1;
+  string channelId = 2;
+}
+
+message MsgActivateChannelResponse {}
+
+message MsgFlipChannelStatus {
+  string creator   = 1;
+  string channelId = 2;
+}
+
+message MsgFlipChannelStatusResponse {}
+
+message MsgClear {
+  string creator = 1;
+}
+
+message MsgClearResponse {}
+
+message MsgSubmitPath {
+           string creator     = 1;
+           string destination = 2;
+  repeated string hops        = 3;
+}
+
+message MsgSubmitPathResponse {
+  bool created = 1;
+}
+
+message MsgStoreLsa {
+  string creator = 1;
+}
+
+message MsgStoreLsaResponse {}
+
+message MsgAcceptLsa {
+  string creator = 1;
+  string memo = 2;
+  baton.router.FloodMsg lsa = 3;
+  bytes                     proof_commitment = 4 [(gogoproto.moretags) = "yaml:\"proof_commitment\""];
+  ibc.core.client.v1.Height proof_height     = 5 [(gogoproto.moretags) = "yaml:\"proof_height\""];
+  string dst_connection = 6;
+  repeated string connection_hops = 7;
+}
+
+message MsgAcceptLsaResponse {}
+

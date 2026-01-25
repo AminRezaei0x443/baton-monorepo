@@ -1,0 +1,44 @@
+syntax = "proto3";
+
+package baton.mail;
+
+option go_package = "baton/x/mail/types";
+
+// Msg defines the Msg service.
+service Msg {
+  rpc Send       (MsgSend      ) returns (MsgSendResponse      );
+  rpc SendLetter (MsgSendLetter) returns (MsgSendLetterResponse);
+  rpc ResetBatch (MsgResetBatch) returns (MsgResetBatchResponse);
+}
+message MsgSend {
+  string creator = 1;
+  string channel = 2;
+  string port    = 3;
+  string message = 4;
+  bool batch = 5;
+}
+
+message MsgSendResponse {}
+
+message MsgList {
+  repeated MsgSend msgs = 1;
+}
+
+message MsgSendLetter {
+  string from             = 5;
+  string message          = 6;
+  string creator          = 1;
+  string port             = 2;
+  string channelID        = 3;
+  uint64 timeoutTimestamp = 4;
+}
+
+message MsgSendLetterResponse {
+}
+
+message MsgResetBatch {
+  string creator = 1;
+}
+
+message MsgResetBatchResponse {}
+

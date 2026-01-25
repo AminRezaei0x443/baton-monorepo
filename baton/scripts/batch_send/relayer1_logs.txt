@@ -1,0 +1,196 @@
+2024-06-26T13:08:25.777459Z	info	Debug server listening	{"sys": "debughttp", "addr": ":5183"}
+2024-06-26T13:08:25.791759Z	info	Chain is not yet in sync	{"chain_name": "baton-1", "chain_id": "baton-1", "chain_id": "baton-1", "latest_queried_block": 488, "latest_height": 508}
+2024-06-26T13:08:25.791981Z	info	Chain is not yet in sync	{"chain_name": "baton-0", "chain_id": "baton-0", "chain_id": "baton-0", "latest_queried_block": 488, "latest_height": 508}
+2024-06-26T13:08:25.792898Z	info	Chain is not yet in sync	{"chain_name": "baton-2", "chain_id": "baton-2", "chain_id": "baton-2", "latest_queried_block": 488, "latest_height": 508}
+2024-06-26T13:08:26.781578Z	info	Chain is in sync	{"chain_name": "baton-2", "chain_id": "baton-2", "chain_id": "baton-2"}
+2024-06-26T13:08:26.781578Z	info	Chain is in sync	{"chain_name": "baton-0", "chain_id": "baton-0", "chain_id": "baton-0"}
+2024-06-26T13:08:26.781581Z	info	Chain is in sync	{"chain_name": "baton-1", "chain_id": "baton-1", "chain_id": "baton-1"}
+2024-06-26T13:10:50.860716Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-0", "chain_id": "baton-0", "height": 649, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #649"}
+2024-06-26T13:10:51.852968Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-2", "chain_id": "baton-2", "height": 650, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #650"}
+2024-06-26T13:11:19.868225Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-1", "chain_id": "baton-1", "height": 677, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #677"}
+2024-06-26T13:11:50.884917Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-1", "chain_id": "baton-1", "height": 707, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #707"}
+2024-06-26T13:12:19.899576Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-1", "chain_id": "baton-1", "height": 735, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #735"}
+2024-06-26T13:12:50.913964Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-0", "chain_id": "baton-0", "height": 765, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #765"}
+2024-06-26T13:13:19.925783Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-1", "chain_id": "baton-1", "height": 793, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #793"}
+2024-06-26T13:13:22.927165Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-2", "chain_id": "baton-2", "height": 796, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #796"}
+2024-06-26T13:14:51.969132Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-1", "chain_id": "baton-1", "height": 882, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #882"}
+2024-06-26T13:14:54.970794Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-2", "chain_id": "baton-2", "height": 885, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #885"}
+2024-06-26T13:15:50.997267Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-1", "chain_id": "baton-1", "height": 939, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #939"}
+2024-06-26T13:15:52.000293Z	info	Queried messages	{"chain_name": "baton-0", "chain_id": "baton-0", "num msgs": 1}
+PATH PROCESSOR: path3 | recv_packet | {mail, channel-0, mail, channel-0, seq 2} | baton-0
+RIGHT!
+2024-06-26T13:15:52.027654Z	info	Waiting to relay packet message until counterparty height has incremented	{"path_name": "path3", "chain_id": "baton-2", "client_id": "07-tendermint-0", "chain_id": "baton-2", "event_type": "recv_packet", "sequence": 2, "message_height": 940, "counterparty_chain_id": "baton-0", "counterparty_height": 940, "channel_id": "channel-0", "port_id": "mail", "counterparty_channel_id": "channel-0", "counterparty_port_id": "mail"}
+PATH PROCESSOR: path3 | recv_packet | {mail, channel-0, mail, channel-0, seq 2} | baton-0
+RIGHT!
+2024-06-26T13:15:52.999592Z	info	Waiting to relay packet message until counterparty height has incremented	{"path_name": "path3", "chain_id": "baton-2", "client_id": "07-tendermint-0", "chain_id": "baton-2", "event_type": "recv_packet", "sequence": 2, "message_height": 940, "counterparty_chain_id": "baton-0", "counterparty_height": 940, "channel_id": "channel-0", "port_id": "mail", "counterparty_channel_id": "channel-0", "counterparty_port_id": "mail"}
+PATH PROCESSOR: path3 | recv_packet | {mail, channel-0, mail, channel-0, seq 2} | baton-0
+RIGHT!
+2024-06-26T13:15:53.999946Z	info	In progress cache does not exist for this channel, so can send	{"path_name": "path3", "chain_id": "baton-2", "client_id": "07-tendermint-0", "chain_id": "baton-2", "event_type": "recv_packet", "sequence": 2, "message_height": 940, "channel_id": "channel-0", "port_id": "mail", "counterparty_channel_id": "channel-0", "counterparty_port_id": "mail"}
+Must process message type recv_packet sequence 2 path 2
+RELAYER: Sending packet with baton-0 to baton-2 | [connection-0 connection-1]
+CHAN PATH: [[{"chain_id": "baton-0", "client_id": "07-tendermint-0", "connection_id": "connection-0", "kv_proof_height": "1-400", "consensus_height": "1-400"}, {"chain_id": "baton-1", "client_id": "07-tendermint-0", "connection_id": "connection-0", "kv_proof_height": "0-392", "consensus_height": "0-392"}] [{"chain_id": "baton-1", "client_id": "07-tendermint-1", "connection_id": "connection-1", "kv_proof_height": "2-398", "consensus_height": "2-398"}, {"chain_id": "baton-2", "client_id": "07-tendermint-0", "connection_id": "connection-0", "kv_proof_height": "1-394", "consensus_height": "1-394"}]]
+2024-06-26T13:15:55.208637Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-1", "gas_used": 92285, "fees": "2900stake", "fee_payer": "cosmos1xk5nnhhq6842rnpqx80hjteq2ydkxyfjc884xg", "height": 943, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "CC45DF06FB0908F820DF870E23568288778BA3C95CB440F0FEDB757A768CE06C"}
+Updated client on baton-1 tracking baton-0 to height 0-941
+2024-06-26T13:15:57.199466Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-2", "gas_used": 92322, "fees": "2901stake", "fee_payer": "cosmos1unh6ecqlkaa09t65dt5wyxt7yrv9ffkq9z7nnd", "height": 945, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "011A5BE41F90D46A8175838975656F5BB326EB9B8DBA67779CB3DAD0939F0AD4"}
+Updated client on baton-2 tracking baton-1 to height 1-944
+Generating proof for chain baton-1 and connection connection-0
+Successfully Generated Proof for Seq 2 event recv_packet at height 1-944
+2024-06-26T13:15:58.480872Z	info	Assembled packet messages	{"src_chain_id": "baton-0", "dst_chain_id": "baton-2", "requires_update": false}
+PATH PROCESSOR: path3 | recv_packet | {mail, channel-0, mail, channel-0, seq 2} | baton-0
+RIGHT!
+2024-06-26T13:15:58.481293Z	warn	This message was sent less than blocksToRetrySendAfter ago, do not attempt to send again yet	{"path_name": "path3", "chain_id": "baton-2", "client_id": "07-tendermint-0", "chain_id": "baton-2", "event_type": "recv_packet", "sequence": 2, "message_height": 940, "path": "path3", "blocksSinceLastProcessed": 4, "last height": 945, "in progress": 941, "channel_id": "channel-0", "port_id": "mail", "counterparty_channel_id": "channel-0", "counterparty_port_id": "mail"}
+PATH PROCESSOR: path3 | recv_packet | {mail, channel-0, mail, channel-0, seq 2} | baton-0
+RIGHT!
+2024-06-26T13:15:59.003217Z	warn	This message was sent less than blocksToRetrySendAfter ago, do not attempt to send again yet	{"path_name": "path3", "chain_id": "baton-2", "client_id": "07-tendermint-0", "chain_id": "baton-2", "event_type": "recv_packet", "sequence": 2, "message_height": 940, "path": "path3", "blocksSinceLastProcessed": 4, "last height": 945, "in progress": 941, "channel_id": "channel-0", "port_id": "mail", "counterparty_channel_id": "channel-0", "counterparty_port_id": "mail"}
+PATH PROCESSOR: path3 | recv_packet | {mail, channel-0, mail, channel-0, seq 2} | baton-0
+RIGHT!
+2024-06-26T13:15:59.033398Z	warn	This message was sent less than blocksToRetrySendAfter ago, do not attempt to send again yet	{"path_name": "path3", "chain_id": "baton-2", "client_id": "07-tendermint-0", "chain_id": "baton-2", "event_type": "recv_packet", "sequence": 2, "message_height": 940, "path": "path3", "blocksSinceLastProcessed": 5, "last height": 946, "in progress": 941, "channel_id": "channel-0", "port_id": "mail", "counterparty_channel_id": "channel-0", "counterparty_port_id": "mail"}
+2024-06-26T13:15:59.236839Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-2", "packet_src_channel": "channel-0", "packet_dst_channel": "channel-0", "gas_used": 160180, "fees": "5446stake", "fee_payer": "cosmos1unh6ecqlkaa09t65dt5wyxt7yrv9ffkq9z7nnd", "height": 947, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgRecvPacket"], "tx_hash": "FB87564D506F70F6C23E784E9723EE6A045690E2A2A4FFE7A7665622B6EDD710"}
+PATH PROCESSOR: path3 | recv_packet | {mail, channel-0, mail, channel-0, seq 2} | baton-0
+RIGHT!
+2024-06-26T13:16:00.004248Z	warn	This message was sent less than blocksToRetrySendAfter ago, do not attempt to send again yet	{"path_name": "path3", "chain_id": "baton-2", "client_id": "07-tendermint-0", "chain_id": "baton-2", "event_type": "recv_packet", "sequence": 2, "message_height": 940, "path": "path3", "blocksSinceLastProcessed": 5, "last height": 946, "in progress": 941, "channel_id": "channel-0", "port_id": "mail", "counterparty_channel_id": "channel-0", "counterparty_port_id": "mail"}
+2024-06-26T13:16:00.007019Z	info	Queried messages	{"chain_name": "baton-2", "chain_id": "baton-2", "num msgs": 1}
+PATH PROCESSOR: path3 | acknowledge_packet | {mail, channel-0, mail, channel-0, seq 2} | baton-2
+RIGHT!
+2024-06-26T13:16:00.039751Z	info	Waiting to relay packet message until counterparty height has incremented	{"path_name": "path3", "chain_id": "baton-0", "client_id": "07-tendermint-0", "chain_id": "baton-0", "event_type": "acknowledge_packet", "sequence": 2, "message_height": 947, "counterparty_chain_id": "baton-2", "counterparty_height": 947, "channel_id": "channel-0", "port_id": "mail", "counterparty_channel_id": "channel-0", "counterparty_port_id": "mail"}
+PATH PROCESSOR: path3 | acknowledge_packet | {mail, channel-0, mail, channel-0, seq 2} | baton-2
+RIGHT!
+2024-06-26T13:16:01.004525Z	info	Waiting to relay packet message until counterparty height has incremented	{"path_name": "path3", "chain_id": "baton-0", "client_id": "07-tendermint-0", "chain_id": "baton-0", "event_type": "acknowledge_packet", "sequence": 2, "message_height": 947, "counterparty_chain_id": "baton-2", "counterparty_height": 947, "channel_id": "channel-0", "port_id": "mail", "counterparty_channel_id": "channel-0", "counterparty_port_id": "mail"}
+PATH PROCESSOR: path3 | acknowledge_packet | {mail, channel-0, mail, channel-0, seq 2} | baton-2
+RIGHT!
+2024-06-26T13:16:01.030017Z	info	In progress cache does not exist for this channel, so can send	{"path_name": "path3", "chain_id": "baton-0", "client_id": "07-tendermint-0", "chain_id": "baton-0", "event_type": "acknowledge_packet", "sequence": 2, "message_height": 947, "channel_id": "channel-0", "port_id": "mail", "counterparty_channel_id": "channel-0", "counterparty_port_id": "mail"}
+Must process message type acknowledge_packet sequence 2 path 1
+CHAN PATH: [[{"chain_id": "baton-2", "client_id": "07-tendermint-0", "connection_id": "connection-0", "kv_proof_height": "1-944", "consensus_height": "1-944"}, {"chain_id": "baton-1", "client_id": "07-tendermint-1", "connection_id": "connection-1", "kv_proof_height": "2-398", "consensus_height": "2-398"}] [{"chain_id": "baton-1", "client_id": "07-tendermint-0", "connection_id": "connection-0", "kv_proof_height": "0-941", "consensus_height": "0-941"}, {"chain_id": "baton-0", "client_id": "07-tendermint-0", "connection_id": "connection-0", "kv_proof_height": "1-400", "consensus_height": "1-400"}]]
+2024-06-26T13:16:01.396686Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-1", "gas_used": 92322, "fees": "2901stake", "fee_payer": "cosmos1xk5nnhhq6842rnpqx80hjteq2ydkxyfjc884xg", "height": 949, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "5A5622D0AF0288703C16A99A62FCE612B9B32344AFD6975AFECC36E281E9EE04"}
+Updated client on baton-1 tracking baton-2 to height 2-948
+2024-06-26T13:16:03.414493Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-0", "gas_used": 92452, "fees": "139327stake", "fee_payer": "cosmos1m873lan7tvuvzahndzyl9lg9932azmelgz9yjv", "height": 951, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "97788EFD1804BCECA70ADC095C3A59D892B68CD2A721EDB628316649BE293539"}
+2024-06-26T13:16:04.010723Z	info	Queried messages	{"chain_name": "baton-0", "chain_id": "baton-0", "num msgs": 2}
+PATH PROCESSOR: path1 | recv_packet | {mail, channel-1, mail, channel-0, seq 4} | baton-0
+RIGHT!
+2024-06-26T13:16:04.019383Z	info	Waiting to relay packet message until counterparty height has incremented	{"path_name": "path1", "chain_id": "baton-1", "client_id": "07-tendermint-0", "chain_id": "baton-1", "event_type": "recv_packet", "sequence": 4, "message_height": 951, "counterparty_chain_id": "baton-0", "counterparty_height": 951, "channel_id": "channel-0", "port_id": "mail", "counterparty_channel_id": "channel-1", "counterparty_port_id": "mail"}
+PATH PROCESSOR: path1 | recv_packet | {mail, channel-1, mail, channel-0, seq 3} | baton-0
+RIGHT!
+2024-06-26T13:16:04.019420Z	info	Waiting to relay packet message until counterparty height has incremented	{"path_name": "path1", "chain_id": "baton-1", "client_id": "07-tendermint-0", "chain_id": "baton-1", "event_type": "recv_packet", "sequence": 3, "message_height": 951, "counterparty_chain_id": "baton-0", "counterparty_height": 951, "channel_id": "channel-0", "port_id": "mail", "counterparty_channel_id": "channel-1", "counterparty_port_id": "mail"}
+Updated client on baton-0 tracking baton-1 to height 1-950
+Generating proof for chain baton-1 and connection connection-1
+Successfully Generated Proof for Seq 2 event acknowledge_packet at height 1-950
+2024-06-26T13:16:04.775439Z	info	Assembled packet messages	{"src_chain_id": "baton-2", "dst_chain_id": "baton-0", "requires_update": false}
+PATH PROCESSOR: path3 | acknowledge_packet | {mail, channel-0, mail, channel-0, seq 2} | baton-2
+RIGHT!
+2024-06-26T13:16:04.775807Z	warn	This message was sent less than blocksToRetrySendAfter ago, do not attempt to send again yet	{"path_name": "path3", "chain_id": "baton-0", "client_id": "07-tendermint-0", "chain_id": "baton-0", "event_type": "acknowledge_packet", "sequence": 2, "message_height": 947, "path": "path3", "blocksSinceLastProcessed": 3, "last height": 951, "in progress": 948, "channel_id": "channel-0", "port_id": "mail", "counterparty_channel_id": "channel-0", "counterparty_port_id": "mail"}
+PATH PROCESSOR: path3 | recv_packet | {mail, channel-0, mail, channel-0, seq 3} | baton-0
+RIGHT!
+2024-06-26T13:16:04.775834Z	info	Waiting to relay packet message until counterparty height has incremented	{"path_name": "path3", "chain_id": "baton-2", "client_id": "07-tendermint-0", "chain_id": "baton-2", "event_type": "recv_packet", "sequence": 3, "message_height": 951, "counterparty_chain_id": "baton-0", "counterparty_height": 951, "channel_id": "channel-0", "port_id": "mail", "counterparty_channel_id": "channel-0", "counterparty_port_id": "mail"}
+PATH PROCESSOR: path1 | recv_packet | {mail, channel-1, mail, channel-0, seq 4} | baton-0
+RIGHT!
+PATH PROCESSOR: path3 | acknowledge_packet | {mail, channel-0, mail, channel-0, seq 2} | baton-2
+RIGHT!
+2024-06-26T13:16:05.007332Z	info	In progress cache does not exist for this channel, so can send	{"path_name": "path1", "chain_id": "baton-1", "client_id": "07-tendermint-0", "chain_id": "baton-1", "event_type": "recv_packet", "sequence": 4, "message_height": 951, "channel_id": "channel-0", "port_id": "mail", "counterparty_channel_id": "channel-1", "counterparty_port_id": "mail"}
+PATH PROCESSOR: path1 | recv_packet | {mail, channel-1, mail, channel-0, seq 3} | baton-0
+RIGHT!
+2024-06-26T13:16:05.007382Z	info	In progress cache does not exist for this channel, so can send	{"path_name": "path1", "chain_id": "baton-1", "client_id": "07-tendermint-0", "chain_id": "baton-1", "event_type": "recv_packet", "sequence": 3, "message_height": 951, "channel_id": "channel-0", "port_id": "mail", "counterparty_channel_id": "channel-1", "counterparty_port_id": "mail"}
+Must process message type recv_packet sequence 4 path 2
+Must process message type recv_packet sequence 3 path 2
+2024-06-26T13:16:05.007340Z	warn	This message was sent less than blocksToRetrySendAfter ago, do not attempt to send again yet	{"path_name": "path3", "chain_id": "baton-0", "client_id": "07-tendermint-0", "chain_id": "baton-0", "event_type": "acknowledge_packet", "sequence": 2, "message_height": 947, "path": "path3", "blocksSinceLastProcessed": 4, "last height": 952, "in progress": 948, "channel_id": "channel-0", "port_id": "mail", "counterparty_channel_id": "channel-0", "counterparty_port_id": "mail"}
+PATH PROCESSOR: path3 | recv_packet | {mail, channel-0, mail, channel-0, seq 3} | baton-0
+RIGHT!
+2024-06-26T13:16:05.007510Z	info	In progress cache does not exist for this sequence, so can send	{"path_name": "path3", "chain_id": "baton-2", "client_id": "07-tendermint-0", "chain_id": "baton-2", "event_type": "recv_packet", "sequence": 3, "message_height": 951, "channel_id": "channel-0", "port_id": "mail", "counterparty_channel_id": "channel-0", "counterparty_port_id": "mail"}
+Must process message type recv_packet sequence 3 path 2
+RELAYER: Sending packet with baton-0 to baton-1 | [connection-0]
+RELAYER: Sending packet with baton-0 to baton-1 | [connection-0]
+Successfully Generated Proof for Seq 3 event recv_packet at height 0-952
+Successfully Generated Proof for Seq 4 event recv_packet at height 0-952
+RELAYER: Sending packet with baton-0 to baton-2 | [connection-0 connection-1]
+2024-06-26T13:16:05.054391Z	info	Assembled packet messages	{"src_chain_id": "baton-0", "dst_chain_id": "baton-1", "requires_update": false}
+CHAN PATH: [[{"chain_id": "baton-0", "client_id": "07-tendermint-0", "connection_id": "connection-0", "kv_proof_height": "1-950", "consensus_height": "1-950"}, {"chain_id": "baton-1", "client_id": "07-tendermint-0", "connection_id": "connection-0", "kv_proof_height": "0-941", "consensus_height": "0-941"}] [{"chain_id": "baton-1", "client_id": "07-tendermint-1", "connection_id": "connection-1", "kv_proof_height": "2-948", "consensus_height": "2-948"}, {"chain_id": "baton-2", "client_id": "07-tendermint-0", "connection_id": "connection-0", "kv_proof_height": "1-944", "consensus_height": "1-944"}]]
+2024-06-26T13:16:05.524439Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-0", "packet_src_channel": "channel-0", "packet_dst_channel": "channel-0", "gas_used": 144282, "fees": "232621stake", "fee_payer": "cosmos1m873lan7tvuvzahndzyl9lg9932azmelgz9yjv", "height": 953, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgAcknowledgement"], "tx_hash": "94216D4348E63DF45585A84C0C5E90BCFBF4A266294E61C87C091E3901878854"}
+2024-06-26T13:16:05.600502Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-1", "packet_src_channel": "channel-1", "packet_dst_channel": "channel-0", "gas_used": 219146, "fees": "7657stake", "fee_payer": "cosmos1xk5nnhhq6842rnpqx80hjteq2ydkxyfjc884xg", "height": 953, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgRecvPacket", "/ibc.core.channel.v1.MsgRecvPacket"], "tx_hash": "3EE65F74BE4E9D8F4467F01EC18547B597C31B1850EC0DDB4BE1B08B2412BF4B"}
+2024-06-26T13:16:05.626954Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-1", "gas_used": 59477, "fees": "2900stake", "fee_payer": "cosmos1xk5nnhhq6842rnpqx80hjteq2ydkxyfjc884xg", "height": 953, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "A2FD66470EAFF23AC0DA9D2D13FBD9E8E0791DD576A78384FF4A6E10F6857B63"}
+2024-06-26T13:16:06.010107Z	info	Queried messages	{"chain_name": "baton-0", "chain_id": "baton-0", "num msgs": 1}
+PATH PROCESSOR: path1 | recv_packet | {mail, channel-1, mail, channel-0, seq 4} | baton-0
+RIGHT!
+2024-06-26T13:16:06.010290Z	warn	This message was sent less than blocksToRetrySendAfter ago, do not attempt to send again yet	{"path_name": "path1", "chain_id": "baton-1", "client_id": "07-tendermint-0", "chain_id": "baton-1", "event_type": "recv_packet", "sequence": 4, "message_height": 951, "path": "path1", "blocksSinceLastProcessed": 0, "last height": 952, "in progress": 952, "channel_id": "channel-0", "port_id": "mail", "counterparty_channel_id": "channel-1", "counterparty_port_id": "mail"}
+PATH PROCESSOR: path1 | recv_packet | {mail, channel-1, mail, channel-0, seq 3} | baton-0
+RIGHT!
+2024-06-26T13:16:06.010334Z	warn	This message was sent less than blocksToRetrySendAfter ago, do not attempt to send again yet	{"path_name": "path1", "chain_id": "baton-1", "client_id": "07-tendermint-0", "chain_id": "baton-1", "event_type": "recv_packet", "sequence": 3, "message_height": 951, "path": "path1", "blocksSinceLastProcessed": 0, "last height": 952, "in progress": 952, "channel_id": "channel-0", "port_id": "mail", "counterparty_channel_id": "channel-1", "counterparty_port_id": "mail"}
+2024-06-26T13:16:06.012015Z	info	Queried messages	{"chain_name": "baton-1", "chain_id": "baton-1", "num msgs": 1}
+PATH PROCESSOR: path1 | acknowledge_packet | {mail, channel-1, mail, channel-0, seq 4} | baton-1
+RIGHT!
+2024-06-26T13:16:06.020629Z	info	Waiting to relay packet message until counterparty height has incremented	{"path_name": "path1", "chain_id": "baton-0", "client_id": "07-tendermint-0", "chain_id": "baton-0", "event_type": "acknowledge_packet", "sequence": 4, "message_height": 953, "counterparty_chain_id": "baton-1", "counterparty_height": 953, "channel_id": "channel-1", "port_id": "mail", "counterparty_channel_id": "channel-0", "counterparty_port_id": "mail"}
+PATH PROCESSOR: path1 | acknowledge_packet | {mail, channel-1, mail, channel-0, seq 3} | baton-1
+RIGHT!
+2024-06-26T13:16:06.020664Z	info	Waiting to relay packet message until counterparty height has incremented	{"path_name": "path1", "chain_id": "baton-0", "client_id": "07-tendermint-0", "chain_id": "baton-0", "event_type": "acknowledge_packet", "sequence": 3, "message_height": 953, "counterparty_chain_id": "baton-1", "counterparty_height": 953, "channel_id": "channel-1", "port_id": "mail", "counterparty_channel_id": "channel-0", "counterparty_port_id": "mail"}
+Updated client on baton-1 tracking baton-0 to height 0-952
+PATH PROCESSOR: path1 | acknowledge_packet | {mail, channel-1, mail, channel-0, seq 3} | baton-1
+RIGHT!
+2024-06-26T13:16:07.008341Z	info	In progress cache does not exist for this channel, so can send	{"path_name": "path1", "chain_id": "baton-0", "client_id": "07-tendermint-0", "chain_id": "baton-0", "event_type": "acknowledge_packet", "sequence": 3, "message_height": 953, "channel_id": "channel-1", "port_id": "mail", "counterparty_channel_id": "channel-0", "counterparty_port_id": "mail"}
+PATH PROCESSOR: path1 | acknowledge_packet | {mail, channel-1, mail, channel-0, seq 4} | baton-1
+RIGHT!
+2024-06-26T13:16:07.008396Z	info	In progress cache does not exist for this channel, so can send	{"path_name": "path1", "chain_id": "baton-0", "client_id": "07-tendermint-0", "chain_id": "baton-0", "event_type": "acknowledge_packet", "sequence": 4, "message_height": 953, "channel_id": "channel-1", "port_id": "mail", "counterparty_channel_id": "channel-0", "counterparty_port_id": "mail"}
+Must process message type acknowledge_packet sequence 3 path 1
+Must process message type acknowledge_packet sequence 4 path 1
+Successfully Generated Proof for Seq 4 event acknowledge_packet at height 1-954
+Successfully Generated Proof for Seq 3 event acknowledge_packet at height 1-954
+2024-06-26T13:16:07.029588Z	info	Assembled packet messages	{"src_chain_id": "baton-1", "dst_chain_id": "baton-0", "requires_update": false}
+PATH PROCESSOR: path1 | acknowledge_packet | {mail, channel-1, mail, channel-0, seq 3} | baton-1
+RIGHT!
+2024-06-26T13:16:07.029769Z	warn	This message was sent less than blocksToRetrySendAfter ago, do not attempt to send again yet	{"path_name": "path1", "chain_id": "baton-0", "client_id": "07-tendermint-0", "chain_id": "baton-0", "event_type": "acknowledge_packet", "sequence": 3, "message_height": 953, "path": "path1", "blocksSinceLastProcessed": 1, "last height": 954, "in progress": 953, "channel_id": "channel-1", "port_id": "mail", "counterparty_channel_id": "channel-0", "counterparty_port_id": "mail"}
+PATH PROCESSOR: path1 | acknowledge_packet | {mail, channel-1, mail, channel-0, seq 4} | baton-1
+RIGHT!
+2024-06-26T13:16:07.029804Z	warn	This message was sent less than blocksToRetrySendAfter ago, do not attempt to send again yet	{"path_name": "path1", "chain_id": "baton-0", "client_id": "07-tendermint-0", "chain_id": "baton-0", "event_type": "acknowledge_packet", "sequence": 4, "message_height": 953, "path": "path1", "blocksSinceLastProcessed": 1, "last height": 954, "in progress": 953, "channel_id": "channel-1", "port_id": "mail", "counterparty_channel_id": "channel-0", "counterparty_port_id": "mail"}
+2024-06-26T13:16:07.551618Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-2", "gas_used": 92372, "fees": "2903stake", "fee_payer": "cosmos1unh6ecqlkaa09t65dt5wyxt7yrv9ffkq9z7nnd", "height": 955, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "9C326CEEEDD79F261FA5A44F5911364F93A9A1D1263AA1D50B202C6D5EB09807"}
+2024-06-26T13:16:07.574070Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-0", "packet_src_channel": "channel-1", "packet_dst_channel": "channel-0", "gas_used": 154665, "fees": "251310stake", "fee_payer": "cosmos1m873lan7tvuvzahndzyl9lg9932azmelgz9yjv", "height": 955, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgAcknowledgement", "/ibc.core.channel.v1.MsgAcknowledgement"], "tx_hash": "40E7D1019C4A1090F8395F50275A08B47BC043DDAC880573D2CBE2181907E8BB"}
+PATH PROCESSOR: path1 | acknowledge_packet | {mail, channel-1, mail, channel-0, seq 4} | baton-1
+RIGHT!
+2024-06-26T13:16:08.008791Z	warn	This message was sent less than blocksToRetrySendAfter ago, do not attempt to send again yet	{"path_name": "path1", "chain_id": "baton-0", "client_id": "07-tendermint-0", "chain_id": "baton-0", "event_type": "acknowledge_packet", "sequence": 4, "message_height": 953, "path": "path1", "blocksSinceLastProcessed": 1, "last height": 954, "in progress": 953, "channel_id": "channel-1", "port_id": "mail", "counterparty_channel_id": "channel-0", "counterparty_port_id": "mail"}
+PATH PROCESSOR: path1 | acknowledge_packet | {mail, channel-1, mail, channel-0, seq 3} | baton-1
+RIGHT!
+2024-06-26T13:16:08.008840Z	warn	This message was sent less than blocksToRetrySendAfter ago, do not attempt to send again yet	{"path_name": "path1", "chain_id": "baton-0", "client_id": "07-tendermint-0", "chain_id": "baton-0", "event_type": "acknowledge_packet", "sequence": 3, "message_height": 953, "path": "path1", "blocksSinceLastProcessed": 1, "last height": 954, "in progress": 953, "channel_id": "channel-1", "port_id": "mail", "counterparty_channel_id": "channel-0", "counterparty_port_id": "mail"}
+2024-06-26T13:16:08.011439Z	info	Queried messages	{"chain_name": "baton-0", "chain_id": "baton-0", "num msgs": 1}
+Updated client on baton-2 tracking baton-1 to height 1-954
+Generating proof for chain baton-1 and connection connection-0
+Successfully Generated Proof for Seq 3 event recv_packet at height 1-954
+2024-06-26T13:16:08.908376Z	info	Assembled packet messages	{"src_chain_id": "baton-0", "dst_chain_id": "baton-2", "requires_update": false}
+PATH PROCESSOR: path3 | recv_packet | {mail, channel-0, mail, channel-0, seq 3} | baton-0
+RIGHT!
+2024-06-26T13:16:08.908769Z	warn	This message was sent less than blocksToRetrySendAfter ago, do not attempt to send again yet	{"path_name": "path3", "chain_id": "baton-2", "client_id": "07-tendermint-0", "chain_id": "baton-2", "event_type": "recv_packet", "sequence": 3, "message_height": 951, "path": "path3", "blocksSinceLastProcessed": 3, "last height": 955, "in progress": 952, "channel_id": "channel-0", "port_id": "mail", "counterparty_channel_id": "channel-0", "counterparty_port_id": "mail"}
+PATH PROCESSOR: path3 | recv_packet | {mail, channel-0, mail, channel-0, seq 3} | baton-0
+RIGHT!
+2024-06-26T13:16:09.009569Z	warn	This message was sent less than blocksToRetrySendAfter ago, do not attempt to send again yet	{"path_name": "path3", "chain_id": "baton-2", "client_id": "07-tendermint-0", "chain_id": "baton-2", "event_type": "recv_packet", "sequence": 3, "message_height": 951, "path": "path3", "blocksSinceLastProcessed": 3, "last height": 955, "in progress": 952, "channel_id": "channel-0", "port_id": "mail", "counterparty_channel_id": "channel-0", "counterparty_port_id": "mail"}
+PATH PROCESSOR: path3 | recv_packet | {mail, channel-0, mail, channel-0, seq 3} | baton-0
+RIGHT!
+2024-06-26T13:16:09.040762Z	warn	This message was sent less than blocksToRetrySendAfter ago, do not attempt to send again yet	{"path_name": "path3", "chain_id": "baton-2", "client_id": "07-tendermint-0", "chain_id": "baton-2", "event_type": "recv_packet", "sequence": 3, "message_height": 951, "path": "path3", "blocksSinceLastProcessed": 4, "last height": 956, "in progress": 952, "channel_id": "channel-0", "port_id": "mail", "counterparty_channel_id": "channel-0", "counterparty_port_id": "mail"}
+2024-06-26T13:16:09.649470Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-2", "packet_src_channel": "channel-0", "packet_dst_channel": "channel-0", "gas_used": 160043, "fees": "5441stake", "fee_payer": "cosmos1unh6ecqlkaa09t65dt5wyxt7yrv9ffkq9z7nnd", "height": 957, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgRecvPacket"], "tx_hash": "1AD4AE29D891088218780A183ECA535A55F5775A33F3CE079D7536E5658F1FB9"}
+PATH PROCESSOR: path3 | recv_packet | {mail, channel-0, mail, channel-0, seq 3} | baton-0
+RIGHT!
+2024-06-26T13:16:10.009729Z	warn	This message was sent less than blocksToRetrySendAfter ago, do not attempt to send again yet	{"path_name": "path3", "chain_id": "baton-2", "client_id": "07-tendermint-0", "chain_id": "baton-2", "event_type": "recv_packet", "sequence": 3, "message_height": 951, "path": "path3", "blocksSinceLastProcessed": 4, "last height": 956, "in progress": 952, "channel_id": "channel-0", "port_id": "mail", "counterparty_channel_id": "channel-0", "counterparty_port_id": "mail"}
+2024-06-26T13:16:10.013194Z	info	Queried messages	{"chain_name": "baton-2", "chain_id": "baton-2", "num msgs": 1}
+PATH PROCESSOR: path3 | acknowledge_packet | {mail, channel-0, mail, channel-0, seq 3} | baton-2
+RIGHT!
+2024-06-26T13:16:10.039848Z	info	Waiting to relay packet message until counterparty height has incremented	{"path_name": "path3", "chain_id": "baton-0", "client_id": "07-tendermint-0", "chain_id": "baton-0", "event_type": "acknowledge_packet", "sequence": 3, "message_height": 957, "counterparty_chain_id": "baton-2", "counterparty_height": 957, "channel_id": "channel-0", "port_id": "mail", "counterparty_channel_id": "channel-0", "counterparty_port_id": "mail"}
+PATH PROCESSOR: path3 | acknowledge_packet | {mail, channel-0, mail, channel-0, seq 3} | baton-2
+RIGHT!
+2024-06-26T13:16:11.010582Z	info	Waiting to relay packet message until counterparty height has incremented	{"path_name": "path3", "chain_id": "baton-0", "client_id": "07-tendermint-0", "chain_id": "baton-0", "event_type": "acknowledge_packet", "sequence": 3, "message_height": 957, "counterparty_chain_id": "baton-2", "counterparty_height": 957, "channel_id": "channel-0", "port_id": "mail", "counterparty_channel_id": "channel-0", "counterparty_port_id": "mail"}
+PATH PROCESSOR: path3 | acknowledge_packet | {mail, channel-0, mail, channel-0, seq 3} | baton-2
+RIGHT!
+2024-06-26T13:16:11.035675Z	info	In progress cache does not exist for this sequence, so can send	{"path_name": "path3", "chain_id": "baton-0", "client_id": "07-tendermint-0", "chain_id": "baton-0", "event_type": "acknowledge_packet", "sequence": 3, "message_height": 957, "channel_id": "channel-0", "port_id": "mail", "counterparty_channel_id": "channel-0", "counterparty_port_id": "mail"}
+Must process message type acknowledge_packet sequence 3 path 1
+CHAN PATH: [[{"chain_id": "baton-2", "client_id": "07-tendermint-0", "connection_id": "connection-0", "kv_proof_height": "1-954", "consensus_height": "1-954"}, {"chain_id": "baton-1", "client_id": "07-tendermint-1", "connection_id": "connection-1", "kv_proof_height": "2-948", "consensus_height": "2-948"}] [{"chain_id": "baton-1", "client_id": "07-tendermint-0", "connection_id": "connection-0", "kv_proof_height": "0-952", "consensus_height": "0-952"}, {"chain_id": "baton-0", "client_id": "07-tendermint-0", "connection_id": "connection-0", "kv_proof_height": "1-954", "consensus_height": "1-954"}]]
+2024-06-26T13:16:11.802309Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-1", "gas_used": 92372, "fees": "2903stake", "fee_payer": "cosmos1xk5nnhhq6842rnpqx80hjteq2ydkxyfjc884xg", "height": 959, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "4538F862EAC6AE346919FBE1388E78CFED05F4A1EBA7514E9AC031CD8C541D21"}
+Updated client on baton-1 tracking baton-2 to height 2-958
+2024-06-26T13:16:13.833737Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-0", "gas_used": 92461, "fees": "139343stake", "fee_payer": "cosmos1m873lan7tvuvzahndzyl9lg9932azmelgz9yjv", "height": 961, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient"], "tx_hash": "9EF83E36BB106AADB623992CB6D0775BCE1BD2564DEB69978A3A6ECF553D2479"}
+Updated client on baton-0 tracking baton-1 to height 1-960
+Generating proof for chain baton-1 and connection connection-1
+Successfully Generated Proof for Seq 3 event acknowledge_packet at height 1-960
+2024-06-26T13:16:15.165824Z	info	Assembled packet messages	{"src_chain_id": "baton-2", "dst_chain_id": "baton-0", "requires_update": false}
+PATH PROCESSOR: path3 | acknowledge_packet | {mail, channel-0, mail, channel-0, seq 3} | baton-2
+RIGHT!
+2024-06-26T13:16:15.166458Z	warn	This message was sent less than blocksToRetrySendAfter ago, do not attempt to send again yet	{"path_name": "path3", "chain_id": "baton-0", "client_id": "07-tendermint-0", "chain_id": "baton-0", "event_type": "acknowledge_packet", "sequence": 3, "message_height": 957, "path": "path3", "blocksSinceLastProcessed": 4, "last height": 962, "in progress": 958, "channel_id": "channel-0", "port_id": "mail", "counterparty_channel_id": "channel-0", "counterparty_port_id": "mail"}
+2024-06-26T13:16:15.910332Z	info	Successful transaction	{"provider_type": "cosmos", "chain_id": "baton-0", "packet_src_channel": "channel-0", "packet_dst_channel": "channel-0", "gas_used": 144728, "fees": "233424stake", "fee_payer": "cosmos1m873lan7tvuvzahndzyl9lg9932azmelgz9yjv", "height": 963, "msg_types": ["/ibc.core.client.v1.MsgUpdateClient", "/ibc.core.channel.v1.MsgAcknowledgement"], "tx_hash": "3D5D380D2B76269608C334C7309033A5939707D4B4058A306E598F8578DFF6DB"}
+PATH PROCESSOR: path3 | acknowledge_packet | {mail, channel-0, mail, channel-0, seq 3} | baton-2
+RIGHT!
+2024-06-26T13:16:16.013810Z	warn	This message was sent less than blocksToRetrySendAfter ago, do not attempt to send again yet	{"path_name": "path3", "chain_id": "baton-0", "client_id": "07-tendermint-0", "chain_id": "baton-0", "event_type": "acknowledge_packet", "sequence": 3, "message_height": 957, "path": "path3", "blocksSinceLastProcessed": 4, "last height": 962, "in progress": 958, "channel_id": "channel-0", "port_id": "mail", "counterparty_channel_id": "channel-0", "counterparty_port_id": "mail"}
+2024-06-26T13:16:16.019475Z	info	Queried messages	{"chain_name": "baton-0", "chain_id": "baton-0", "num msgs": 1}
+2024-06-26T13:16:20.014306Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-1", "chain_id": "baton-1", "height": 967, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #967"}
+2024-06-26T13:16:23.016029Z	warn	Could not query block data. Consider checking if your RPC node is online, and that transaction indexing is enabled.	{"chain_name": "baton-2", "chain_id": "baton-2", "height": 970, "error": "error in json rpc client, with http response metadata: (Status: 200 OK, Protocol HTTP/1.1). RPC error -32603 - Internal error: could not find results for height #970"}
+^C

@@ -1,0 +1,98 @@
+syntax = "proto3";
+
+package baton.router;
+
+import "gogoproto/gogo.proto";
+import "google/api/annotations.proto";
+import "cosmos/base/query/v1beta1/pagination.proto";
+import "baton/router/params.proto";
+import "baton/router/table.proto";
+import "baton/router/channel_list.proto";
+
+option go_package = "baton/x/router/types";
+
+// Query defines the gRPC querier service.
+service Query {
+  
+  // Parameters queries the parameters of the module.
+  rpc Params (QueryParamsRequest) returns (QueryParamsResponse) {
+    option (google.api.http).get = "/baton/router/params";
+  
+  }
+  
+  // Queries a list of NextHop items.
+  rpc NextHop (QueryNextHopRequest) returns (QueryNextHopResponse) {
+    option (google.api.http).get = "/baton/router/next_hop/{dstChain}";
+  
+  }
+  
+  // Queries a list of RoutingTable items.
+  rpc RoutingTable (QueryRoutingTableRequest) returns (QueryRoutingTableResponse) {
+    option (google.api.http).get = "/baton/router/routing_table";
+  
+  }
+  
+  // Queries a list of FloodTable items.
+  rpc FloodTable (QueryFloodTableRequest) returns (QueryFloodTableResponse) {
+    option (google.api.http).get = "/baton/router/flood_table";
+  
+  }
+  
+  // Queries a list of ChannelList items.
+  rpc ChannelList (QueryChannelListRequest) returns (QueryChannelListResponse) {
+    option (google.api.http).get = "/baton/router/channel_list";
+  
+  }
+  
+  // Queries a list of ChannelStatus items.
+  rpc ChannelStatus (QueryChannelStatusRequest) returns (QueryChannelStatusResponse) {
+    option (google.api.http).get = "/baton/router/channel_status/{channelId}";
+  
+  }
+}
+// QueryParamsRequest is request type for the Query/Params RPC method.
+message QueryParamsRequest {}
+
+// QueryParamsResponse is response type for the Query/Params RPC method.
+message QueryParamsResponse {
+  
+  // params holds all the parameters of this module.
+  Params params = 1 [(gogoproto.nullable) = false];
+}
+
+message QueryNextHopRequest {
+  string dstChain = 1;
+}
+
+message QueryNextHopResponse {
+  string connectionId = 1;
+  string chainId      = 2;
+}
+
+message QueryRoutingTableRequest {}
+
+message QueryRoutingTableResponse {
+  baton.router.RoutingTable routing_table = 1;
+}
+
+message QueryFloodTableRequest {}
+
+message QueryFloodTableResponse {
+  baton.router.FloodTable flood_table = 1;
+  uint32 size = 2;
+}
+
+message QueryChannelListRequest {}
+
+message QueryChannelListResponse {
+  baton.router.ChannelList channels = 1;
+}
+
+message QueryChannelStatusRequest {
+  string channelId = 1;
+}
+
+message QueryChannelStatusResponse {
+  baton.router.ChannelEntry channel = 1;
+}
+

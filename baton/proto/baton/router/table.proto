@@ -1,0 +1,119 @@
+syntax = "proto3";
+package baton.router;
+
+option go_package = "baton/x/router/types";
+
+import "gogoproto/gogo.proto";
+// import "google/protobuf/any.proto";
+import "cosmos/ics23/v1/proofs.proto";
+import "ibc/core/client/v1/client.proto";
+import "ibc/core/channel/v1/tx.proto";
+import "baton/router/link.proto";
+
+enum RoutingPolicyType {
+    option (gogoproto.goproto_enum_prefix) = false;
+
+    TYPE_VALIDATORS = 0;
+    TYPE_FEES = 1;
+    TYPE_STAKED = 2;
+}
+
+message Policy {
+    RoutingPolicyType Type = 1;
+    string MerklePath = 2;
+    bytes Value = 3;
+}
+
+message RouterEntry {
+    string chain_id = 1;
+    bytes consensus_state = 2;
+    ibc.core.client.v1.Height height = 3;
+    repeated Policy policies = 4;
+}
+
+message ProofSpec {
+    repeated cosmos.ics23.v1.ProofSpec spec = 1;
+}
+
+message FloodMsg {
+    RouterEntry router_entry = 1;
+    repeated string neighbour_chain_ids = 2;
+    ibc.core.channel.v1.MsgMultihopProofs proofs = 3;
+    repeated ProofSpec proof_specs = 4;
+    repeated ibc.core.client.v1.Height heights = 5;
+}
+
+message FloodMsgAck {
+    uint64 revision_number = 1;
+    uint64 revision_height = 2;
+}
+
+message FloodTable {
+    repeated FloodMsg router_entries = 1;
+}
+
+message FloodTableIndex {
+    // Each entry is a hash of the chain ID
+    repeated string router_entries = 1;
+}
+
+message RoutingIndex {
+    RouterEntry destination = 1;
+    RouterEntry next_hop = 2;
+}
+
+// Vertex used when computing shortest paths
+// value is the chain id
+message Vertex {
+	string prev_chain_id = 1;
+	string value = 2;
+	int32 priority = 3;
+	int32 index = 4;
+    repeated string neighbours = 5;
+}
+
+message VertexMin {
+    string value = 1;
+    string next_hop = 2;
+}
+
+message PathDistanceEntry {
+    string value = 1;
+    int32 hops = 2;
+}
+
+message RoutingTable {
+    repeated VertexMin vertexes = 1;
+}
+
+// Used to configure routers
+message ConfigureMsg {
+    int32 status = 1;
+    FloodMsg flood_msg = 2;
+    uint64 revision_number = 3;
+    uint64 revision_height = 4;
+    string port = 5;
+    string channel_id = 6;
+}
+
+message ConfigureMsgAck {
+    uint64 revision_number = 1;
+    uint64 revision_height = 2;
+}
+
+// Used to acknowledge flood messages and configuration messages
+message RouterAck {
+  oneof packet {
+    ConfigureMsgAck configure_ack = 1;
+    FloodMsgAck flood_ack = 2;
+    baton.router.UpdateChannelStatusAck update_channel_ack = 3;
+  }
+}
+
+// Use this message to tell the router on the counterparty chain
+// to not use the channel upon which this message is sent.
+message DisallowChannel {
+    // For now, status does nothing
+    int32 status = 1;
+}
+

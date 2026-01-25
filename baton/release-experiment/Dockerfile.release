@@ -1,0 +1,55 @@
+FROM golang:1.21-bullseye
+
+RUN apt update
+RUN apt-get update
+RUN apt-get install jq -y
+RUN apt install curl -y
+RUN apt-get install gawk -y
+RUN apt-get install sed -y
+RUN apt-get install iproute2 -y
+RUN apt-get install iputils-ping -y
+
+
+# Get and Build Ignite
+# RUN curl https://get.ignite.com/cli@v0.27.1! | bash 
+# They purge the releases > 2 years old, so we need manual build here :/
+WORKDIR /tmp
+RUN git clone https://github.com/ignite/cli.git /tmp/ignite-cli
+WORKDIR /tmp/ignite-cli
+RUN git checkout v0.27.1
+RUN make install
+RUN ignite version
+
+WORKDIR /go/baton
+COPY . /go/baton
+
+# Generate Protocol Buffer 
+RUN ignite generate proto-go -y
+# Build Chain
+RUN ignite chain build --skip-proto
+
+# Bootstrap the genesis
+ARG CHAIN_ID="local-chain-1"
+RUN batond --home /go/baton/.chain init --chain-id $CHAIN_ID my-first-node
+RUN batond --home /go/baton/.chain keys add validator --keyring-backend test > /go/baton/validator.keys 2>&1
+RUN batond --home /go/baton/.chain keys add alice --keyring-backend test > /go/baton/alice.keys 2>&1
+RUN batond --home /go/baton/.chain add-genesis-account validator 1000000000000stake --keyring-backend test
+RUN batond --home /go/baton/.chain add-genesis-account alice 1000000000000stake --keyring-backend test
+# we add the faucet here.
+# another way is (1) export with some mnemonic => batond keys export <name> --keyring-backend test --unarmored-hex --unsafe 
+# (2) import => batond keys import-hex alice 3198e98241e96e932c7cdc7d115f90b325baf57d4f1c9506e5a873f00f --keyring-backend test
+RUN batond --home /go/baton/.chain add-genesis-account cosmos1gq3qz0tjf5xrfhe7rr56rr2ecvteldu6qf9gka 1000000000000stake
+RUN batond --home /go/baton/.chain gentx validator 1000000000000stake --chain-id $CHAIN_ID --keyring-backend test
+RUN batond --home /go/baton/.chain collect-gentxs
+RUN sed -i 's@tcp://127.0.0.1:26657@tcp://0.0.0.0:26657@g' /go/baton/.chain/config/config.toml
+RUN sed -i 's@localhost:9091@0.0.0.0:9091@g' /go/baton/.chain/config/app.toml
+RUN sed -i 's@localhost:9090@0.0.0.0:9090@g' /go/baton/.chain/config/app.toml
+RUN sed -i 's@localhost:1317@0.0.0.0:1317@g' /go/baton/.chain/config/app.toml
+RUN sed -i '/^\[api\]/,/^\[/{s/^\([[:space:]]*enable[[:space:]]*=[[:space:]]*\)false/\1true/}' /go/baton/.chain/config/app.toml
+RUN sed -i -E 's/^[[:space:]]*prometheus[[:space:]]*=[[:space:]]*false([[:space:]]*)$/prometheus = true\1/' /go/baton/.chain/config/config.toml
+RUN sed -i -E '/^[[:space:]]*\[telemetry\]/,/^\[/{/^[[:space:]]*#/! s/^([[:space:]]*enabled[[:space:]]*=[[:space:]]*)false([[:space:]]*)$/\1true\2/}' /go/baton/.chain/config/app.toml
+
+
+EXPOSE 26660 26656 26657 1317 9090 8545 8546 443
+
+CMD ["batond", "--home", "/go/baton/.chain", "start"]
