@@ -11,5 +11,3 @@ external/deploy/RelayerDeploy
 external/deploy/*.txt
 logs/
 shared/
-
-.raven/
