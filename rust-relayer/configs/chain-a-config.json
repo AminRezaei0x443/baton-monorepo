@@ -1,0 +1,16 @@
+{
+  "type": "cosmos",
+  "value": {
+    "key": "default",
+    "chain-id": "chain-a",
+    "rpc-addr": "http://157.180.38.175:10266",
+    "account-prefix": "cosmos",
+    "keyring-backend": "test",
+    "gas-adjustment": 1.5,
+    "gas-prices": "0.025stake",
+    "debug": true,
+    "timeout": "120s",
+    "output-format": "json",
+    "sign-mode": "direct"
+  }
+}

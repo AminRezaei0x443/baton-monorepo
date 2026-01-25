@@ -1,0 +1,63 @@
+{
+  "connections": [
+    {
+      "name": "p-chain-a-chain-b",
+      "src": {
+        "chain-id": "chain-a",
+        "client-id": "07-tendermint-0",
+        "connection-id": "connection-0"
+      },
+      "dst": {
+        "chain-id": "chain-b",
+        "client-id": "07-tendermint-0",
+        "connection-id": "connection-0"
+      },
+      "hops": []
+    },
+    {
+      "name": "p-chain-a-chain-c",
+      "src": {
+        "chain-id": "chain-a",
+        "client-id": "07-tendermint-0",
+        "connection-id": "connection-0"
+      },
+      "dst": {
+        "chain-id": "chain-c",
+        "client-id": "07-tendermint-0",
+        "connection-id": "connection-0"
+      },
+      "hops": [
+        {
+          "chain-id": "chain-b",
+          "path-ends": [
+            {
+              "chain-id": "chain-b",
+              "client-id": "07-tendermint-0",
+              "connection-id": "connection-0"
+            },
+            {
+              "chain-id": "chain-b",
+              "client-id": "07-tendermint-1",
+              "connection-id": "connection-1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "p-chain-b-chain-c",
+      "src": {
+        "chain-id": "chain-b",
+        "client-id": "07-tendermint-1",
+        "connection-id": "connection-1"
+      },
+      "dst": {
+        "chain-id": "chain-c",
+        "client-id": "07-tendermint-0",
+        "connection-id": "connection-0"
+      },
+      "hops": []
+    }
+  ],
+  "channels": []
+}

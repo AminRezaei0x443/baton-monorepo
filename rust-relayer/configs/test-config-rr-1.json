@@ -1,0 +1,68 @@
+{
+  "src": {
+    "chain_id": "chain-a",
+    "grpc_addr": "http://157.180.38.175:10090",
+    "rpc_url": "http://157.180.38.175:10266",
+    "prefix": "cosmos",
+    "denom": "stake",
+    "mnemonic": "right album urban stand snake turtle creek ritual fossil bean dismiss fiction twelve habit neither civil just need laundry bamboo blade clinic custom title",
+    "port": "transfer",
+    "channel": "channel-0"
+  },
+  "dst": {
+    "chain_id": "chain-c",
+    "grpc_addr": "http://37.27.221.78:12090",
+    "rpc_url": "http://37.27.221.78:12266",
+    "prefix": "cosmos",
+    "denom": "stake",
+    "mnemonic": "right album urban stand snake turtle creek ritual fossil bean dismiss fiction twelve habit neither civil just need laundry bamboo blade clinic custom title",
+    "port": "transfer",
+    "channel": "channel-0"
+  },
+  "hops": [
+    {
+      "chain_id": "chain-b",
+      "grpc_addr": "http://37.27.2.161:11090",
+      "rpc_url": "http://37.27.2.161:11266",
+      "prefix": "cosmos",
+      "mnemonic": "right album urban stand snake turtle creek ritual fossil bean dismiss fiction twelve habit neither civil just need laundry bamboo blade clinic custom title",
+      "denom": "stake"
+    }
+  ],
+  "path": {
+    "src": {
+      "chain-id": "chain-a",
+      "client-id": "07-tendermint-0",
+      "connection-id": "connection-0"
+    },
+    "dst": {
+      "chain-id": "chain-c",
+      "client-id": "07-tendermint-0",
+      "connection-id": "connection-0"
+    },
+    "hops": [
+      {
+        "chain-id": "chain-b",
+        "path-ends": [
+          {
+            "chain-id": "chain-b",
+            "client-id": "07-tendermint-0",
+            "connection-id": "connection-0"
+          },
+          {
+            "chain-id": "chain-b",
+            "client-id": "07-tendermint-1",
+            "connection-id": "connection-1"
+          }
+        ]
+      }
+    ]
+  },
+  "transfer_amount": 1000,
+  "relayer_operation": {
+    "mode": "coop",
+    "scheduler": "round_robin",
+    "relayer_count": 2,
+    "relayer_index": 0
+  }
+}

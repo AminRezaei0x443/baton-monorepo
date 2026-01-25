@@ -1,0 +1,22 @@
+[package]
+name = "xroute-relayer"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+xroute-cosmos.workspace = true
+anyhow.workspace = true
+cosmrs.workspace = true
+dotenv.workspace = true
+ibc-proto.workspace = true
+prost.workspace = true
+ics23.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+serde_yaml.workspace = true
+tokio.workspace = true
+hex.workspace = true
+tendermint.workspace = true
+sha2.workspace = true
+base64.workspace = true
+futures.workspace = true

@@ -1,0 +1,16 @@
+[package]
+name = "xroute-cosmos"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow.workspace = true
+bip32.workspace = true
+cosmrs.workspace = true
+ibc-proto.workspace = true
+cosmos-sdk-proto.workspace = true
+tendermint.workspace = true
+tendermint-rpc.workspace = true
+tonic.workspace = true
+tendermint-proto.workspace = true
+tokio.workspace = true

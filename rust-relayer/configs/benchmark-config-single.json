@@ -1,0 +1,62 @@
+{
+  "chains": [
+    {
+      "id": "chain-a",
+      "prefix": "cosmos",
+      "denom": "stake",
+      "grpc_url": "http://46.62.214.255:10090",
+      "rpc_url": "http://46.62.214.255:10266",
+      "gas_price": "0.025stake",
+      "faucet": "right album urban stand snake turtle creek ritual fossil bean dismiss fiction twelve habit neither civil just need laundry bamboo blade clinic custom title"
+    },
+    {
+      "id": "chain-b",
+      "prefix": "cosmos",
+      "denom": "stake",
+      "grpc_url": "http://46.62.214.255:11090",
+      "rpc_url": "http://46.62.214.255:11266",
+      "gas_price": "0.025stake",
+      "faucet": "right album urban stand snake turtle creek ritual fossil bean dismiss fiction twelve habit neither civil just need laundry bamboo blade clinic custom title"
+    },
+    {
+      "id": "chain-c",
+      "prefix": "cosmos",
+      "denom": "stake",
+      "grpc_url": "http://46.62.214.255:12090",
+      "rpc_url": "http://46.62.214.255:12266",
+      "gas_price": "0.025stake",
+      "faucet": "right album urban stand snake turtle creek ritual fossil bean dismiss fiction twelve habit neither civil just need laundry bamboo blade clinic custom title"
+    }
+  ],
+  "relayers": [
+    {
+      "home": "/Users/aminrezaei/.relayer-rust-mhb",
+      "key": "question earth fence speak remain broken govern grant ribbon blossom ankle ribbon shed iron position vault staff noble volcano heart domain enlist couch card",
+      "operation_mode": "normal",
+      "chain_of_interest": ""
+    }
+  ],
+  "topology": {
+    "paths": [
+      {
+        "from": "chain-a",
+        "to": "chain-b"
+      },
+      {
+        "from": "chain-b",
+        "to": "chain-c"
+      },
+      {
+        "from": "chain-a",
+        "to": "chain-c",
+        "hops": ["chain-b"],
+        "channel": {
+          "src_port": "transfer",
+          "dst_port": "transfer",
+          "order": "unordered",
+          "version": "ics20-1/validators:0"
+        }
+      }
+    ]
+  }
+}
