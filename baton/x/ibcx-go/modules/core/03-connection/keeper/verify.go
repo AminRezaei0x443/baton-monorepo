@@ -406,9 +406,6 @@ func (k Keeper) VerifyMultihopMembership(
 	kvGenerator channeltypes.KeyValueGenFunc,
 	channel exported.ChannelI,
 ) error {
-	// [COMMENT:AMIN] TODO: Check the version here and if needed retreive additional
-	// info from proof and strip it so other parts don't fall apart.
-
 	var mProof channeltypes.MsgMultihopProofs
 	if err := k.cdc.Unmarshal(proof, &mProof); err != nil {
 		return err

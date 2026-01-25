@@ -131,9 +131,6 @@ func (msg packetIBCMessage) assemble(ctx context.Context,
 	} else if msg.eventType == chantypes.EventTypeRecvPacket || msg.eventType == chantypes.EventTypeAcknowledgePacket {
 		fmt.Printf("Successfully Generated Proof for Seq %d event %s with src chain and channel (%s, %s) at height %s\n", msg.info.Sequence, msg.eventType, msg.info.SrcChainID, msg.info.SourceChannel, proof.ProofHeight.String())
 	}
-
-	// COMMENT[AMIN]: This is most probably the place we need to add the additional signature to make it verifiable
-	// SUGGESTION: append and prepend proof => [meta-offset] [proof] [meta]
 	a, b := assembleMessage(msg.info, proof)
 	return a, proof.ProofHeight, b
 }

@@ -170,7 +170,6 @@ func (e *endpoint) GetMerklePath(path string, prefix_str string) (commitmenttype
 // Returns height of endpoint B at which the client
 // was updated. Also returns the height being tracked
 func (e *endpoint) UpdateClient(to_height int64) (int64, clienttypes.Height, error) {
-	// COMMENT[AMIN]: We could prevent irrelevant updates here
 	ctx := context.Background()
 	srcEndpoint := e.counterparty
 	srcProvider := srcEndpoint.provider

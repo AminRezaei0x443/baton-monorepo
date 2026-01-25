@@ -94,8 +94,6 @@ func (mp *messageProcessor) processMessages(
 	num_b2b_hops := len(allHops)
 	multihop := num_b2b_hops > 2
 
-	// COMMENT[AMIN]: Here we'd just need to change the logic for multi-hop packets
-	// We check if relayer is booted in cooperative mode, if yes, we only care about chain-of-interest
 	coop, coi := config.CheckCooperative()
 	if coop && multihop {
 		mp.log.Info("Cooperative Mode", zap.String("chain-of-interest", coi))

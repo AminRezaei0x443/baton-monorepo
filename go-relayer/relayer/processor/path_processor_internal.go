@@ -1104,7 +1104,6 @@ func (pp *PathProcessor) processLatestMessages(ctx context.Context, cancel func(
 	}
 
 	var eg errgroup.Group
-	// COMMENT[AMIN]: A->...->B and A<-...<-B
 	eg.Go(func() error {
 		mp := newMessageProcessor(pp.log, pp.metrics, pp.memo, pp.clientUpdateThresholdTime)
 		return mp.processMessages(ctx, pathEnd1Messages, pp.pathEnd2, pp.pathEnd1, pp.hopsPathEnd2to1, b2bhops2to1)

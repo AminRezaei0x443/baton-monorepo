@@ -586,8 +586,6 @@ func (cc *CosmosProvider) newProof(key []byte, value []byte, connectionHops []st
 		return nil, clienttypes.Height{}, fmt.Errorf("unable to find channel path for connection hops: %v", connectionHops)
 	}
 
-	// COMMENT[AMIN]: Here to retrieve proofs, relayer may start updating client which is not
-	// considered correct behavior in our distributed design
 	update_clients := func(height_check *uint64) ([]uint64, error) {
 		update_heights := make([]uint64, 0)
 

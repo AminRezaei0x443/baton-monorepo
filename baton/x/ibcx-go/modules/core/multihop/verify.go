@@ -505,6 +505,5 @@ func ValidatePolicy(
 		}
 	}
 
-	// [COMMENT:AMIN] TODO: Add the relayer network policy here
 	return nil
 }
