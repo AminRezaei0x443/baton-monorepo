@@ -14,3 +14,14 @@ This repository contains the research prototype and evaluation artifacts for Bat
 ## Demos and Experiments
 
 Local demos and scripts live in `baton/scripts/` and `relayer-network/scripts/`. Each subdirectory README provides the workflow and prerequisites for that component.
+
+## License
+
+Original code in this repository is licensed under the Apache License 2.0
+(see LICENSE). 
+
+Third-party code keeps its original license, including:
+- baton-evmx/geth (go-ethereum): LGPL-3.0 / GPL-3.0
+- baton-evmx/x/ibcx-go (ibc-go): MIT
+- baton-evmx/x/exp (golang.org/x/exp): BSD-3-Clause
+- go-relayer: Apache License 2.0
